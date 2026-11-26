@@ -1,0 +1,1429 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brazilian Life — muitas vidas, muitos Brasis</title>
+<meta name="description" content="Brazilian Life é um jogo narrativo em 3D low-poly: uma coleção de histórias de vida de vários cantos do Brasil, cada uma do nascimento em diante, capítulo por capítulo. Em desenvolvimento para PC e Mac.">
+<meta name="theme-color" content="#1a0d3d">
+<!-- ===== PUBLICAÇÃO: troque https://fernandocastro-xg.github.io/brazilian-life/ pelo endereço real do site. Todas as ocorrências desta página estão neste bloco. ===== -->
+<link rel="canonical" href="https://fernandocastro-xg.github.io/brazilian-life/">
+<meta property="og:url" content="https://fernandocastro-xg.github.io/brazilian-life/">
+<meta property="og:image" content="https://fernandocastro-xg.github.io/brazilian-life/assets/social/og.jpg">
+<meta name="twitter:image" content="https://fernandocastro-xg.github.io/brazilian-life/assets/social/og.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://fernandocastro-xg.github.io/brazilian-life/">
+<link rel="alternate" hreflang="en" href="https://fernandocastro-xg.github.io/brazilian-life/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://fernandocastro-xg.github.io/brazilian-life/">
+<!-- ===== fim do bloco SITE_URL ===== -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brazilian Life">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Brazilian Life — muitas vidas, muitos Brasis">
+<meta property="og:description" content="Um jogo narrativo em 3D low-poly: uma coleção de histórias de vida de vários cantos do Brasil, cada uma do nascimento em diante. Em desenvolvimento para PC e Mac.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brazilian Life: o nome do jogo e uma pipa sobre as artes de cinco cidades brasileiras, com a frase Muitas vidas, muitos Brasis">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brazilian Life — muitas vidas, muitos Brasis">
+<meta name="twitter:description" content="Uma coleção de histórias de vida de vários cantos do Brasil, em 3D low-poly. Em desenvolvimento para PC e Mac.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Cpath d='M20 31c-2 4 3 5 1 9s-5 3-6 6' fill='none' stroke='%23c2540a' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M16 39l6-2-1 5z' fill='%23ffc933'/%3E%3Cpath d='M20 1 36 15 20 32 4 15z' fill='%23e5382d'/%3E%3Cpath d='M20 1 36 15H20z' fill='%23ffc933'/%3E%3Cpath d='M20 15h16L20 32z' fill='%23ff8a1f'/%3E%3Cpath d='M20 1v14H4z' fill='%23ff5a45'/%3E%3Cpath d='M20 1v31M4 15h32' stroke='%235c120f' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800;900&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/rio_de_janeiro.jpg" fetchpriority="high">
+<style>
+:root{
+  --night:#150a33;
+  --night-2:#1d0f47;
+  --violet:#2c1570;
+  --violet-2:#3d1f96;
+  --violet-3:#6a3fe0;
+  --lilac:#b9a3ff;
+  --pink:#e8457d;
+  --red:#e5382d;
+  --red-d:#a31f1a;
+  --orange:#ff8a1f;
+  --orange-d:#c2540a;
+  --yellow:#ffc933;
+  --yellow-d:#c98a06;
+  --cream:#fff3da;
+  --cream-2:#f6e2b8;
+  --paper:#fbf0d6;
+  --ink:#24123f;
+  --blue:#2f6fd6;
+  --display:"Lilita One","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Caveat","Comic Sans MS",cursive;
+  --wrap:1240px;
+  --r:18px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--cream);font-family:var(--body);font-weight:500;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--yellow);color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:900;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+[hidden]{display:none!important}
+main:focus{outline:0}
+
+/* ---------- buttons ---------- */
+.btn{--bg:var(--yellow);--edge:var(--yellow-d);--fg:#2a1300;
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  font-family:var(--display);font-size:1.18rem;letter-spacing:.02em;line-height:1;text-decoration:none;text-transform:uppercase;white-space:nowrap;
+  color:var(--fg);background:var(--bg);border:0;border-radius:14px;padding:1.05em 1.5em 1em;
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.08),0 7px 0 var(--edge),0 14px 22px rgba(10,0,40,.45);
+  transition:transform .12s var(--ease),box-shadow .12s var(--ease),filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:inset 0 3px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.08),0 9px 0 var(--edge),0 20px 28px rgba(10,0,40,.5)}
+.btn:active{transform:translateY(6px);box-shadow:inset 0 3px 0 rgba(255,255,255,.3),0 1px 0 var(--edge),0 4px 8px rgba(10,0,40,.4)}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn--big{font-size:1.3rem;padding:1.1em 1.35em 1.05em;border-radius:16px}
+.btn--sm{font-size:.98rem;padding:.8em 1.1em .75em;border-radius:11px;box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 5px 0 var(--edge),0 8px 14px rgba(10,0,40,.35)}
+.btn--sm:hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 7px 0 var(--edge),0 12px 18px rgba(10,0,40,.4)}
+.btn--sm:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.3),0 1px 0 var(--edge)}
+.btn--violet{--bg:#7a4dff;--edge:#3c1fa8;--fg:#fff}
+.btn--dark{--bg:#2a1763;--edge:#0d0526;--fg:#fff}
+.btn--red{--bg:var(--red);--edge:var(--red-d);--fg:#fff}
+.btn--ghost{--bg:rgba(255,243,218,.14);--edge:rgba(8,2,30,.75);--fg:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 2px rgba(255,243,218,.55),0 7px 0 var(--edge),0 14px 22px rgba(10,0,40,.45)}
+.btn--ghost:hover{box-shadow:inset 0 0 0 2px #fff,0 9px 0 var(--edge),0 20px 28px rgba(10,0,40,.5)}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .3s,box-shadow .3s}
+.nav::before{content:"";position:absolute;inset:0;background:linear-gradient(#150a33e6,#150a3300);pointer-events:none;transition:opacity .3s}
+.nav.is-solid{background:#1a0d3df2;box-shadow:0 4px 0 #0c0522,0 12px 30px rgba(6,0,30,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav.is-solid::before{opacity:0}
+.nav__in{position:relative;display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+.logo__kite{width:40px;height:46px;flex:none;filter:drop-shadow(0 3px 0 rgba(0,0,0,.35));transition:transform .4s var(--ease)}
+.logo:hover .logo__kite{transform:rotate(-10deg) translateY(-2px)}
+/* lockup: BRAZILIAN over LIFE + speed stripes that fill the line, so both lines end at the same edge */
+.logo__txt{display:inline-flex;flex-direction:column;align-items:stretch;line-height:.86;font-family:var(--display);font-size:1.34rem;text-transform:uppercase}
+.logo__txt b{font-weight:400;letter-spacing:.03em}
+.logo__l1{color:var(--cream);text-shadow:0 2px 0 var(--orange-d),0 3px 0 #3a0f08}
+.logo__l2{display:flex;align-items:center;gap:.34em;margin-top:.2em}
+.logo__l2 b{color:var(--yellow);text-shadow:0 2px 0 var(--orange-d),0 3px 0 #3a0f08}
+.stripes{flex:1;min-width:1em;height:.64em;margin-bottom:.06em;filter:drop-shadow(0 .09em 0 #3a0f08)}
+.stripes::before{content:"";display:block;height:100%;clip-path:polygon(.3em 0,100% 0,calc(100% - .3em) 100%,0 100%);
+  background:linear-gradient(180deg,var(--yellow) 0 24%,transparent 24% 38%,var(--orange) 38% 62%,transparent 62% 76%,var(--red) 76%)}
+.nav__links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav__links a{display:block;white-space:nowrap;padding:10px 13px;border-radius:10px;font-weight:800;font-size:.95rem;text-decoration:none;color:#f2e8ff;transition:background .2s,color .2s}
+.nav__links a:hover{background:rgba(255,255,255,.12);color:var(--yellow)}
+.nav__m{display:none}
+.nav__burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:0;background:#2a1763;box-shadow:0 4px 0 #0d0526;position:relative}
+.nav__burger span,.nav__burger span::before,.nav__burger span::after{content:"";position:absolute;left:50%;top:50%;width:22px;height:3px;margin:-1.5px 0 0 -11px;background:#fff;border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav__burger span::before{margin:0;left:0;top:-7px}
+.nav__burger span::after{margin:0;left:0;top:7px}
+.nav.is-open .nav__burger span{background:transparent}
+.nav.is-open .nav__burger span::before{transform:translateY(7px) rotate(45deg)}
+.nav.is-open .nav__burger span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(100vh,1080px);min-height:min(100svh,1080px);display:flex;align-items:center;isolation:isolate;overflow:hidden;background:#2a1458}
+.hero__media{position:absolute;inset:0;z-index:-3}
+.hero__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;opacity:0;transform:scale(1.001);transition:opacity 1.8s ease,transform 10s linear}
+.hero__media img.is-on{opacity:1;transform:scale(1.07)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(90deg,rgba(22,8,54,.9) 0%,rgba(26,10,61,.66) 34%,rgba(26,10,61,.18) 58%,rgba(26,10,61,0) 72%),
+  linear-gradient(0deg,rgba(21,10,51,.9) 0%,rgba(21,10,51,0) 32%),
+  linear-gradient(180deg,rgba(21,10,51,.55) 0%,rgba(21,10,51,0) 22%)}
+.hero__in{width:min(var(--wrap),100% - 40px);margin-inline:auto;display:grid;grid-template-columns:minmax(0,660px) 1fr;padding:110px 0 190px}
+.hero__box{grid-column:1;display:flex;flex-direction:column;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#150a33cc;border:2px solid rgba(255,201,51,.6);color:var(--yellow);font-weight:900;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px 7px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 0 rgba(255,201,51,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,201,51,0)}100%{box-shadow:0 0 0 0 rgba(255,201,51,0)}}
+.title{margin:24px 0 0;font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.84;display:inline-flex;flex-direction:column;align-items:stretch;font-size:clamp(3.3rem,8.4vw,8rem);letter-spacing:.01em}
+.title__l1{color:var(--cream);
+  text-shadow:0 2px 0 #ffd9a0,0 4px 0 var(--orange),0 6px 0 var(--orange),0 8px 0 #e8641a,0 10px 0 var(--red),0 12px 0 var(--red-d),0 14px 0 #5c120f,0 22px 30px rgba(10,0,40,.65)}
+.title__l2{display:flex;align-items:center;gap:.2em;margin-top:.14em}
+.title__l2 b{font-weight:400;color:var(--yellow);
+  text-shadow:0 2px 0 #ffe9a0,0 4px 0 var(--orange),0 6px 0 #e8641a,0 8px 0 var(--red),0 10px 0 var(--red-d),0 12px 0 #5c120f,0 14px 0 #5c120f,0 22px 30px rgba(10,0,40,.65)}
+.title .stripes{height:.62em;margin-bottom:.02em;filter:drop-shadow(0 .05em 0 var(--red-d)) drop-shadow(0 .05em 0 #5c120f) drop-shadow(0 .1em .12em rgba(10,0,40,.5))}
+.title .stripes::before{clip-path:polygon(.26em 0,100% 0,calc(100% - .26em) 100%,0 100%)}
+.hero__pitch{margin-top:38px;font-size:clamp(1.08rem,1.5vw,1.38rem);font-weight:700;line-height:1.45;max-width:30em;color:#fff;text-shadow:0 2px 12px rgba(15,4,45,.9)}
+.hero__pitch em{font-style:normal;color:var(--yellow)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:18px 16px;margin-top:34px}
+.hero__note{margin-top:24px;font-size:.9rem;font-weight:800;color:#d9cbff;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hero__note{gap:6px 22px}
+.hero__note span{display:inline-flex;align-items:center;gap:9px}
+.hero__note span::before{content:"";flex:none;width:7px;height:7px;background:var(--yellow);transform:rotate(45deg);border-radius:1px}
+.hero__note svg{width:18px;height:18px}
+.kite{position:absolute;z-index:-1;width:54px;animation:drift 9s ease-in-out infinite alternate;transform-origin:50% 0;filter:drop-shadow(0 6px 8px rgba(20,0,50,.4))}
+.kite--1{left:60%;top:17%}
+.kite--2{left:71%;top:10%;width:34px;animation-duration:12s;animation-delay:-4s}
+@keyframes drift{from{transform:translate(0,0) rotate(-9deg)}to{transform:translate(26px,-22px) rotate(11deg)}}
+.hero__ctl{position:absolute;z-index:3;top:92px;right:max(20px,calc((100% - var(--wrap))/2));display:flex;align-items:center;gap:10px}
+.hero__cap{display:none;align-items:center;gap:9px;height:44px;padding:0 16px 0 12px;border-radius:999px;background:#150a33cc;border:2px solid rgba(255,243,218,.4);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);white-space:nowrap}
+.hero__cap svg{width:18px;height:21px;flex:none}
+.hero__cap b{font-family:var(--display);font-weight:400;font-size:1.08rem;letter-spacing:.04em;text-transform:uppercase;transition:opacity .4s}
+.hero__cap small{font-weight:900;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);padding-left:9px;border-left:2px solid rgba(255,243,218,.35);transition:opacity .4s}
+.hero__cap.is-swap b,.hero__cap.is-swap small{opacity:0}
+.hero__places{position:absolute;z-index:3;right:max(20px,calc((100% - var(--wrap))/2));bottom:clamp(170px,17vw,236px);display:flex;flex-direction:column;align-items:flex-end}
+.hero__places p{font-family:var(--hand);font-size:1.6rem;line-height:1;color:var(--yellow);transform:rotate(-3deg);margin:0 2px 16px 0;padding:7px 14px 8px;border-radius:10px;background:#150a33d9;box-shadow:0 4px 0 rgba(8,2,30,.7)}
+.hero__places ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:9px}
+.hero__places button{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:11px;padding:9px 14px 7px;background:#150a33c7;color:#f2e8ff;font-family:var(--display);font-size:1rem;letter-spacing:.05em;text-transform:uppercase;line-height:1;box-shadow:inset 0 0 0 2px rgba(255,243,218,.28),0 4px 0 rgba(8,2,30,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .15s var(--ease),background .2s,color .2s,box-shadow .2s}
+.hero__places button:hover{transform:translateX(-4px);background:#150a33;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,243,218,.7),0 4px 0 rgba(8,2,30,.7)}
+.hero__places button small{display:none;font-family:var(--body);font-weight:900;font-size:.66rem;letter-spacing:.12em;padding-bottom:1px}
+.hero__places button[aria-pressed="true"]{background:var(--yellow);color:#2a1300;font-size:1.16rem;padding:11px 16px 9px;box-shadow:inset 0 3px 0 rgba(255,255,255,.45),0 5px 0 var(--yellow-d),0 12px 18px rgba(10,0,40,.45);transform:translateX(-8px) rotate(-2deg)}
+.hero__places button[aria-pressed="true"] small{display:inline;color:#7a3a00}
+.hero__pause{position:relative;flex:none;width:44px;height:44px;padding:0;border-radius:50%;border:2px solid rgba(255,243,218,.55);background:#150a33b3;color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .2s,border-color .2s}
+.hero__pause:hover{background:#150a33;border-color:#fff}
+.hero__pause svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.hero__pause .i-play{display:none;fill:currentColor;stroke-width:2}
+.hero__pause.is-paused .i-pause{display:none}
+.hero__pause.is-paused .i-play{display:block}
+.skyline{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(70px,11vw,168px);z-index:1;pointer-events:none}
+.stats{position:absolute;left:0;right:0;bottom:clamp(22px,3.2vw,46px);z-index:2}
+.stats ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;gap:clamp(8px,1.6vw,22px);flex-wrap:wrap}
+.stats li,.nums li{display:flex;align-items:baseline;gap:9px;background:var(--cream);color:var(--ink);padding:9px 18px 8px;border-radius:12px;box-shadow:0 5px 0 #c9a868,0 12px 18px rgba(10,0,40,.45);font-weight:900;font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
+.stats li b,.nums li b{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1;color:var(--red)}
+.stats li:nth-child(3) b,.nums li:nth-child(2) b{color:var(--violet-3)}
+.stats li.stats__of{padding:0;background:#150a33;color:var(--yellow);box-shadow:0 5px 0 #08021a,0 12px 18px rgba(10,0,40,.45);align-items:center}
+.stats__of a{display:flex;align-items:center;gap:9px;padding:13px 18px 12px;text-decoration:none;border-radius:12px}
+.stats__of a::before{content:"";width:10px;height:10px;background:var(--yellow);transform:rotate(45deg);border-radius:2px}
+.stats__of a:hover{color:#fff}
+.nums{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- sections ---------- */
+.sec{position:relative;padding:clamp(72px,9vw,128px) 0 clamp(96px,12vw,170px)}
+.edge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(36px,6vw,92px);pointer-events:none;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.95rem;color:var(--yellow)}
+.eyebrow::before{content:"";width:16px;height:16px;background:currentColor;transform:rotate(45deg);border-radius:2px;box-shadow:inset -6px -6px 0 rgba(0,0,0,.18)}
+.h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,4.8vw,4.1rem);line-height:.98;letter-spacing:.005em;margin-top:14px;text-wrap:balance}
+.lead{font-size:clamp(1.05rem,1.35vw,1.22rem);line-height:1.6;margin-top:20px;max-width:36em;text-wrap:pretty}
+.head{max-width:780px}
+.head--c{margin-inline:auto;text-align:center}
+.head--c .lead{margin-inline:auto}
+.lead--sm{font-size:1rem;margin-top:14px;color:#d9cbff}
+
+/* reveal */
+/* only the hidden state and a one-off entrance animation: the element's own transform/transition (hover) stays untouched */
+.js-rv .rv:not(.in){opacity:0;transform:translateY(34px)}
+.js-rv .rv.in{animation:rvIn .7s var(--ease) var(--d,0s) backwards}
+@keyframes rvIn{from{opacity:0;transform:translateY(34px)}}
+
+/* ---------- what ---------- */
+.what{background:var(--violet);background-image:radial-gradient(900px 500px at 85% 10%,#5a2fd1 0%,transparent 70%)}
+.what__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.what .h2{font-size:clamp(2.1rem,4vw,3.4rem)}
+.what .h2 span{color:var(--yellow)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.steps li{position:relative;background:#24125a;border-radius:20px;padding:20px 24px 22px 96px;box-shadow:0 7px 0 #0e0527,0 20px 30px rgba(8,0,35,.4);counter-increment:s}
+.steps{counter-reset:s}
+.steps li::before{content:counter(s);position:absolute;left:22px;top:18px;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff;font-family:var(--display);font-size:2rem;line-height:1;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 var(--cd);transform:rotate(-5deg)}
+.steps li:nth-child(2){margin-left:clamp(0px,3vw,36px)}
+.steps li:nth-child(3){margin-left:clamp(0px,6vw,72px)}
+.steps b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1.1}
+.steps span{display:block;margin-top:6px;color:#dfd3fb;font-size:1rem;line-height:1.5}
+.shots{position:relative}
+.shots__frame{position:relative;border-radius:22px;background:#0f0628;padding:10px;box-shadow:0 10px 0 #0b041f,0 34px 60px rgba(8,0,35,.6);transform:rotate(1.2deg)}
+.shots__frame::after{content:attr(data-tag);position:absolute;left:-14px;top:22px;background:var(--red);color:#fff;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;padding:7px 14px 6px;border-radius:8px;box-shadow:0 4px 0 var(--red-d);transform:rotate(-5deg)}
+.shots__img{border-radius:14px;aspect-ratio:16/9;width:100%;object-fit:cover;background:#1b0d44;transition:opacity .25s}
+.shots__img.is-swap{opacity:.25}
+.shots__cap{margin:16px 6px 0;min-height:3.1em;font-weight:700;color:#e8dcff;font-size:1rem;line-height:1.45}
+.shots__thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+.thumb{position:relative;border:0;padding:0;background:#0f0628;border-radius:12px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 5px 0 #0b041f;opacity:.62;transition:transform .2s var(--ease),opacity .2s,box-shadow .2s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb:hover{opacity:1;transform:translateY(-3px)}
+.thumb[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 4px var(--yellow),0 9px 0 var(--yellow-d);transform:translateY(-4px)}
+
+/* ---------- chapters ---------- */
+.chapters{background:var(--yellow);color:var(--ink);background-image:linear-gradient(135deg,#ffd75a 0 22%,transparent 22%),linear-gradient(315deg,#ffb41f 0 18%,transparent 18%)}
+.chapters .eyebrow{color:var(--red-d)}
+.chapters .h2{color:var(--ink)}
+.chapters .lead{color:#4a2d10;font-weight:700}
+.ch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:clamp(40px,5vw,64px)}
+.ch{--c:var(--red);--cd:var(--red-d);position:relative;display:flex;flex-direction:column;background:var(--night-2);color:var(--cream);border-radius:24px;overflow:hidden;box-shadow:0 10px 0 #0e0527,0 26px 40px rgba(60,20,0,.35);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.ch:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:0 20px 0 #0e0527,0 44px 56px rgba(60,20,0,.4)}
+.ch:nth-child(2){--c:var(--orange);--cd:var(--orange-d)}
+.ch:nth-child(2):hover{transform:translateY(-10px)}
+.ch:nth-child(3){--c:var(--pink);--cd:#9c1f4a}
+.ch:nth-child(3):hover{transform:translateY(-10px) rotate(.6deg)}
+.ch__art{position:relative;aspect-ratio:16/11;overflow:hidden;background:#12072e}
+.ch__art img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:transform .8s var(--ease)}
+.ch:hover .ch__art img{transform:scale(1.07)}
+.ch__art::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,var(--night-2))}
+.ch__num{position:absolute;left:20px;top:18px;z-index:1;display:grid;place-items:center;width:66px;height:66px;border-radius:16px;background:var(--c);color:#fff;font-family:var(--display);font-size:2.5rem;line-height:1;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 6px 0 var(--cd);transform:rotate(-6deg)}
+.ch__years{position:absolute;right:16px;top:20px;z-index:1;background:#150a33d9;color:var(--cream);font-weight:900;font-size:.86rem;letter-spacing:.08em;padding:6px 12px 5px;border-radius:999px;border:2px solid rgba(255,243,218,.35)}
+.ch__body{position:relative;z-index:1;margin-top:-58px;padding:0 26px 28px;display:flex;flex-direction:column;flex:1}
+.ch__kicker{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.86rem;color:var(--c)}
+.ch__title{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.5vw,2.25rem);line-height:1;margin-top:6px;text-shadow:0 3px 0 rgba(0,0,0,.4)}
+.ch__txt{margin-top:14px;color:#dfd3fb;font-size:1rem;line-height:1.55;flex:1}
+.ch__meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px 5px;font-weight:800;font-size:.82rem;color:#f3ebff}
+.chip--c{background:var(--cd);color:#fff}
+.ch:nth-child(2) .chip--c{background:var(--orange);color:#2a1300}
+.ch-next{margin-top:clamp(28px,3vw,40px);display:flex;align-items:center;justify-content:center;gap:14px;font-weight:800;color:#4a2d10;text-align:center}
+.ch-next svg{flex:none;width:30px;height:34px}
+.ch-next b{font-family:var(--display);font-weight:400;font-size:1.25rem;color:var(--ink)}
+
+/* ---------- people ---------- */
+.people{background:var(--cream);color:var(--ink);background-image:repeating-linear-gradient(0deg,transparent 0 37px,rgba(70,90,170,.11) 37px 39px)}
+.people .eyebrow{color:var(--violet-3)}
+.people .lead{color:#4b3a63;font-weight:700}
+.cast{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(40px,5vw,60px)}
+.polaroid{position:relative;background:#fff;padding:16px 16px 18px;border-radius:6px;box-shadow:0 2px 0 #e4d6b4,0 22px 40px rgba(60,30,90,.28);transform:rotate(-2.4deg);transition:transform .4s var(--ease)}
+.polaroid::before{content:"";position:absolute;left:50%;top:-16px;width:120px;height:34px;margin-left:-60px;background:rgba(255,201,51,.75);transform:rotate(2deg);box-shadow:0 2px 4px rgba(0,0,0,.12)}
+.polaroid__pic{position:relative;aspect-ratio:1;border-radius:3px;overflow:hidden;background:#d9b98a}
+.polaroid__pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .22s}
+.polaroid__pic img.is-out{opacity:0}
+.polaroid__name{font-family:var(--hand);font-size:2.3rem;line-height:1;text-align:center;margin-top:14px;color:#2b2350}
+.polaroid__emo{position:absolute;right:-14px;bottom:74px;background:var(--violet-3);color:#fff;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.95rem;padding:8px 16px 7px;border-radius:10px;box-shadow:0 5px 0 #3c1fa8;transform:rotate(5deg)}
+.cast__info{min-width:0}
+.cast__role{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.9rem;color:var(--red-d)}
+.cast__name{font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,3.6vw,3.2rem);line-height:1;margin-top:4px}
+.cast__bio{margin-top:14px;font-size:1.1rem;font-weight:700;color:#3f2f58;max-width:32em;min-height:4.8em}
+.cast__quote{margin-top:6px;font-family:var(--hand);font-size:1.6rem;line-height:1.15;color:#3b3a8a;max-width:24em;min-height:2.3em}
+.cast__label{margin-top:22px;font-weight:900;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#655580}
+.emos{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;min-height:104px;align-content:flex-start}
+.emo{--bg:#fff;--edge:#d8c59a;border:0;background:var(--bg);color:var(--ink);font-weight:900;font-size:.95rem;padding:10px 16px 9px;border-radius:12px;box-shadow:0 5px 0 var(--edge);transition:transform .12s var(--ease),box-shadow .12s,background .15s,color .15s}
+.emo:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--edge)}
+.emo:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
+.emo[aria-pressed="true"]{--bg:var(--violet-3);--edge:#3c1fa8;color:#fff}
+.roster{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;margin-top:26px;padding-top:26px;border-top:3px dashed rgba(60,40,110,.22)}
+.who{border:0;padding:0;background:none;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:900;font-size:.8rem;color:#5a4a78;text-align:center;line-height:1.15}
+.who span.ph{display:block;width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;background:#d9b98a;box-shadow:0 5px 0 #cdb787;transition:transform .2s var(--ease),box-shadow .2s}
+.who img{width:100%;height:100%;object-fit:cover}
+.who:hover span.ph{transform:translateY(-4px);box-shadow:0 9px 0 #cdb787}
+.who[aria-pressed="true"]{color:var(--ink)}
+.who[aria-pressed="true"] span.ph{box-shadow:0 0 0 4px var(--red),0 9px 0 var(--red-d);transform:translateY(-4px)}
+
+/* ---------- features ---------- */
+.feats{background:var(--night);background-image:radial-gradient(700px 420px at 10% 0%,#3a1c8a 0%,transparent 70%),radial-gradient(600px 400px at 100% 100%,#5a1650 0%,transparent 70%)}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(40px,5vw,60px)}
+.card{position:relative;border-radius:22px;overflow:hidden;background:#24125a;box-shadow:0 8px 0 #0a031d,0 24px 36px rgba(5,0,25,.5);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.card:hover{transform:translateY(-8px);box-shadow:0 16px 0 #0a031d,0 36px 48px rgba(5,0,25,.55)}
+.card--img{grid-column:span 6;min-height:400px;display:flex;align-items:flex-end;isolation:isolate}
+.card--img img{position:absolute;inset:0;width:100%;height:74%;object-fit:cover;object-position:50% 0;z-index:-2;transition:transform .8s var(--ease)}
+.card--img:hover img{transform:scale(1.06)}
+.card--img::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 28%,rgba(22,10,58,.8) 56%,#1a0c45 74%)}
+.card--img .card__body{padding:28px}
+.card--ico{grid-column:span 3;padding:26px 24px 28px}
+.card__tag{display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;background:var(--yellow);color:#2a1300;padding:5px 11px 4px;border-radius:7px;box-shadow:0 3px 0 var(--yellow-d)}
+.card__h{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1.05;margin-top:12px}
+.card--img .card__h{font-size:clamp(1.6rem,2.4vw,2.1rem)}
+.card__p{margin-top:10px;color:#d6c9f5;font-size:.98rem;line-height:1.5}
+.ico{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;background:var(--c,var(--red));box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 6px 0 var(--cd,var(--red-d));margin-bottom:6px;transform:rotate(-4deg);transition:transform .3s var(--ease)}
+.card:hover .ico{transform:rotate(4deg) scale(1.06)}
+.ico svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- cities ---------- */
+.cities{background:#b02050;background-image:linear-gradient(160deg,#c7285a 0 30%,transparent 30%),linear-gradient(340deg,#8f173d 0 24%,transparent 24%)}
+.cities .eyebrow{color:var(--cream)}
+.cities .lead{color:#fff;font-weight:700}
+.city-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(210px,auto);gap:clamp(14px,1.8vw,22px);margin-top:clamp(40px,5vw,60px)}
+.city{position:relative;border-radius:22px;overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#3a0d24;box-shadow:0 8px 0 #5c0f2b,0 24px 34px rgba(60,0,25,.45);transition:transform .3s var(--ease),box-shadow .3s var(--ease);color:#fff}
+.city:hover{transform:translateY(-8px);box-shadow:0 16px 0 #5c0f2b,0 36px 44px rgba(60,0,25,.5)}
+.city img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s var(--ease),filter .4s}
+.city:hover img{transform:scale(1.07)}
+.city::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,rgba(20,4,40,.88))}
+.city--main{grid-column:span 2;grid-row:span 2;min-height:440px}
+.city--soon img{filter:saturate(.7) brightness(.92)}
+.city--soon:hover img{filter:saturate(1) brightness(1)}
+.city__body{padding:20px 22px;width:100%}
+.city__name{font-family:var(--display);font-weight:400;font-size:1.55rem;line-height:1;text-shadow:0 3px 0 rgba(0,0,0,.45)}
+.city--main .city__name{font-size:clamp(2.2rem,3.6vw,3.2rem)}
+.city__sub{margin-top:8px;font-weight:700;color:#f4e6ff;font-size:.98rem;max-width:28em}
+.city__flag{position:absolute;left:16px;top:16px;font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:.82rem;padding:6px 12px 5px;border-radius:8px;background:#150a33e0;color:var(--cream);border:2px solid rgba(255,243,218,.4)}
+.city--main video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 40%;z-index:-2}
+.city--main::after{background:linear-gradient(rgba(20,4,40,0) 12%,rgba(20,4,40,.8) 46%,rgba(20,4,40,.96) 72%)}
+.city--main .city__body{padding:26px 28px 30px}
+.city__kicker{text-shadow:0 1px 8px rgba(10,0,30,.9);display:block;font-weight:900;font-size:.84rem;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px}
+.city__name small{display:block;font-family:var(--body);font-weight:900;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:7px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.city__chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.city__chips .chip{background:rgba(255,243,218,.16);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.city__go{margin-top:22px}
+.city__pause{position:absolute;top:14px;right:14px}
+.city-more{margin-top:clamp(14px,1.8vw,22px);display:flex;align-items:center;gap:20px;padding:22px 28px;border-radius:22px;border:3px dashed rgba(255,243,218,.6);background:rgba(60,0,25,.22);color:#fff}
+.city-more svg{flex:none}
+.city-more__h{font-family:var(--display);font-weight:400;font-size:1.55rem;line-height:1.05}
+.city-more__p{margin-top:6px;font-weight:700;color:#ffe3ee;max-width:46em}
+/* ---------- first story block ---------- */
+.saga{background:var(--night);background-image:radial-gradient(820px 480px at 92% 0%,#4a1f9c 0%,transparent 70%),radial-gradient(620px 420px at 0% 100%,#5a1650 0%,transparent 70%)}
+.saga__stamp{display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:1.02rem;background:var(--yellow);color:#2a1300;padding:9px 16px 7px;border-radius:10px;box-shadow:0 5px 0 var(--yellow-d);transform:rotate(-3deg)}
+.saga__title{font-size:clamp(2.9rem,6.4vw,5.6rem);margin-top:22px;color:var(--cream);text-shadow:0 3px 0 var(--orange),0 6px 0 var(--red),0 9px 0 #5c120f,0 18px 26px rgba(10,0,40,.6)}
+.saga__place{margin-top:18px;font-family:var(--hand);font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1;color:var(--yellow);transform:rotate(-1.5deg);transform-origin:0 50%}
+.saga__note{margin-top:20px;font-size:.95rem;font-weight:700;color:#cbbcf0}
+.saga-end{margin-top:clamp(36px,4vw,52px);display:flex;align-items:center;justify-content:center;gap:14px;font-weight:800;color:#4b3a63;text-align:center}
+.saga-end svg{flex:none;width:30px;height:34px}
+.saga-end b{font-family:var(--display);font-weight:400;font-size:1.25rem;color:var(--ink)}
+.saga-end a{color:var(--red-d);font-weight:900;white-space:nowrap}
+.saga-end a:hover{color:var(--violet-3)}
+.city--main .city__flag{background:var(--yellow);color:#2a1300;border:0;box-shadow:0 4px 0 var(--yellow-d);font-size:.92rem}
+
+/* ---------- news ---------- */
+.news{background:var(--violet);background-image:radial-gradient(800px 460px at 0% 100%,#4a24b8 0%,transparent 70%)}
+.news__top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.news-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(36px,4.5vw,56px)}
+.post{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);border-radius:22px;overflow:hidden;background:var(--cream);color:var(--ink);text-decoration:none;box-shadow:0 8px 0 #c9a868,0 24px 36px rgba(8,0,35,.5);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.post:hover{transform:translateY(-8px);box-shadow:0 16px 0 #c9a868,0 36px 48px rgba(8,0,35,.55)}
+.post__art{position:relative;overflow:hidden;min-height:190px;background:#1b0d44}
+.post__art img{position:absolute;inset:0;width:100%;height:160%;object-fit:cover;object-position:50% 0;transition:transform .8s var(--ease)}
+.post:hover .post__art img{transform:scale(1.07)}
+.post__body{padding:22px 24px 24px;display:flex;flex-direction:column;align-items:flex-start}
+.post__tag{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:.78rem;background:var(--red);color:#fff;padding:5px 11px 4px;border-radius:7px;box-shadow:0 3px 0 var(--red-d)}
+.post:nth-child(2) .post__tag{background:var(--violet-3);box-shadow:0 3px 0 #3c1fa8}
+.post:nth-child(3) .post__tag{background:#c7285a;box-shadow:0 3px 0 #9c1f4a}
+.post__h{font-family:var(--display);font-weight:400;font-size:1.42rem;line-height:1.08;margin-top:12px}
+.post__p{margin-top:8px;color:#56456e;font-weight:700;font-size:.96rem;line-height:1.5;flex:1}
+.post__more{margin-top:14px;font-weight:900;color:var(--red-d);display:inline-flex;align-items:center;gap:6px;font-size:.95rem}
+.post__more svg{width:18px;height:18px;transition:transform .25s var(--ease)}
+.post:hover .post__more svg{transform:translateX(5px)}
+.post--lead{grid-row:span 2;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+.post--lead .post__art{min-height:300px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--cream)}
+.post--lead .post__art img{position:static;height:100%;min-height:300px}
+.post--lead .post__h{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.post--lead .post__p{font-size:1.05rem}
+.post--lead .post__body{padding:26px 30px 30px}
+
+/* ---------- waitlist ---------- */
+.wait{position:relative;isolation:isolate;padding:clamp(90px,11vw,150px) 0 clamp(90px,11vw,150px);text-align:center;overflow:hidden;background:#12072e}
+.wait__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;z-index:-2}
+.wait::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 60%,rgba(21,10,51,.84) 0%,rgba(21,10,51,.7) 60%,rgba(21,10,51,.84) 100%)}
+.wait .h2{font-size:clamp(2.5rem,6vw,5rem);text-shadow:0 4px 0 var(--orange-d),0 8px 0 #5c120f,0 16px 26px rgba(10,0,40,.6)}
+.wait .lead{margin-inline:auto;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(15,4,45,.9)}
+.form{margin:34px auto 0;max-width:640px;display:flex;gap:12px;background:#150a33e6;padding:12px;border-radius:22px;box-shadow:0 8px 0 #08021a,0 26px 40px rgba(5,0,25,.6);border:2px solid rgba(255,243,218,.2)}
+.form input{flex:1;min-width:0;border:0;border-radius:13px;background:var(--cream);color:var(--ink);font:800 1.08rem var(--body);padding:0 18px;height:62px;box-shadow:inset 0 4px 0 rgba(120,80,20,.18)}
+.form input::placeholder{color:#6b5a80;opacity:1}
+.form .btn{height:55px;padding-block:0}
+.form__ok{display:none;margin:34px auto 0;max-width:640px;background:var(--cream);color:var(--ink);padding:22px 26px;border-radius:22px;box-shadow:0 8px 0 #c9a868,0 26px 40px rgba(5,0,25,.6);font-weight:800;font-size:1.1rem}
+.form__ok b{display:block;font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--red);line-height:1.1;margin-bottom:4px}
+.wait.is-done .form{display:none}
+.wait.is-done .form__ok{display:block;animation:pop .5s var(--ease)}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.form__err{margin:16px auto 0;max-width:640px;background:#4a0f1c;border:2px solid #ff8f86;color:#fff;font-weight:800;padding:12px 18px;border-radius:14px}
+.form .btn[disabled]{filter:saturate(.5) brightness(.9);cursor:progress}
+.wait__cta{margin-top:36px;display:flex;justify-content:center;gap:20px 16px;flex-wrap:wrap}
+.wait__alt{margin-top:26px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;font-weight:800;color:#e9deff}
+.wait__small{margin-top:18px;font-size:.88rem;font-weight:700;color:#cbbcf0}
+
+/* ---------- footer ---------- */
+.foot{background:#0d0524;padding:56px 0 34px;color:#b9abd9;font-size:.95rem;position:relative}
+.foot__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;align-items:start}
+.foot p{margin-top:16px;max-width:30em;line-height:1.55}
+.foot h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;color:var(--yellow);margin-bottom:12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{text-decoration:none;font-weight:700}
+.foot ul a:hover{color:var(--yellow)}
+.foot__bar{margin-top:44px;padding-top:22px;border-top:2px solid #241353;display:flex;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;font-size:.86rem;font-weight:700}
+.plat{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.plat span{display:inline-flex;align-items:center;gap:8px;background:#1d0f47;border-radius:10px;padding:8px 14px 7px;font-weight:900;color:#e9deff;font-size:.86rem}
+.plat svg{width:18px;height:18px;fill:currentColor}
+
+/* ---------- language switch (PT / EN) ---------- */
+.lang{display:inline-flex;flex:none;gap:3px;padding:3px;border-radius:12px;background:#150a33b3;box-shadow:inset 0 0 0 2px rgba(255,243,218,.3)}
+.lang button{border:0;background:none;color:#e9deff;font-family:var(--display);font-size:.92rem;letter-spacing:.06em;line-height:1;min-width:42px;padding:9px 10px 7px;border-radius:9px;transition:background .2s,color .2s}
+.lang button:hover{color:#fff;background:rgba(255,255,255,.14)}
+.lang button[aria-pressed="true"]{background:var(--yellow);color:#2a1300;box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 2px 0 var(--yellow-d)}
+.nav__lang{margin-right:-8px}
+.lang--foot{background:#1d0f47;box-shadow:none}
+.foot__bar{align-items:center}
+.nav__m--lang{padding:10px 12px 6px}
+.nav__m--lang .lang button{min-width:64px;padding:13px 16px 11px;font-size:1.05rem}
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav__links a{padding:10px 9px;font-size:.9rem}
+  /* com o seletor de idioma no topo, o botão de chamada só cabe em telas largas */
+  .nav__in{gap:18px}
+  .nav__cta{display:none}
+  .nav__lang{margin-right:0}
+  .card--ico{grid-column:span 6}
+  .roster{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .nav__burger{display:block}
+  .nav__m{display:block}
+  .nav__cta{display:none}
+  .nav__lang{display:none}
+  .nav__links{position:absolute;left:12px;right:12px;top:calc(100% + 6px);flex-direction:column;gap:2px;background:#1d0f47;border-radius:18px;padding:10px;box-shadow:0 8px 0 #0c0522,0 24px 40px rgba(6,0,30,.6);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .2s,transform .25s var(--ease),visibility .2s}
+  .nav.is-open .nav__links{opacity:1;visibility:visible;transform:none}
+  .nav__links a{padding:14px 16px;font-size:1.05rem}
+  .hero{align-items:flex-end}
+  .hero{background:var(--night)}
+  .hero__media{bottom:auto;height:60%}
+  .hero__media img{object-position:var(--m,60%) 30%}
+  .hero::before{background:linear-gradient(0deg,#150a33 0%,#150a33 40%,rgba(21,10,51,.82) 50%,rgba(21,10,51,0) 68%)}
+  .hero{min-height:min(100svh,900px)}
+  .hero__in{grid-template-columns:1fr;padding:min(42svh,360px) 0 230px}
+  .hero__box{grid-column:1;align-items:center;text-align:center}
+  .title{align-items:center}
+  .hero__cta{justify-content:center}
+  .hero__note{justify-content:center}
+  .kite{display:none}
+  .hero__places{display:none}
+  .hero__cap{display:inline-flex}
+  .steps li:nth-child(n){margin-left:0}
+  .hero__note{gap:4px 18px;font-size:.84rem}
+  .what__grid,.cast{grid-template-columns:1fr}
+  .cast__art{max-width:400px;margin-inline:auto;width:100%}
+  .ch-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+  .card--img{grid-column:span 12;min-height:340px}
+  .city-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .city--main{min-height:340px}
+  .news-grid{grid-template-columns:1fr;grid-template-rows:none}
+  .post--lead{grid-row:auto}
+  .foot__grid{grid-template-columns:1fr 1fr}
+  .foot__grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap,.hero__in{width:calc(100% - 32px)}
+  .logo__kite{width:32px;height:38px}
+  .logo__txt{font-size:1.16rem}
+  .btn--big{font-size:1.16rem;width:100%}
+  .hero__cta{width:100%;flex-direction:column}
+  .hero__cta .btn{width:100%}
+  .stats li{padding:7px 12px 6px;font-size:.74rem;gap:6px}
+  .stats li b{font-size:1.3rem}
+  .shots__frame{transform:none;padding:7px;border-radius:16px}
+  .shots__thumbs{gap:8px}
+  .card--ico{grid-column:span 12;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:start;padding:22px 20px}
+  .card--ico .ico{grid-row:span 2}
+  .card--ico .card__h{margin-top:0}
+  .card--ico .card__p{grid-column:2}
+  .city-grid{grid-template-columns:1fr;grid-auto-rows:minmax(190px,auto)}
+  .city--main{grid-column:auto;min-height:300px}
+  .post{grid-template-columns:1fr}
+  .post__art{min-height:0;aspect-ratio:16/9}
+  .post__art img{height:150%}
+  .post--lead .post__art img{height:100%}
+  .post--lead .post__art{min-height:0;aspect-ratio:auto}
+  .post--lead .post__art img{min-height:190px}
+  .form{flex-direction:column;padding:10px}
+  .form input{flex:none;width:100%}
+  .form .btn{height:58px}
+  .wait__cta .btn{width:100%}
+  .hero__ctl{right:16px;top:86px;gap:8px}
+  .hero__cap{height:40px;padding:0 12px 0 10px}
+  .hero__cap b{font-size:.95rem}
+  .hero__cap small{font-size:.66rem;letter-spacing:.08em}
+  .hero__pause{width:40px;height:40px}
+  .stats__of a{padding:10px 12px 9px}
+  .steps li{padding:18px 18px 20px 80px}
+  .steps li::before{left:16px;width:48px;height:48px;font-size:1.7rem}
+  .city-more{flex-direction:column;align-items:flex-start;gap:12px;padding:20px}
+  .saga-end{flex-direction:column;gap:8px}
+  .polaroid__emo{right:-6px}
+  .roster{gap:10px}
+  .foot__grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js-rv .rv:not(.in){opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#topo" data-i18n="skip">Pular para o conteúdo</a>
+
+<!-- shared SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="kite" viewBox="0 0 40 46">
+    <path d="M20 31c-2 4 3 5 1 9s-5 3-6 6" fill="none" stroke="#fff3da" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16 39l6-2-1 5z" fill="#ffc933"/>
+    <path d="M20 1 36 15 20 32 4 15z" fill="#e5382d"/>
+    <path d="M20 1 36 15H20z" fill="#ffc933"/>
+    <path d="M20 15h16L20 32z" fill="#ff8a1f"/>
+    <path d="M20 1v14H4z" fill="#ff5a45"/>
+    <path d="M20 1v31M4 15h32" stroke="#5c120f" stroke-width="1.6" fill="none"/>
+  </symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <!-- low-poly ridge: main shape uses currentColor -->
+  <symbol id="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path fill="var(--e2,currentColor)" d="M0 90V52l180-34 210 40 250-50 230 44 260-36 310 30v44z"/>
+    <path fill="currentColor" d="M0 90V70l150-26 230 34 240-48 260 40 250-34 310 26v28z"/>
+  </symbol>
+  <symbol id="slope" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path fill="var(--e2,currentColor)" d="M0 90V20l520 44 920-52v78z"/>
+    <path fill="currentColor" d="M0 90V48l620 30 820-48v60z"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="#topo" aria-label="Brazilian Life, início" data-i18n-attr="aria-label:logo.home">
+      <svg class="logo__kite" aria-hidden="true"><use href="#kite"/></svg>
+      <span class="logo__txt" lang="en"><b class="logo__l1">Brazilian</b><span class="logo__l2"><b>Life</b><i class="stripes"></i></span></span>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="nav__links" id="menu">
+      <li><a href="#o-jogo" data-i18n="nav.game">O jogo</a></li>
+      <li><a href="#historias" data-i18n="nav.stories">Histórias</a></li>
+      <li><a href="#morro-do-sabia">Morro do Sabiá</a></li>
+      <li><a href="#como-se-joga" data-i18n="nav.how">Como se joga</a></li>
+      <li><a href="#diario" data-i18n="nav.diary">Diário</a></li>
+      <li class="nav__m" data-wl="on" hidden><a href="#lista" data-i18n="nav.waitlist">Lista de espera</a></li>
+      <li class="nav__m nav__m--lang" data-langsw hidden><div class="lang " role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label"><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></div></li>
+    </ul>
+    <div class="lang nav__lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label" data-langsw hidden><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></div>
+    <a class="btn btn--sm nav__cta" href="#historias" data-wl="off" data-i18n="cta.stories">Ver as histórias</a>
+    <a class="btn btn--sm nav__cta" href="#lista" data-wl="on" data-i18n="nav.waitlist" hidden>Lista de espera</a>
+  </div>
+</header>
+
+<main id="topo" tabindex="-1">
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="titulo">
+  <!-- slideshow: a 1ª imagem carrega com a página; as outras só quando chega a vez delas (data-src) -->
+  <div class="hero__media" id="heroSlides" aria-hidden="true">
+    <img class="is-on" src="assets/rio_de_janeiro.jpg" width="1280" height="720" alt="" decoding="async" fetchpriority="high" style="--m:58%" data-city="Rio de Janeiro" data-state="primeira história" data-st="first">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/sao_paulo.jpg" width="1280" height="720" alt="" decoding="async" style="--m:52%" data-city="São Paulo" data-state="em breve" data-st="soon">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/salvador.jpg" width="1280" height="720" alt="" decoding="async" style="--m:74%" data-city="Salvador" data-state="em breve" data-st="soon">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/recife.jpg" width="1280" height="720" alt="" decoding="async" style="--m:80%" data-city="Recife" data-state="em breve" data-st="soon">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/belo_horizonte.jpg" width="1280" height="720" alt="" decoding="async" style="--m:60%" data-city="Belo Horizonte" data-state="em breve" data-st="soon">
+  </div>
+  <div class="hero__ctl">
+    <p class="hero__cap"><svg viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg><span class="sr" data-i18n="hero.bg">Na imagem de fundo: </span><b id="heroCity">Rio de Janeiro</b><small id="heroState" data-i18n="st.first">primeira história</small></p>
+    <button class="hero__pause" id="heroPause" type="button" aria-label="Pausar a troca de imagens de fundo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+  </div>
+  <!-- lista de lugares: aparece só com JS (os botões trocam a imagem de fundo) -->
+  <div class="hero__places" id="heroPlaces" hidden>
+    <p id="placesLbl" data-i18n="hero.which">De que Brasil você vem?</p>
+    <ul role="group" aria-labelledby="placesLbl">
+      <li><button type="button" aria-pressed="true">Rio de Janeiro<small data-i18n="st.first">primeira história</small></button></li>
+      <li><button type="button" aria-pressed="false">São Paulo<small data-i18n="st.soon">em breve</small></button></li>
+      <li><button type="button" aria-pressed="false">Salvador<small data-i18n="st.soon">em breve</small></button></li>
+      <li><button type="button" aria-pressed="false">Recife<small data-i18n="st.soon">em breve</small></button></li>
+      <li><button type="button" aria-pressed="false">Belo Horizonte<small data-i18n="st.soon">em breve</small></button></li>
+    </ul>
+  </div>
+  <svg class="kite kite--1" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+  <svg class="kite kite--2" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+
+  <div class="hero__in">
+    <div class="hero__box">
+      <span class="pill"><i></i><span data-i18n="pill">Em desenvolvimento · PC e Mac</span></span>
+      <h1 class="title" id="titulo" lang="en">
+        <span class="title__l1">Brazilian</span>
+        <span class="title__l2"><b>Life</b><i class="stripes" aria-hidden="true"></i></span>
+      </h1>
+      <p class="hero__pitch" data-i18n-html="hero.pitch">Muitas vidas, muitos Brasis. <em>Uma vida de cada vez, do nascimento em diante, e quem escolhe o caminho é você.</em></p>
+      <div class="hero__cta">
+        <a class="btn btn--big" href="changelog.html" data-wl="off"><span data-i18n="cta.diary">Acompanhar o diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn btn--big" href="#lista" data-wl="on" hidden><svg aria-hidden="true"><use href="#mail"/></svg><span data-i18n="cta.waitlist">Entrar na lista de espera</span></a>
+        <a class="btn btn--big btn--ghost" data-x hidden target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#x"/></svg><span data-i18n="x.follow">Seguir no X</span><span class="sr" data-i18n="x.newtab"> (abre em nova aba)</span></a>
+        <a class="btn btn--big btn--ghost" href="#historias" data-nox data-i18n="cta.stories">Ver as histórias</a>
+      </div>
+      <p class="hero__note"><span data-i18n="hero.n1">Uma coleção de histórias de vida</span><span data-i18n="hero.n2">Jogo narrativo em 3D low-poly</span><span data-i18n="hero.n3">Textos em PT e EN</span></p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <ul aria-label="A primeira história em números" data-i18n-attr="aria-label:stats.label">
+      <li class="stats__of"><a href="#morro-do-sabia" data-i18n="stats.first">Primeira história: Morro do Sabiá</a></li>
+      <li><b>3</b> <span data-i18n="n.chapters">capítulos</span></li>
+      <li><b>87</b> <span data-i18n="n.scenes">cenas</span></li>
+      <li><b>8</b> <span data-i18n="n.endings">finais</span></li>
+    </ul>
+  </div>
+
+  <!-- blocky skyline, colour of the next section -->
+  <svg class="skyline" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="#1f0f52">
+      <path d="M0 170V96h46V70h58v34h40V58h74v30h34V44h66v40h52V66h44v32h60V52h80v36h38V74h62v28h50V60h70v30h44V40h64v44h56V68h48v30h54V54h76v34h40V78h60v26h52V62h68v30h46V46h62v124z"/>
+    </g>
+    <g fill="#2c1570">
+      <path d="M0 170v-48h70v-22h62v30h54v-40h76v28h40v-18h58v34h66v-44h70v30h48v-20h64v36h58v-46h72v32h44v-16h60v30h62v-42h74v28h46v-20h56v34h60v-40h70v30h50v-18h66v32h54v-44h60v114z"/>
+    </g>
+    <g fill="#ffb347">
+      <rect x="150" y="104" width="12" height="12"/><rect x="214" y="92" width="12" height="12"/><rect x="392" y="108" width="12" height="12"/><rect x="470" y="84" width="12" height="12"/><rect x="640" y="112" width="12" height="12"/><rect x="756" y="88" width="12" height="12"/><rect x="930" y="100" width="12" height="12"/><rect x="1040" y="104" width="12" height="12"/><rect x="1180" y="96" width="12" height="12"/><rect x="1300" y="86" width="12" height="12"/><rect x="1392" y="110" width="12" height="12"/>
+    </g>
+    <g fill="#2f6fd6">
+      <rect x="244" y="52" width="22" height="12" rx="2"/><rect x="826" y="32" width="22" height="12" rx="2"/><rect x="1226" y="50" width="22" height="12" rx="2"/>
+    </g>
+  </svg>
+</section>
+
+<!-- ================= O JOGO ================= -->
+<section class="sec what" id="o-jogo" aria-labelledby="h-jogo">
+  <div class="wrap what__grid">
+    <div>
+      <span class="eyebrow rv" data-i18n="nav.game">O jogo</span>
+      <h2 class="h2 rv" id="h-jogo" style="--d:.05s" data-i18n-html="game.h">Uma coleção de vidas brasileiras. <span>Cada uma, do começo.</span></h2>
+      <p class="lead rv" style="--d:.1s" data-i18n-html="game.lead"><strong lang="en">Brazilian Life</strong> é um jogo de histórias sobre gente comum, contado em capítulos e montado em 3D low-poly. Cada história acompanha uma vida desde o nascimento, num canto diferente do Brasil.</p>
+      <p class="lead lead--sm rv" style="--d:.15s" data-i18n="game.sm">As histórias não dependem uma da outra: são vidas diferentes, em lugares diferentes, e um mesmo estado pode ter mais de uma.</p>
+    </div>
+    <ol class="steps rv" style="--d:.1s">
+      <li style="--c:var(--red);--cd:var(--red-d)"><b data-i18n="step1.h">Escolha de que Brasil você vem</b><span data-i18n="step1.p">Cada história nasce num lugar. A primeira é no Rio de Janeiro, e outras estão a caminho.</span></li>
+      <li style="--c:var(--orange);--cd:var(--orange-d)"><b data-i18n="step2.h">Comece do começo</b><span data-i18n="step2.p">Toda vida do jogo começa no dia do nascimento, antes de qualquer escolha ser sua.</span></li>
+      <li style="--c:var(--violet-3);--cd:#3c1fa8"><b data-i18n="step3.h">Viva capítulo por capítulo</b><span data-i18n="step3.p">Cada capítulo é um pedaço da vida. O que você decide num deles, o seguinte lembra.</span></li>
+    </ol>
+  </div>
+  <svg class="edge" style="color:#c7285a;--e2:#e8457d" aria-hidden="true"><use href="#slope"/></svg>
+</section>
+
+<!-- ================= AS HISTÓRIAS ================= -->
+<section class="sec cities" id="historias" aria-labelledby="h-hist">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv" data-i18n="st.eyebrow">As histórias</span>
+      <h2 class="h2 rv" id="h-hist" style="--d:.05s" data-i18n="st.h">O Brasil não cabe numa vida só.</h2>
+      <p class="lead rv" style="--d:.1s" data-i18n="st.lead">Por isso o jogo é uma coleção. A primeira história já tem três capítulos escritos. As outras ainda vão nascer, cada uma num canto do país.</p>
+    </div>
+    <div class="city-grid">
+      <article class="city city--main rv" aria-labelledby="st-sabia">
+        <video id="sabiaVideo" muted loop playsinline preload="none" poster="assets/capa.jpg" aria-hidden="true" tabindex="-1">
+          <source src="assets/hero.mp4" type="video/mp4">
+        </video>
+        <span class="city__flag" data-i18n="st.first.cap">Primeira história</span>
+        <button class="hero__pause city__pause" id="sabiaPause" type="button" aria-label="Pausar o vídeo da capa" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+        <div class="city__body">
+          <span class="city__kicker">Rio de Janeiro · 1989</span>
+          <h3 class="city__name" id="st-sabia">Morro do Sabiá</h3>
+          <p class="city__sub" data-i18n="sabia.sub">Uma vida que começa numa noite de chuva, no alto de um morro do Rio.</p>
+          <div class="city__chips"><span class="chip" data-i18n="chip.3ch">3 capítulos</span><span class="chip" data-i18n="chip.87">87 cenas</span><span class="chip" data-i18n="chip.8">8 finais</span></div>
+          <a class="btn btn--sm city__go" href="#morro-do-sabia"><span data-i18n="sabia.go">Conhecer esta história</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="city city--soon rv" style="--d:.06s">
+        <img src="assets/sao_paulo.jpg" width="1280" height="720" alt="São Paulo ao anoitecer, com prédios, viaduto e trânsito na chuva" data-i18n-attr="alt:alt.sp" loading="lazy" decoding="async">
+        <span class="city__flag" data-i18n="st.soon.cap">Em breve</span>
+        <div class="city__body"><h3 class="city__name"><small data-i18n="st.from">Uma história de</small>São Paulo</h3></div>
+      </article>
+      <article class="city city--soon rv" style="--d:.12s">
+        <img src="assets/salvador.jpg" width="1280" height="720" alt="Salvador: ladeira de casarões coloridos com igreja e o mar ao fundo" data-i18n-attr="alt:alt.ssa" loading="lazy" decoding="async">
+        <span class="city__flag" data-i18n="st.soon.cap">Em breve</span>
+        <div class="city__body"><h3 class="city__name"><small data-i18n="st.from">Uma história de</small>Salvador</h3></div>
+      </article>
+      <article class="city city--soon rv" style="--d:.18s">
+        <img src="assets/recife.jpg" width="1280" height="720" alt="Recife: casario colorido à beira do rio, com ponte e barcos" data-i18n-attr="alt:alt.rec" loading="lazy" decoding="async">
+        <span class="city__flag" data-i18n="st.soon.cap">Em breve</span>
+        <div class="city__body"><h3 class="city__name"><small data-i18n="st.from">Uma história do</small>Recife</h3></div>
+      </article>
+      <article class="city city--soon rv" style="--d:.24s">
+        <img src="assets/belo_horizonte.jpg" width="1280" height="720" alt="Belo Horizonte ao entardecer, vista de uma ladeira com ipê amarelo e mesa de bar" data-i18n-attr="alt:alt.bh" loading="lazy" decoding="async">
+        <span class="city__flag" data-i18n="st.soon.cap">Em breve</span>
+        <div class="city__body"><h3 class="city__name"><small data-i18n="st.from">Uma história de</small>Belo Horizonte</h3></div>
+      </article>
+    </div>
+    <article class="city-more rv" style="--d:.1s">
+      <svg width="44" height="50" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+      <div><h3 class="city-more__h" data-i18n="more.h">E mais histórias a caminho</h3><p class="city-more__p" data-i18n="more.p">A coleção não para nessas cidades, e um mesmo estado pode ganhar mais de uma história. Ainda não há títulos nem datas para contar.</p></div>
+    </article>
+  </div>
+  <svg class="edge" style="color:#150a33;--e2:#7a1f6b" aria-hidden="true"><use href="#ridge"/></svg>
+</section>
+
+<!-- ================= PRIMEIRA HISTÓRIA: MORRO DO SABIÁ (abertura + capítulos + gente) ================= -->
+<div class="saga-block">
+<section class="sec saga" id="morro-do-sabia" aria-labelledby="h-sabia">
+  <div class="wrap what__grid">
+    <div>
+      <span class="saga__stamp rv" data-i18n="st.first.cap">Primeira história</span>
+      <h2 class="h2 saga__title rv" id="h-sabia" style="--d:.05s">Morro do Sabiá</h2>
+      <p class="saga__place rv" style="--d:.08s" data-i18n="saga.place">Rio de Janeiro, de 1989 a 2004</p>
+      <p class="lead rv" style="--d:.1s" data-i18n="saga.lead">Fevereiro de 1989, noite de chuva no Rio de Janeiro. Uma criança nasce no alto do Morro do Sabiá, e essa criança é você. São três capítulos já escritos, da primeira noite aos quinze anos.</p>
+      <ul class="nums rv" style="--d:.15s" aria-label="Morro do Sabiá em números" data-i18n-attr="aria-label:saga.nums">
+        <li><b>3</b> <span data-i18n="n.chapters">capítulos</span></li>
+        <li><b>87</b> <span data-i18n="n.scenes">cenas</span></li>
+        <li><b>8</b> <span data-i18n="n.endings">finais</span></li>
+      </ul>
+      <p class="saga__note rv" style="--d:.2s" data-i18n="saga.note">Narração em português no capítulo 1 e em parte do 2.</p>
+    </div>
+    <div class="shots rv" style="--d:.1s">
+      <div class="shots__frame" data-tag="Tela real do jogo" data-i18n-attr="data-tag:shots.tag">
+        <img class="shots__img" id="shotImg" src="assets/telas/chega_3.jpg" width="1280" height="720" alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e a família tomando café" loading="lazy" decoding="async">
+      </div>
+      <p class="shots__cap" id="shotCap" aria-live="polite">Café com leite na laje. Dona Zefa sobe a escada com duas canecas e um pão dividido ao meio.</p>
+      <div class="shots__thumbs" role="group" aria-label="Escolher tela do jogo" data-i18n-attr="aria-label:shots.pick">
+        <button class="thumb" aria-pressed="true" data-k="1" data-src="assets/telas/chega_3.jpg" data-alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e a família tomando café" data-cap="Café com leite na laje. Dona Zefa sobe a escada com duas canecas e um pão dividido ao meio."><img src="assets/telas/chega_3.jpg" alt="Laje de manhã" data-i18n-attr="alt:shot.1.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="false" data-k="2" data-src="assets/telas/emocao_1.jpg" data-alt="Tela do jogo: o barraco à noite, com Dona Zefa falando e seu retrato ao lado do texto" data-cap="O barraco, na noite da chuva. O retrato de Dona Zefa muda junto com o que ela sente."><img src="assets/telas/emocao_1.jpg" alt="Barraco à noite" data-i18n-attr="alt:shot.2.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="false" data-k="3" data-src="assets/telas/caderno_c3.jpg" data-alt="Tela do jogo: cena ilustrada no portão do colégio, com as escolhas escritas em papel de caderno" data-cap="Primeiro dia no colégio novo. As escolhas chegam escritas em folha de caderno."><img src="assets/telas/caderno_c3.jpg" alt="Portão do colégio" data-i18n-attr="alt:shot.3.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="false" data-k="4" data-src="assets/telas/fala_3.jpg" data-alt="Tela do jogo: uma criança na porta de casa vendo a mãe descer a ladeira de madrugada, antes de o dia clarear" data-cap="Março de 1995. A mãe desce para o trabalho e a chave fica no seu pescoço."><img src="assets/telas/fala_3.jpg" alt="A porta de casa de madrugada" data-i18n-attr="alt:shot.4.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+  </div>
+  <svg class="edge" style="color:#ffc933;--e2:#ff8a1f" aria-hidden="true"><use href="#ridge"/></svg>
+</section>
+
+<!-- ----- Morro do Sabiá: capítulos ----- -->
+<section class="sec chapters" id="capitulos" aria-labelledby="h-cap">
+  <div class="wrap">
+    <div class="head head--c">
+      <span class="eyebrow rv" data-i18n="ch.eyebrow">Morro do Sabiá · Os capítulos</span>
+      <h2 class="h2 rv" id="h-cap" style="--d:.05s" data-i18n="ch.h">Três capítulos. Quinze anos. Oito finais.</h2>
+      <p class="lead rv" style="--d:.1s" data-i18n="ch.lead">Cada capítulo é um pedaço da vida, com começo, meio e fim. Os capítulos 2 e 3 têm quatro jeitos de terminar cada um, e o que você leva de um, o seguinte lembra.</p>
+    </div>
+    <div class="ch-grid">
+      <article class="ch rv">
+        <div class="ch__art"><img src="assets/cenas/c1_pipa.jpg" width="1280" height="720" alt="Na laje, ao pôr do sol, um pai agachado mostra uma pipa a uma criança pequena" data-i18n-attr="alt:ch1.alt" loading="lazy" decoding="async"></div>
+        <span class="ch__num" aria-hidden="true">1</span><span class="ch__years">1989 – 1995</span>
+        <div class="ch__body">
+          <span class="ch__kicker" data-i18n="ch1.k">Capítulo 1</span>
+          <h3 class="ch__title" data-i18n="ch1.t">Antes de você escolher</h3>
+          <p class="ch__txt" data-i18n="ch1.p">Uma noite de chuva, um nome no cartório, uma final de Copa na rua. A vida começa antes de você decidir qualquer coisa, e mesmo assim já é sua.</p>
+          <div class="ch__meta"><span class="chip chip--c" data-i18n="chip.22">22 cenas</span><span class="chip" data-i18n="chip.c1">Do nascimento à escola</span></div>
+        </div>
+      </article>
+      <article class="ch rv" style="--d:.1s">
+        <div class="ch__art"><img src="assets/cenas/c2_chave.jpg" width="1280" height="720" alt="Uma criança de costas na porta de casa, com a chave no pescoço, vê a mãe descer a ladeira de madrugada, antes de o dia clarear" data-i18n-attr="alt:ch2.alt" loading="lazy" decoding="async"></div>
+        <span class="ch__num" aria-hidden="true">2</span><span class="ch__years">1995 – 1999</span>
+        <div class="ch__body">
+          <span class="ch__kicker" data-i18n="ch2.k">Capítulo 2</span>
+          <h3 class="ch__title" data-i18n="ch2.t">A chave no pescoço</h3>
+          <p class="ch__txt" data-i18n="ch2.p">A mãe sai cedo para costurar e a casa fica com você. A rua ensina depressa, e cada porta que se abre no morro cobra alguma coisa na saída.</p>
+          <div class="ch__meta"><span class="chip chip--c" data-i18n="chip.4">4 finais</span><span class="chip" data-i18n="chip.c2">Dos 6 aos 10 anos</span></div>
+        </div>
+      </article>
+      <article class="ch rv" style="--d:.2s">
+        <div class="ch__art"><img src="assets/cenas/c3_debutante.jpg" width="1280" height="720" alt="Festa de quinze anos na laje, com luzinhas, bolo e uma moça de vestido amarelo dançando" data-i18n-attr="alt:ch3.alt" loading="lazy" decoding="async"></div>
+        <span class="ch__num" aria-hidden="true">3</span><span class="ch__years">2000 – 2004</span>
+        <div class="ch__body">
+          <span class="ch__kicker" data-i18n="ch3.k">Capítulo 3</span>
+          <h3 class="ch__title" data-i18n="ch3.t">Quem fica</h3>
+          <p class="ch__txt" data-i18n="ch3.p">Escola no asfalto, baile, culto, festa de quinze anos na laje. Crescer é descobrir quem fica do seu lado, e de que lado você fica.</p>
+          <div class="ch__meta"><span class="chip chip--c" data-i18n="chip.4">4 finais</span><span class="chip" data-i18n="chip.c3">Dos 11 aos 15 anos</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="ch-next rv"><svg width="30" height="34" aria-hidden="true"><use href="#kite"/></svg><span data-i18n-html="ch.next"><b>A vida continua.</b> Os próximos capítulos do Sabiá estão sendo escritos.</span></p>
+  </div>
+  <svg class="edge" style="color:#fff3da;--e2:#ffe39a" aria-hidden="true"><use href="#slope"/></svg>
+</section>
+
+<!-- ----- Morro do Sabiá: gente ----- -->
+<section class="sec people" id="gente" aria-labelledby="h-gente">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv" data-i18n="pp.eyebrow">Morro do Sabiá · A gente</span>
+      <h2 class="h2 rv" id="h-gente" style="--d:.05s" data-i18n="pp.h">Ninguém cresce sem companhia.</h2>
+      <p class="lead rv" style="--d:.1s" data-i18n="pp.lead">Família, vizinhança, escola, esquina. Cada pessoa tem um rosto para cada momento. Passe o mouse ou toque numa emoção e veja o rosto mudar.</p>
+    </div>
+    <div class="cast rv" style="--d:.1s">
+      <div class="cast__art">
+        <div class="polaroid">
+          <div class="polaroid__pic">
+            <img id="faceA" src="assets/retratos/zefa.jpg" width="512" height="512" alt="Retrato de Dona Zefa" loading="lazy" decoding="async">
+            <img id="faceB" class="is-out" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="512" height="512" alt="" aria-hidden="true">
+          </div>
+          <div class="polaroid__name" id="polName">Dona Zefa</div>
+          <span class="polaroid__emo" id="polEmo">Calma</span>
+        </div>
+      </div>
+      <div class="cast__info">
+        <div class="cast__role" id="castRole">Avó</div>
+        <h3 class="cast__name" id="castName">Dona Zefa</h3>
+        <p class="cast__bio" id="castBio"></p>
+        <p class="cast__quote" id="castQuote"></p>
+        <div class="cast__label" id="emoLabel">Como ela está agora</div>
+        <div class="emos" id="emos" role="group" aria-labelledby="emoLabel"></div>
+        <div class="roster" id="roster" role="group" aria-label="Escolher personagem" data-i18n-attr="aria-label:pp.pick"></div>
+        <p class="sr" id="castStatus" role="status"></p>
+      </div>
+    </div>
+    <p class="saga-end rv"><svg width="30" height="34" aria-hidden="true"><use href="#kite"/></svg><span data-i18n-html="pp.end"><b>Essa é uma das histórias.</b> O Sabiá é só o primeiro lugar da coleção. <a href="#historias">Ver as outras que vêm aí</a></span></p>
+  </div>
+  <svg class="edge" style="color:#150a33;--e2:#6a3fe0" aria-hidden="true"><use href="#ridge"/></svg>
+</section>
+</div>
+
+<!-- ================= COMO SE JOGA ================= -->
+<section class="sec feats" id="como-se-joga" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="head head--c">
+      <span class="eyebrow rv" data-i18n="nav.how">Como se joga</span>
+      <h2 class="h2 rv" id="h-feat" style="--d:.05s" data-i18n="how.h">Feito de cenas pequenas e escolhas que pesam.</h2>
+      <p class="lead rv" style="--d:.1s" data-i18n="how.lead">É assim em qualquer história da coleção. As imagens abaixo são da primeira, Morro do Sabiá.</p>
+    </div>
+    <div class="bento">
+      <article class="card card--img rv">
+        <img src="assets/telas/chega_7.jpg" width="1280" height="720" alt="Tela do jogo: uma laje em 3D low-poly, com varal, caixa-d'água e personagens em blocos" data-i18n-attr="alt:f1.alt" loading="lazy" decoding="async">
+        <div class="card__body"><span class="card__tag" data-i18n="f1.tag">Lugares em 3D</span><h3 class="card__h" data-i18n="f1.h">Entre na casa e mexa nas coisas</h3><p class="card__p" data-i18n="f1.p">Os lugares de cada história são lugares por onde dá para andar: você anda, olha, senta, abre a janela, e decide a cena usando o que encontrou.</p></div>
+      </article>
+      <article class="card card--img rv" style="--d:.1s">
+        <img src="assets/cenas/c1_penaltis.jpg" width="1280" height="720" alt="Cena ilustrada: uma rua inteira reunida em volta de uma televisão durante os pênaltis de 1994" data-i18n-attr="alt:f2.alt" loading="lazy" decoding="async">
+        <div class="card__body"><span class="card__tag" data-i18n="f2.tag">Cenas ilustradas</span><h3 class="card__h" data-i18n="f2.h">Momentos que param a rua</h3><p class="card__p" data-i18n="f2.p">Os grandes instantes de uma vida ganham um quadro só deles, pintado como ilustração.</p></div>
+      </article>
+      <article class="card card--ico rv" style="--c:var(--red);--cd:var(--red-d)">
+        <div class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V16M16 16 7 7M16 16l9-9M7 7v6M7 7h6M25 7v6M25 7h-6"/></svg></div>
+        <h3 class="card__h" data-i18n="f3.h">Escolhas que mudam o caminho</h3><p class="card__p" data-i18n="f3.p">Um capítulo pode terminar de mais de um jeito. O que você fez volta para cobrar, ou para agradecer.</p>
+      </article>
+      <article class="card card--ico rv" style="--c:var(--violet-3);--cd:#3c1fa8;--d:.06s">
+        <div class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M11.500 19.500c2.500 3 6.500 3 9 0"/><path d="M12 12.500v1M20 12.500v1"/></svg></div>
+        <h3 class="card__h" data-i18n="f4.h">Rosto e emoção nas falas</h3><p class="card__p" data-i18n="f4.p">As falas vêm com o retrato de quem fala, com a emoção daquele instante.</p>
+      </article>
+      <article class="card card--ico rv" style="--c:var(--orange);--cd:var(--orange-d);--d:.12s">
+        <div class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13v6h5l7 6V7l-7 6z"/><path d="M22 12c1.500 2.500 1.500 5.500 0 8M25.500 9c3 4.500 3 9.500 0 14"/></svg></div>
+        <h3 class="card__h" data-i18n="f5.h">Narração em português</h3><p class="card__p" data-i18n="f5.p">Uma voz lê a história com você, do jeito que se conta caso na cozinha. Por enquanto, no capítulo 1 e em parte do 2 da primeira história.</p>
+      </article>
+      <article class="card card--ico rv" style="--c:var(--pink);--cd:#9c1f4a;--d:.18s">
+        <div class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h13v11h-6l-4 4v-4H5z"/><path d="M21 13h6v10h-2v3l-3-3h-5v-2"/></svg></div>
+        <h3 class="card__h" data-i18n="f6.h">Português e inglês</h3><p class="card__p" data-i18n="f6.p">Todo o texto nas duas línguas. Dá para trocar no meio da história.</p>
+      </article>
+    </div>
+  </div>
+  <svg class="edge" style="color:#2c1570;--e2:#3d1f96" aria-hidden="true"><use href="#slope"/></svg>
+</section>
+
+<!-- ================= DIÁRIO ================= -->
+<section class="sec news" id="diario" aria-labelledby="h-dia">
+  <div class="wrap">
+    <div class="news__top">
+      <div class="head">
+        <span class="eyebrow rv" data-i18n="foot.diary">Diário de desenvolvimento</span>
+        <h2 class="h2 rv" id="h-dia" style="--d:.05s" data-i18n="news.h">O jogo crescendo, dia a dia.</h2>
+      </div>
+      <a class="btn btn--violet rv" href="changelog.html"><span data-i18n="news.all">Ver o diário todo</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="news-grid">
+      <a class="post post--lead rv" href="changelog.html#rostos-com-emocao">
+        <div class="post__art"><img src="assets/retratos/zefa_alegre.jpg" width="512" height="512" alt="Dona Zefa sorrindo" data-i18n-attr="alt:n1.a1" loading="lazy" decoding="async"><img src="assets/retratos/rosangela_preocupada.jpg" width="512" height="512" alt="Rosângela preocupada" data-i18n-attr="alt:n1.a2" loading="lazy" decoding="async"><img src="assets/retratos/jaque_menina_surpresa.jpg" width="512" height="512" alt="Jaque surpresa" data-i18n-attr="alt:n1.a3" loading="lazy" decoding="async"><img src="assets/retratos/jorge_triste.jpg" width="512" height="512" alt="Jorge triste" data-i18n-attr="alt:n1.a4" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.visual">Visual</span><h3 class="post__h" data-i18n="n1.h">Rostos com emoção nas falas</h3><p class="post__p" data-i18n="n1.p">Agora as falas aparecem com o retrato de quem está falando, e o rosto acompanha a cena: alegria, carinho, preocupação, tristeza, raiva, surpresa.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      </a>
+      <a class="post rv" href="changelog.html#zefa-sobe-a-escada" style="--d:.08s">
+        <div class="post__art"><img src="assets/cenas/c1_cafe.jpg" width="1280" height="720" alt="Dona Zefa sentada num caixote na laje, servindo café para as crianças" data-i18n-attr="alt:n2.alt" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.visual">Visual</span><h3 class="post__h" data-i18n="n2.h">Dona Zefa agora sobe a escada da laje</h3><p class="post__p" data-i18n="n2.p">No café da manhã ela chega andando, atravessa a laje e senta no caixote.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      </a>
+      <a class="post rv" href="changelog.html#capitulo-3" style="--d:.16s">
+        <div class="post__art"><img src="assets/cenas/c3_pedro_ii.jpg" width="1280" height="720" alt="Portão de um colégio antigo no primeiro dia de aula" data-i18n-attr="alt:n3.alt" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.story">História</span><h3 class="post__h" data-i18n="n3.h">Capítulo 3: Quem fica</h3><p class="post__p" data-i18n="n3.p">De 2000 a 2004, dos 11 aos 15 anos. Quatro finais novos.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LISTA DE ESPERA ================= -->
+<section class="wait" id="lista" aria-labelledby="h-lista">
+  <img class="wait__bg" src="assets/cenas/c2_virada.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+  <div class="wrap">
+    <span class="pill rv"><i></i><span data-i18n="pill">Em desenvolvimento · PC e Mac</span></span>
+    <h2 class="h2 rv" id="h-lista" style="--d:.05s" data-wl-text="Guarde seu lugar." data-wl-i18n="wait.h.on" data-i18n="wait.h">Tem muita vida ainda por escrever.</h2>
+    <p class="lead rv" style="--d:.1s" data-wl-text="O jogo ainda não está à venda. Deixe seu e-mail e a gente avisa quando tiver novidade." data-wl-i18n="wait.lead.on" data-i18n="wait.lead">A lista de espera ainda não abriu. Enquanto isso, o diário conta tudo o que muda no jogo.</p>
+    <!-- lista fechada (SITE.waitlistEndpoint vazio): só o caminho para o diário -->
+    <p class="wait__cta rv" style="--d:.15s" data-wl="off">
+      <a class="btn" href="changelog.html"><span data-i18n="cta.diary">Acompanhar o diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="btn btn--dark" data-x hidden target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#x"/></svg><span data-i18n="x.follow">Seguir no X</span><span class="sr" data-i18n="x.newtab"> (abre em nova aba)</span></a>
+    </p>
+    <!-- lista aberta (SITE.waitlistEndpoint preenchido): o formulário envia o e-mail de verdade -->
+    <div data-wl="on" hidden>
+      <form class="form" id="form" novalidate>
+        <label class="sr" for="email" data-i18n="form.label">Seu e-mail</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="seu@email.com" data-i18n-attr="placeholder:form.placeholder" required>
+        <button class="btn" type="submit" data-i18n="form.send">Entrar na lista</button>
+      </form>
+      <p class="form__err" id="formErr" role="alert" data-i18n="form.err" hidden>Não deu para anotar seu e-mail agora. Tente de novo daqui a pouco.</p>
+      <div class="form__ok" id="formOk" role="status" tabindex="-1" data-i18n-html="form.ok"><b>Anotado. Obrigado!</b>Quando tiver novidade do jogo, a gente avisa por e-mail.</div>
+      <p class="wait__alt" data-x hidden><span data-i18n="wait.alt">Prefere acompanhar de perto?</span><a class="btn btn--sm btn--dark" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#x"/></svg><span data-i18n="x.follow">Seguir no X</span><span class="sr" data-i18n="x.newtab"> (abre em nova aba)</span></a></p>
+      <p class="wait__small" data-i18n="wait.small">Só avisos do jogo. Nada de spam.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="logo" href="#topo" aria-label="Brazilian Life, voltar ao topo" data-i18n-attr="aria-label:logo.top">
+          <svg class="logo__kite" aria-hidden="true"><use href="#kite"/></svg>
+          <span class="logo__txt" lang="en"><b class="logo__l1">Brazilian</b><span class="logo__l2"><b>Life</b><i class="stripes"></i></span></span>
+        </a>
+        <p data-i18n="foot.about">Uma coleção de histórias de vida, de vários cantos do Brasil, para jogar capítulo por capítulo. Feito por uma pessoa só, com muito café.</p>
+        <div class="plat" role="group" aria-label="Plataformas" data-i18n-attr="aria-label:foot.plat">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM9 18h6v2H9z"/></svg>PC</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM2 18h20v2H2z"/></svg>Mac</span>
+          <span data-i18n="foot.dev">Em desenvolvimento</span>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="foot.h.game">O jogo</h3>
+        <ul><li><a href="#o-jogo" data-i18n="foot.what">O que é</a></li><li><a href="#historias" data-i18n="nav.stories">Histórias</a></li><li><a href="#morro-do-sabia">Morro do Sabiá</a></li><li><a href="#como-se-joga" data-i18n="nav.how">Como se joga</a></li></ul>
+      </div>
+      <div>
+        <h3 data-i18n="foot.h.follow">Acompanhe</h3>
+        <ul><li><a href="changelog.html" data-i18n="foot.diary">Diário de desenvolvimento</a></li><li><a href="#diario" data-i18n="foot.latest">Últimas novidades</a></li><li data-wl="on" hidden><a href="#lista" data-i18n="nav.waitlist">Lista de espera</a></li><li data-x hidden><a target="_blank" rel="noopener">X<span class="sr"> (abre em nova aba)</span></a></li></ul>
+      </div>
+    </div>
+    <div class="foot__bar"><span data-i18n="foot.copy">© 2026 Brazilian Life. O Morro do Sabiá e seus moradores são ficção.</span><span class="lang lang--foot" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label" data-langsw hidden><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></span><noscript><span>Português · English</span></noscript></div>
+  </div>
+</footer>
+
+<script>
+/* ================= CONFIGURAÇÃO DO SITE =================
+   O mesmo bloco existe em index.html e em changelog.html: mude nos dois.
+   xUrl             endereço do perfil do jogo no X (ex.: 'https://x.com/perfil').
+                    Vazio = nenhum botão "Seguir no X" aparece.
+   waitlistEndpoint endereço que recebe o e-mail da lista de espera por POST
+                    (campo "email"; precisa responder com sucesso, 2xx).
+                    Vazio = a lista de espera fica fechada e os botões levam ao diário. */
+var SITE = { xUrl: '', waitlistEndpoint: '' };
+
+(function(){
+  var d=document,root=d.documentElement,qs=new URLSearchParams(location.search);
+  var isStatic=qs.has('static');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var R='assets/retratos/';
+  function each(sel,fn){[].forEach.call(d.querySelectorAll(sel),fn)}
+
+  /* ---- config: X e lista de espera ---- */
+  var hasX=!!SITE.xUrl,hasWl=!!SITE.waitlistEndpoint;
+  each('[data-wl]',function(el){if((el.getAttribute('data-wl')==='on')===hasWl)el.hidden=false;else el.remove()});
+  each('[data-wl-text]',function(el){if(hasWl){el.textContent=el.getAttribute('data-wl-text');if(el.hasAttribute('data-wl-i18n'))el.setAttribute('data-i18n',el.getAttribute('data-wl-i18n'))}});
+  each('[data-x]',function(el){
+    if(!hasX){el.remove();return}
+    el.hidden=false;
+    (el.tagName==='A'?[el]:[].slice.call(el.querySelectorAll('a'))).forEach(function(a){a.href=SITE.xUrl});
+  });
+  each('[data-nox]',function(el){if(hasX)el.remove()});
+
+  /* ================= INGLÊS =================
+     Texto em inglês de tudo o que tem data-i18n / data-i18n-html / data-i18n-attr no HTML e do que o script monta.
+     O português é o próprio HTML. Chave nova no HTML = linha nova aqui (senão o texto fica em português). */
+  var EN={
+    "meta.title": "Brazilian Life — many lives, many Brazils",
+    "meta.desc": "Brazilian Life is a narrative game in low-poly 3D: a collection of life stories from all over Brazil, each one starting at birth and unfolding chapter by chapter. In development for PC and Mac.",
+    "lang.label": "Language",
+    "skip": "Skip to content",
+    "nav.open": "Open menu",
+    "nav.close": "Close menu",
+    "nav.game": "The game",
+    "nav.stories": "Stories",
+    "nav.how": "How it plays",
+    "nav.diary": "Diary",
+    "nav.waitlist": "Waitlist",
+    "pill": "In development · PC and Mac",
+    "x.follow": "Follow on X",
+    "x.newtab": " (opens in a new tab)",
+    "wait.h.on": "Save your place.",
+    "wait.lead.on": "The game isn’t out yet. Leave your email and we’ll let you know when there’s news.",
+    "form.label": "Your email",
+    "form.placeholder": "you@email.com",
+    "form.send": "Join the list",
+    "form.err": "We couldn’t save your email just now. Please try again in a little while.",
+    "form.ok": "<b>Got it. Thank you!</b>When there’s news about the game, we’ll send you an email.",
+    "form.invalid": "Please enter a valid email address.",
+    "form.sending": "Sending…",
+    "wait.alt": "Rather follow along up close?",
+    "wait.small": "Game news only. No spam.",
+    "foot.about": "A collection of life stories from all over Brazil, to play chapter by chapter. Made by one person, with a lot of coffee.",
+    "foot.plat": "Platforms",
+    "foot.dev": "In development",
+    "foot.h.game": "The game",
+    "foot.what": "What it is",
+    "foot.h.follow": "Follow along",
+    "foot.diary": "Development diary",
+    "foot.copy": "© 2026 Brazilian Life. Morro do Sabiá and the people who live there are fictional.",
+    "logo.home": "Brazilian Life, home",
+    "logo.top": "Brazilian Life, back to top",
+    "cta.stories": "See the stories",
+    "cta.diary": "Follow the diary",
+    "cta.waitlist": "Join the waitlist",
+    "hero.bg": "In the background image: ",
+    "hero.which": "Which Brazil are you from?",
+    "hero.pause": "Pause the background slideshow",
+    "hero.resume": "Resume the background slideshow",
+    "st.first": "first story",
+    "st.soon": "coming soon",
+    "hero.pitch": "Many lives, many Brazils. <em>One life at a time, from the day you’re born, and the path is yours to choose.</em>",
+    "hero.n1": "A collection of life stories",
+    "hero.n2": "A narrative game in low-poly 3D",
+    "hero.n3": "Text in English and Portuguese",
+    "stats.label": "The first story in numbers",
+    "stats.first": "First story: Morro do Sabiá",
+    "n.chapters": "chapters",
+    "n.scenes": "scenes",
+    "n.endings": "endings",
+    "game.h": "A collection of Brazilian lives. <span>Each one, from the very start.</span>",
+    "game.lead": "<strong>Brazilian Life</strong> is a game of stories about ordinary people, told in chapters and built in low-poly 3D. Each story follows one life from birth, in a different corner of Brazil.",
+    "game.sm": "The stories stand on their own: different lives in different places, and a single state may be home to more than one.",
+    "step1.h": "Choose which Brazil you come from",
+    "step1.p": "Every story is born somewhere. The first is in Rio de Janeiro, and more are on the way.",
+    "step2.h": "Start at the beginning",
+    "step2.p": "Every life in the game begins on the day of birth, before any choice is yours to make.",
+    "step3.h": "Live it chapter by chapter",
+    "step3.p": "Each chapter is a piece of a life. What you decide in one, the next one remembers.",
+    "st.eyebrow": "The stories",
+    "st.h": "Brazil doesn’t fit in a single life.",
+    "st.lead": "That’s why the game is a collection. The first story already has three chapters written. The others are yet to be born, each in its own corner of the country.",
+    "st.first.cap": "First story",
+    "st.soon.cap": "Coming soon",
+    "st.from": "A story from",
+    "sabia.sub": "A life that begins on a rainy night, high on a hillside in Rio.",
+    "sabia.go": "Explore this story",
+    "sabia.pause": "Pause the cover video",
+    "sabia.play": "Play the cover video",
+    "chip.3ch": "3 chapters",
+    "chip.87": "87 scenes",
+    "chip.8": "8 endings",
+    "chip.22": "22 scenes",
+    "chip.4": "4 endings",
+    "chip.c1": "From birth to school",
+    "chip.c2": "Ages 6 to 10",
+    "chip.c3": "Ages 11 to 15",
+    "alt.sp": "São Paulo at nightfall, with tower blocks, a viaduct and traffic in the rain",
+    "alt.ssa": "Salvador: a steep street of colourful old townhouses, with a church and the sea beyond",
+    "alt.rec": "Recife: colourful old houses along the river, with a bridge and boats",
+    "alt.bh": "Belo Horizonte at dusk, seen from a steep street with a yellow ipê tree and a bar table",
+    "more.h": "And more stories on the way",
+    "more.p": "The collection doesn’t end with these cities, and a single state may get more than one story. There are no titles or dates to share yet.",
+    "saga.place": "Rio de Janeiro, 1989 to 2004",
+    "saga.lead": "February 1989, a rainy night in Rio de Janeiro. A child is born at the top of Morro do Sabiá, and that child is you. Three chapters are already written, from that first night to the age of fifteen.",
+    "saga.nums": "Morro do Sabiá in numbers",
+    "saga.note": "Portuguese narration in chapter 1 and part of chapter 2.",
+    "shots.tag": "Actual game screen",
+    "shots.pick": "Choose a game screen",
+    "shot.1.alt": "Game screen: the laje in the morning, with a colourful clothesline, a blue water tank and the family having breakfast",
+    "shot.1.cap": "Coffee with milk up on the laje, the family’s rooftop. Dona Zefa climbs the stairs with two mugs and a bread roll split in half.",
+    "shot.1.thumb": "The laje in the morning",
+    "shot.2.alt": "Game screen: the barraco at night, with Dona Zefa speaking and her portrait beside the text",
+    "shot.2.cap": "The family’s barraco, on the night of the rain. Dona Zefa’s portrait changes along with what she feels.",
+    "shot.2.thumb": "The barraco at night",
+    "shot.3.alt": "Game screen: an illustrated scene at the school gate, with the choices written on notebook paper",
+    "shot.3.cap": "First day at the new school. The choices arrive written on a sheet of notebook paper.",
+    "shot.3.thumb": "The school gate",
+    "shot.4.alt": "Game screen: a child at the front door watches their mother walk down the hill before daybreak",
+    "shot.4.cap": "March 1995. Your mother heads down the hill to work, and the key stays round your neck.",
+    "shot.4.thumb": "The front door before dawn",
+    "ch.eyebrow": "Morro do Sabiá · The chapters",
+    "ch.h": "Three chapters. Fifteen years. Eight endings.",
+    "ch.lead": "Each chapter is a piece of a life, with a beginning, a middle and an end. Chapters 2 and 3 can each end four ways, and whatever you carry out of one, the next one remembers.",
+    "ch1.alt": "On the laje at sunset, a father crouches down to show a kite to a small child",
+    "ch2.alt": "A child seen from behind at the front door, key round their neck, watches their mother walk down the hill before daybreak",
+    "ch3.alt": "A fifteenth-birthday party on the laje, with string lights, a cake and a young woman in a yellow dress dancing",
+    "ch1.k": "Chapter 1",
+    "ch2.k": "Chapter 2",
+    "ch3.k": "Chapter 3",
+    "ch1.t": "Before you get to choose",
+    "ch2.t": "The key round your neck",
+    "ch3.t": "The one who stays",
+    "ch1.p": "A night of rain, a name at the registry office, a World Cup final out in the street. Life begins before you’ve decided a single thing, and it’s already yours.",
+    "ch2.p": "Your mother leaves early to sew, and the house is left to you. The street teaches fast, and every door that opens on the hill asks for something on the way out.",
+    "ch3.p": "School down on the asphalt, the baile, the church service, a fifteenth-birthday party on the laje. Growing up means finding out who stays by your side, and whose side you stay on.",
+    "ch.next": "<b>Life goes on.</b> The next chapters of the Sabiá are being written.",
+    "pp.eyebrow": "Morro do Sabiá · The people",
+    "pp.h": "Nobody grows up alone.",
+    "pp.lead": "Family, neighbours, school, the street corner. Every person has a face for every moment. Hover over an emotion, or tap one, and watch the face change.",
+    "pp.pick": "Choose a character",
+    "pp.end": "<b>This is one of the stories.</b> The Sabiá is only the first place in the collection. <a href='#historias'>See the ones still to come</a>",
+    "cast.how.f": "How she’s feeling now",
+    "cast.how.m": "How he’s feeling now",
+    "cast.portrait": "Portrait of ",
+    "how.h": "Made of small scenes and choices that carry weight.",
+    "how.lead": "That goes for every story in the collection. The images below are from the first one, Morro do Sabiá.",
+    "f1.alt": "Game screen: a laje in low-poly 3D, with a clothesline, a water tank and blocky characters",
+    "f1.tag": "3D places",
+    "f1.h": "Step inside and touch things",
+    "f1.p": "The places in each story are places you can actually walk around: you walk, look around, sit down, open the window, and settle the scene with whatever you find.",
+    "f2.alt": "Illustrated scene: a whole street gathered around a television during the 1994 penalty shoot-out",
+    "f2.tag": "Illustrated scenes",
+    "f2.h": "Moments that stop the street",
+    "f2.p": "The big moments of a life get a frame all to themselves, painted as an illustration.",
+    "f3.h": "Choices that change the path",
+    "f3.p": "A chapter can end in more than one way. What you did comes back to collect, or to say thank you.",
+    "f4.h": "A face and a feeling in every line",
+    "f4.p": "Each line comes with the portrait of whoever is speaking, wearing the emotion of that moment.",
+    "f5.h": "Narration in Portuguese",
+    "f5.p": "A voice reads the story along with you, the way tales get told in the kitchen. For now, in chapter 1 and part of chapter 2 of the first story.",
+    "f6.h": "English and Portuguese",
+    "f6.p": "Every line of text in both languages. You can switch in the middle of a story.",
+    "news.h": "The game growing, day by day.",
+    "news.all": "Read the whole diary",
+    "news.more": "Read in the diary",
+    "tag.visual": "Visuals",
+    "tag.story": "Story",
+    "n1.a1": "Dona Zefa smiling",
+    "n1.a2": "Rosângela looking worried",
+    "n1.a3": "Jaque looking surprised",
+    "n1.a4": "Jorge looking sad",
+    "n1.h": "Faces that feel what they say",
+    "n1.p": "Lines now appear with the portrait of whoever is speaking, and the face follows the scene: joy, tenderness, worry, sadness, anger, surprise.",
+    "n2.alt": "Dona Zefa sitting on a crate on the laje, serving coffee to the children",
+    "n2.h": "Dona Zefa now climbs the stairs to the laje",
+    "n2.p": "At breakfast she arrives on foot, crosses the laje and sits down on the crate.",
+    "n3.alt": "The gate of an old school on the first day of term",
+    "n3.h": "Chapter 3: The one who stays",
+    "n3.p": "From 2000 to 2004, ages 11 to 15. Four new endings.",
+    "wait.h": "There’s a lot of life still to be written.",
+    "wait.lead": "The waitlist isn’t open yet. In the meantime, the diary tells you everything that changes in the game.",
+    "foot.latest": "Latest news"
+  };
+
+  /* ---- idioma: português é o texto do HTML; o inglês vem do dicionário EN ----
+     Ordem de escolha: ?lang=en|pt no endereço, depois a escolha guardada, depois o idioma do navegador. */
+  var LANGS=['pt','en'],LS_KEY='brazilianlife-lang';
+  var autoLang=/^en/i.test(navigator.language||'')?'en':'pt';
+  var lang='pt',onLang=[],nodes=[];
+  function tr(key,pt){return lang==='en'&&EN[key]!=null?EN[key]:pt}
+  function readLang(){
+    var q=String(qs.get('lang')||'').toLowerCase().slice(0,2);
+    if(LANGS.indexOf(q)>=0)return q;
+    try{var s=localStorage.getItem(LS_KEY);if(LANGS.indexOf(s)>=0)return s}catch(err){}
+    return autoLang;
+  }
+  /* links entre as duas páginas levam o idioma junto */
+  function withLang(h){
+    var i=h.indexOf('#'),base=(i<0?h:h.slice(0,i)).replace(/\?.*$/,''),hash=i<0?'':h.slice(i);
+    return base+(lang==='en'||lang!==autoLang?'?lang='+lang:'')+hash;
+  }
+  function syncLinks(){
+    each('a[href]',function(a){
+      var h=a.getAttribute('data-href')||a.getAttribute('href');
+      if(!/^(index|changelog)\.html($|[?#])/.test(h))return;
+      a.setAttribute('data-href',h);a.setAttribute('href',withLang(h));
+    });
+  }
+  each('[data-i18n]',function(el){nodes.push({el:el,key:el.getAttribute('data-i18n'),pt:el.textContent})});
+  each('[data-i18n-html]',function(el){nodes.push({el:el,key:el.getAttribute('data-i18n-html'),pt:el.innerHTML,html:true})});
+  each('[data-i18n-attr]',function(el){
+    el.getAttribute('data-i18n-attr').split(';').forEach(function(p){
+      var i=p.indexOf(':');if(i<0)return;
+      var a=p.slice(0,i).trim();nodes.push({el:el,attr:a,key:p.slice(i+1).trim(),pt:el.getAttribute(a)||''});
+    });
+  });
+  var ptTitle=d.title,metaDesc=d.querySelector('meta[name="description"]'),ptDesc=metaDesc?metaDesc.getAttribute('content'):'';
+  function setLang(l,byUser){
+    lang=l;root.lang=l==='en'?'en':'pt-BR';
+    nodes.forEach(function(n){
+      var v=tr(n.key,n.pt);
+      if(n.attr)n.el.setAttribute(n.attr,v);else if(n.html)n.el.innerHTML=v;else n.el.textContent=v;
+    });
+    d.title=tr('meta.title',ptTitle);
+    if(metaDesc)metaDesc.setAttribute('content',tr('meta.desc',ptDesc));
+    each('[data-lang]',function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===l)});
+    syncLinks();
+    onLang.forEach(function(f){f()});
+    if(byUser){
+      try{localStorage.setItem(LS_KEY,l)}catch(err){}
+      try{var u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(err){}
+    }
+  }
+  each('[data-langsw]',function(el){el.hidden=false});
+  each('[data-lang]',function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-lang');if(l!==lang)setLang(l,true)})});
+  setLang(readLang(),false);
+
+  /* ---- reveal (content stays visible without JS / IO / with ?static=1) ---- */
+  if(!isStatic&&!reduce&&'IntersectionObserver' in window){
+    root.classList.add('js-rv');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    each('.rv',function(el){io.observe(el)});
+    /* fallback: nothing inside the viewport may stay invisible, whatever the observer does */
+    var sweepQueued=false;
+    var sweep=function(){
+      sweepQueued=false;
+      each('.rv:not(.in)',function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){el.classList.add('in');io.unobserve(el)}});
+    };
+    var queueSweep=function(){if(!sweepQueued){sweepQueued=true;(window.requestAnimationFrame||setTimeout)(sweep)}};
+    addEventListener('scroll',queueSweep,{passive:true});
+    addEventListener('resize',queueSweep);
+    addEventListener('load',queueSweep);
+    setTimeout(sweep,1200);
+  }
+
+  /* ---- nav ---- */
+  var nav=d.getElementById('nav'),burger=d.getElementById('burger'),menu=d.getElementById('menu');
+  if(nav){
+    var onScroll=function(){nav.classList.toggle('is-solid',scrollY>40)};
+    addEventListener('scroll',onScroll,{passive:true});onScroll();
+  }
+  if(nav&&burger&&menu){
+    var isOpen=function(){return nav.classList.contains('is-open')};
+    var setMenu=function(open){nav.classList.toggle('is-open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?tr('nav.close','Fechar menu'):tr('nav.open','Abrir menu'))};
+    setMenu(false);onLang.push(function(){setMenu(isOpen())});
+    burger.addEventListener('click',function(){setMenu(!isOpen())});
+    menu.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+    addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen()){setMenu(false);burger.focus()}});
+    d.addEventListener('click',function(e){if(isOpen()&&!nav.contains(e.target))setMenu(false)});
+  }
+
+  /* ---- hero: troca lenta das imagens das cidades (pausável; parada com ?static=1 e com movimento reduzido) ---- */
+  var slides=[].slice.call(d.querySelectorAll('#heroSlides img')),pauseBtn=d.getElementById('heroPause');
+  var capBox=d.querySelector('.hero__cap'),capCity=d.getElementById('heroCity'),capState=d.getElementById('heroState');
+  var places=d.getElementById('heroPlaces'),placeBtns=places?[].slice.call(places.querySelectorAll('button')):[];
+  var stateText=function(im){return im.dataset.st==='first'?tr('st.first',im.dataset.state):tr('st.soon',im.dataset.state)};
+  if(slides.length>1){
+    var cur=0,want=0,userPaused=reduce||isStatic,heroIn=true,timer=null,slideToken=0,SLIDE_MS=6500;
+    /* as imagens seguintes só são baixadas quando chega a vez delas */
+    var loadSlide=function(i,cb){
+      var im=slides[i];
+      if(!im.dataset.src){cb(true);return}
+      var pre=new Image();
+      pre.onload=function(){im.src=im.dataset.src;im.removeAttribute('data-src');cb(true)};
+      pre.onerror=function(){cb(false)};
+      pre.src=im.dataset.src;
+    };
+    var showSlide=function(i){
+      var my=++slideToken;
+      loadSlide(i,function(ok){
+        if(my!==slideToken||!ok||i===cur)return;
+        slides[cur].classList.remove('is-on');cur=i;slides[cur].classList.add('is-on');
+        placeBtns.forEach(function(b,k){b.setAttribute('aria-pressed',k===cur)});
+        if(capBox&&capCity&&capState){
+          capBox.classList.add('is-swap');
+          setTimeout(function(){capCity.textContent=slides[cur].dataset.city;capState.textContent=stateText(slides[cur]);capBox.classList.remove('is-swap')},400);
+        }
+      });
+    };
+    var nextSlide=function(){want=(want+1)%slides.length;showSlide(want)};
+    var restart=function(){if(timer){clearInterval(timer);timer=null}syncSlides()};
+    var syncSlides=function(){
+      var run=!userPaused&&heroIn&&!d.hidden;
+      if(run&&!timer)timer=setInterval(nextSlide,SLIDE_MS);
+      if(!run&&timer){clearInterval(timer);timer=null}
+      if(pauseBtn){
+        pauseBtn.classList.toggle('is-paused',userPaused);
+        pauseBtn.setAttribute('aria-label',userPaused?tr('hero.resume','Retomar a troca de imagens de fundo'):tr('hero.pause','Pausar a troca de imagens de fundo'));
+      }
+    };
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){heroIn=e.isIntersecting;syncSlides()})},{threshold:.05}).observe(slides[0].parentNode);
+    }
+    d.addEventListener('visibilitychange',syncSlides);
+    if(pauseBtn){
+      pauseBtn.hidden=false;
+      pauseBtn.addEventListener('click',function(){userPaused=!userPaused;syncSlides()});
+    }
+    if(places&&placeBtns.length===slides.length){
+      places.hidden=false;
+      placeBtns.forEach(function(b,k){b.addEventListener('click',function(){want=k;showSlide(k);restart()})});
+    }
+    syncSlides();
+    onLang.push(function(){if(capState)capState.textContent=stateText(slides[cur]);syncSlides()});
+  }
+
+  /* ---- vídeo da capa do Morro do Sabiá (só baixa e toca quando o cartão aparece; pausável) ---- */
+  var v=d.getElementById('sabiaVideo'),vBtn=d.getElementById('sabiaPause');
+  if(v){
+    var vPaused=reduce||isStatic,vIn=false;
+    var playVideo=function(){var p=v.play();if(p&&p.catch)p.catch(function(){})};
+    var syncVideo=function(){
+      if(vIn&&!vPaused)playVideo();else v.pause();
+      if(vBtn){
+        vBtn.classList.toggle('is-paused',vPaused);
+        vBtn.setAttribute('aria-label',vPaused?tr('sabia.play','Tocar o vídeo da capa'):tr('sabia.pause','Pausar o vídeo da capa'));
+      }
+    };
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){vIn=e.isIntersecting;syncVideo()})},{threshold:.25}).observe(v);
+    }
+    if(vBtn){
+      vBtn.hidden=false;
+      vBtn.addEventListener('click',function(){vPaused=!vPaused;syncVideo()});
+    }
+    syncVideo();
+    onLang.push(syncVideo);
+  }
+
+  /* ---- screenshots ---- */
+  var shot=d.getElementById('shotImg'),cap=d.getElementById('shotCap'),thumbs=[].slice.call(d.querySelectorAll('.thumb'));
+  if(shot&&cap&&thumbs.length){
+    var shotToken=0,shotNow=thumbs.filter(function(t){return t.getAttribute('aria-pressed')==='true'})[0]||thumbs[0];
+    var shotAlt=function(t){return tr('shot.'+t.dataset.k+'.alt',t.dataset.alt)},shotText=function(t){return tr('shot.'+t.dataset.k+'.cap',t.dataset.cap)};
+    var paintShot=function(){shot.alt=shotAlt(shotNow);cap.textContent=shotText(shotNow)};
+    var press=function(t){thumbs.forEach(function(o){o.setAttribute('aria-pressed',o===t)})};
+    thumbs.forEach(function(t){t.addEventListener('click',function(){
+      if(t.getAttribute('aria-pressed')==='true')return;
+      var my=++shotToken,im=new Image();
+      press(t);shot.classList.add('is-swap');
+      im.onload=function(){
+        if(my!==shotToken)return;
+        shotNow=t;shot.src=t.dataset.src;paintShot();shot.classList.remove('is-swap');
+      };
+      im.onerror=function(){
+        if(my!==shotToken)return;
+        press(shotNow);shot.classList.remove('is-swap');
+      };
+      im.src=t.dataset.src;
+    })});
+    if(lang!=='pt')paintShot();
+    onLang.push(paintShot);
+  }
+
+  /* ---- cast ---- */
+  var EMO={'':'Calma',alegre:'Alegria',carinhosa:'Carinho',preocupada:'Preocupação',triste:'Tristeza',brava:'Raiva',surpresa:'Surpresa'};
+  var EMO_EN={'':'Calm',alegre:'Joy',carinhosa:'Tenderness',preocupada:'Worry',triste:'Sadness',brava:'Anger',surpresa:'Surprise'};
+  /* as falas em inglês são as da tradução oficial do jogo (Resources/en/Eventos) */
+  var ALL=['','alegre','carinhosa','preocupada','surpresa','triste','brava'];
+  var CAST=[
+    {id:'zefa',en:{role:'Grandmother',bio:'Holds the house together with coffee, prayer and a good scolding. Knows things before anyone else does, and pretends she doesn’t.',quote:'“Look at me, child. We have to settle this now.”'},name:'Dona Zefa',role:'Avó',pro:'ela',bio:'Segura a casa com café, reza e bronca. Sabe das coisas antes de todo mundo, e finge que não sabe.',quote:'“Olha pra mim. A gente tem que resolver agora.”',emo:ALL},
+    {id:'rosangela',en:{role:'Mother · seamstress',bio:'Sews for other people all day and for her own house at night. Leaves early, comes home late, and trusts you with the key.',quote:'“You open up for your grandmother, you lock up when you go out, and you don’t show it to anybody.”'},name:'Rosângela',role:'Mãe · costureira',pro:'ela',bio:'Costura para fora o dia inteiro e para dentro de casa à noite. Sai cedo, volta tarde, e confia a chave a você.',quote:'“Tu abre pra tua avó, fecha quando sair, e não mostra pra ninguém.”',emo:ALL},
+    {id:'jaque_menina',en:{role:'Older sister',bio:'Four years ahead of you, in everything. Fights with you inside the house and for you outside it.'},name:'Jaque',role:'Irmã mais velha',pro:'ela',bio:'Quatro anos na sua frente, em tudo. Briga com você dentro de casa e por você do lado de fora.',quote:'',emo:ALL},
+    {id:'jorge',en:{role:'Father',bio:'Nobody makes a kite the way he does. He disappears, comes back, makes promises. Staying is the hardest part.'},name:'Jorge',role:'Pai',pro:'ele',bio:'Sabe fazer pipa como ninguém. Some, volta, promete. Ficar é a parte mais difícil.',quote:'',emo:['','carinhosa','triste','brava']},
+    {id:'nair',en:{role:'The hill’s midwife',bio:'She brought half the children on the hill into the world and never charges a thing. But whoever owes Dona Nair a birth owes her forever.'},name:'Dona Nair',role:'Parteira do morro',pro:'ela',bio:'Trouxe ao mundo metade das crianças da ladeira e não cobra nada. Mas quem deve um parto a Dona Nair deve para sempre.',quote:'',emo:['','alegre','carinhosa','brava']},
+    {id:'leto_menino',en:{role:'Friend from the street',bio:'Cap on backwards, a scraped knee, only one flip-flop. Knows every alley of the Sabiá and turns up when you least expect it.'},name:'Leto',role:'Amigo da rua',pro:'ele',bio:'Boné para trás, joelho ralado, um pé de chinelo só. Conhece cada beco do Sabiá e aparece quando menos se espera.',quote:'',emo:['','alegre','preocupada','triste','brava']},
+    {id:'lucia',en:{role:'Teacher',bio:'Listens to the strangest answer in the room as if it were the most ordinary thing in the world, and writes it on the board.'},name:'Tia Lúcia',role:'Professora',pro:'ela',bio:'Escuta a resposta mais estranha da sala como se fosse a mais normal do mundo, e escreve no quadro.',quote:'',emo:['','alegre','carinhosa','triste','brava']},
+    {id:'carlinhos',en:{role:'The man who owns the corner',bio:'In flip-flops, peeling a tangerine, he says good morning even to the dogs. On the whole hill, everybody knows who he is.'},name:'Carlinhos Bom-Dia',role:'O dono da esquina',pro:'ele',bio:'De chinelo, descascando tangerina, dá bom-dia até para cachorro. No morro inteiro, todo mundo sabe quem ele é.',quote:'',emo:['','alegre','carinhosa','brava']}
+  ];
+  var faceA=d.getElementById('faceA'),faceB=d.getElementById('faceB');
+  var emosEl=d.getElementById('emos'),rosterEl=d.getElementById('roster'),polEmo=d.getElementById('polEmo'),castStatus=d.getElementById('castStatus');
+  if(faceA&&faceB&&emosEl&&rosterEl&&polEmo){
+    var front=faceA,back=faceB,locked='',token=0,curC=null;
+    var cx=function(c,f){return lang==='en'&&c.en&&c.en[f]!=null?c.en[f]:c[f]};
+    var emo=function(e){return lang==='en'?EMO_EN[e]:EMO[e]};
+    var setText=function(id,t){var n=d.getElementById(id);if(n)n.textContent=t};
+    var src=function(c,e){return R+c.id+(e?'_'+e:'')+'.jpg'};
+    /* the label only changes together with the face; a portrait that fails to load keeps the previous pair */
+    var show=function(c,e){
+      var s=src(c,e),my=++token,im=new Image();
+      im.onload=function(){
+        if(my!==token)return;
+        polEmo.textContent=emo(e);
+        back.src=s;back.classList.remove('is-out');front.classList.add('is-out');
+        var t=front;front=back;back=t;front.alt=tr('cast.portrait','Retrato de ')+c.name+': '+emo(e).toLowerCase();front.removeAttribute('aria-hidden');back.alt='';back.setAttribute('aria-hidden','true');
+      };
+      im.onerror=function(){};
+      im.src=s;
+    };
+    var pick=function(c,keep){
+      if(!keep)locked='';
+      curC=c;
+      setText('polName',c.name);setText('castName',c.name);setText('castRole',cx(c,'role'));setText('castBio',cx(c,'bio'));setText('castQuote',cx(c,'quote'));
+      setText('emoLabel',c.pro==='ela'?tr('cast.how.f','Como ela está agora'):tr('cast.how.m','Como ele está agora'));
+      emosEl.innerHTML='';
+      c.emo.forEach(function(e){
+        var b=d.createElement('button');b.type='button';b.className='emo';b.textContent=emo(e);b.setAttribute('aria-pressed',e===locked);
+        var over=function(){show(c,e)},out=function(){show(c,locked)};
+        b.addEventListener('mouseenter',over);b.addEventListener('focus',over);
+        b.addEventListener('mouseleave',out);b.addEventListener('blur',out);
+        b.addEventListener('click',function(){
+          locked=e;[].forEach.call(emosEl.children,function(o){o.setAttribute('aria-pressed',o===b)});show(c,e);
+          if(castStatus)castStatus.textContent=c.name+': '+emo(e).toLowerCase()+'.';
+        });
+        emosEl.appendChild(b);
+      });
+      [].forEach.call(rosterEl.children,function(o){o.setAttribute('aria-pressed',o.dataset.id===c.id)});
+      show(c,locked);
+    };
+    CAST.forEach(function(c){
+      var b=d.createElement('button');b.type='button';b.className='who';b.dataset.id=c.id;
+      b.innerHTML='<span class="ph"><img src="'+src(c,'')+'" alt="" width="512" height="512" loading="lazy" decoding="async"></span>'+c.name;
+      b.addEventListener('click',function(){pick(c);if(castStatus)castStatus.textContent=c.name+', '+cx(c,'role').toLowerCase()+'.'});
+      rosterEl.appendChild(b);
+    });
+    pick(CAST[0]);
+    onLang.push(function(){if(curC)pick(curC,true)});
+  }
+
+  /* ---- lista de espera: só existe com SITE.waitlistEndpoint; o obrigado só aparece se o envio deu certo ---- */
+  var form=d.getElementById('form');
+  if(form&&hasWl){
+    var email=d.getElementById('email'),formErr=d.getElementById('formErr'),formOk=d.getElementById('formOk'),send=form.querySelector('button[type="submit"]'),sending=false;
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(sending)return;
+      if(!email.value||!email.checkValidity()){email.focus();email.setCustomValidity(tr('form.invalid','Digite um e-mail válido.'));email.reportValidity();email.setCustomValidity('');return}
+      var label=send?send.textContent:'';
+      sending=true;if(formErr)formErr.hidden=true;if(send){send.disabled=true;send.textContent=tr('form.sending','Enviando…')}
+      fetch(SITE.waitlistEndpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+        .then(function(r){
+          if(!r.ok)throw new Error(r.status);
+          var w=form.closest('.wait');if(w)w.classList.add('is-done');
+          if(formOk)formOk.focus();
+        })
+        .catch(function(){if(formErr)formErr.hidden=false})
+        .then(function(){sending=false;if(send){send.disabled=false;send.textContent=label}});
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diário de desenvolvimento — Brazilian Life</title>
+<meta name="description" content="O diário de desenvolvimento de Brazilian Life: as novidades da história, do visual, do som e do jeito de jogar, contadas para quem vai jogar. Em desenvolvimento para PC e Mac.">
+<meta name="theme-color" content="#1a0d3d">
+<!-- ===== PUBLICAÇÃO: troque https://fernandocastro-xg.github.io/brazilian-life/ pelo endereço real do site. Todas as ocorrências desta página estão neste bloco. ===== -->
+<link rel="canonical" href="https://fernandocastro-xg.github.io/brazilian-life/changelog.html">
+<meta property="og:url" content="https://fernandocastro-xg.github.io/brazilian-life/changelog.html">
+<meta property="og:image" content="https://fernandocastro-xg.github.io/brazilian-life/assets/social/og.jpg">
+<meta name="twitter:image" content="https://fernandocastro-xg.github.io/brazilian-life/assets/social/og.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://fernandocastro-xg.github.io/brazilian-life/changelog.html">
+<link rel="alternate" hreflang="en" href="https://fernandocastro-xg.github.io/brazilian-life/changelog.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://fernandocastro-xg.github.io/brazilian-life/changelog.html">
+<!-- ===== fim do bloco SITE_URL ===== -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brazilian Life">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Diário de desenvolvimento — Brazilian Life">
+<meta property="og:description" content="As novidades da história, do visual, do som e do jeito de jogar de Brazilian Life, contadas para quem vai jogar.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brazilian Life: o nome do jogo e uma pipa sobre as artes de cinco cidades brasileiras, com a frase Muitas vidas, muitos Brasis">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diário de desenvolvimento — Brazilian Life">
+<meta name="twitter:description" content="As novidades de Brazilian Life, contadas para quem vai jogar.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Cpath d='M20 31c-2 4 3 5 1 9s-5 3-6 6' fill='none' stroke='%23c2540a' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M16 39l6-2-1 5z' fill='%23ffc933'/%3E%3Cpath d='M20 1 36 15 20 32 4 15z' fill='%23e5382d'/%3E%3Cpath d='M20 1 36 15H20z' fill='%23ffc933'/%3E%3Cpath d='M20 15h16L20 32z' fill='%23ff8a1f'/%3E%3Cpath d='M20 1v14H4z' fill='%23ff5a45'/%3E%3Cpath d='M20 1v31M4 15h32' stroke='%235c120f' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800;900&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#150a33;
+  --night-2:#1d0f47;
+  --violet:#2c1570;
+  --violet-2:#3d1f96;
+  --violet-3:#6a3fe0;
+  --lilac:#b9a3ff;
+  --pink:#e8457d;
+  --red:#e5382d;
+  --red-d:#a31f1a;
+  --orange:#ff8a1f;
+  --orange-d:#c2540a;
+  --yellow:#ffc933;
+  --yellow-d:#c98a06;
+  --cream:#fff3da;
+  --cream-2:#f6e2b8;
+  --paper:#fbf0d6;
+  --ink:#24123f;
+  --blue:#2f6fd6;
+  --display:"Lilita One","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Caveat","Comic Sans MS",cursive;
+  --wrap:1240px;
+  --r:18px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--cream);font-family:var(--body);font-weight:500;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4,p{margin:0}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--yellow);color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:900;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+main:focus{outline:0}
+
+/* ---------- buttons ---------- */
+.btn{--bg:var(--yellow);--edge:var(--yellow-d);--fg:#2a1300;
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  font-family:var(--display);font-size:1.18rem;letter-spacing:.02em;line-height:1;text-decoration:none;text-transform:uppercase;white-space:nowrap;
+  color:var(--fg);background:var(--bg);border:0;border-radius:14px;padding:1.05em 1.5em 1em;
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.08),0 7px 0 var(--edge),0 14px 22px rgba(10,0,40,.45);
+  transition:transform .12s var(--ease),box-shadow .12s var(--ease),filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:inset 0 3px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.08),0 9px 0 var(--edge),0 20px 28px rgba(10,0,40,.5)}
+.btn:active{transform:translateY(6px);box-shadow:inset 0 3px 0 rgba(255,255,255,.3),0 1px 0 var(--edge),0 4px 8px rgba(10,0,40,.4)}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn--big{font-size:1.3rem;padding:1.1em 1.35em 1.05em;border-radius:16px}
+.btn--sm{font-size:.98rem;padding:.8em 1.1em .75em;border-radius:11px;box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 5px 0 var(--edge),0 8px 14px rgba(10,0,40,.35)}
+.btn--sm:hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 7px 0 var(--edge),0 12px 18px rgba(10,0,40,.4)}
+.btn--sm:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.3),0 1px 0 var(--edge)}
+.btn--violet{--bg:#7a4dff;--edge:#3c1fa8;--fg:#fff}
+.btn--dark{--bg:#2a1763;--edge:#0d0526;--fg:#fff}
+.btn--red{--bg:var(--red);--edge:var(--red-d);--fg:#fff}
+.btn--ghost{--bg:rgba(255,243,218,.14);--edge:rgba(8,2,30,.75);--fg:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 2px rgba(255,243,218,.55),0 7px 0 var(--edge),0 14px 22px rgba(10,0,40,.45)}
+.btn--ghost:hover{box-shadow:inset 0 0 0 2px #fff,0 9px 0 var(--edge),0 20px 28px rgba(10,0,40,.5)}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .3s,box-shadow .3s}
+.nav::before{content:"";position:absolute;inset:0;background:linear-gradient(#150a33e6,#150a3300);pointer-events:none;transition:opacity .3s}
+.nav.is-solid{background:#1a0d3df2;box-shadow:0 4px 0 #0c0522,0 12px 30px rgba(6,0,30,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav.is-solid::before{opacity:0}
+.nav__in{position:relative;display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+.logo__kite{width:40px;height:46px;flex:none;filter:drop-shadow(0 3px 0 rgba(0,0,0,.35));transition:transform .4s var(--ease)}
+.logo:hover .logo__kite{transform:rotate(-10deg) translateY(-2px)}
+/* lockup: BRAZILIAN over LIFE + speed stripes that fill the line, so both lines end at the same edge */
+.logo__txt{display:inline-flex;flex-direction:column;align-items:stretch;line-height:.86;font-family:var(--display);font-size:1.34rem;text-transform:uppercase}
+.logo__txt b{font-weight:400;letter-spacing:.03em}
+.logo__l1{color:var(--cream);text-shadow:0 2px 0 var(--orange-d),0 3px 0 #3a0f08}
+.logo__l2{display:flex;align-items:center;gap:.34em;margin-top:.2em}
+.logo__l2 b{color:var(--yellow);text-shadow:0 2px 0 var(--orange-d),0 3px 0 #3a0f08}
+.stripes{flex:1;min-width:1em;height:.64em;margin-bottom:.06em;filter:drop-shadow(0 .09em 0 #3a0f08)}
+.stripes::before{content:"";display:block;height:100%;clip-path:polygon(.3em 0,100% 0,calc(100% - .3em) 100%,0 100%);
+  background:linear-gradient(180deg,var(--yellow) 0 24%,transparent 24% 38%,var(--orange) 38% 62%,transparent 62% 76%,var(--red) 76%)}
+.nav__links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav__links a{display:block;white-space:nowrap;padding:10px 13px;border-radius:10px;font-weight:800;font-size:.95rem;text-decoration:none;color:#f2e8ff;transition:background .2s,color .2s}
+.nav__links a:hover{background:rgba(255,255,255,.12);color:var(--yellow)}
+.nav__m{display:none}
+.nav__burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:0;background:#2a1763;box-shadow:0 4px 0 #0d0526;position:relative}
+.nav__burger span,.nav__burger span::before,.nav__burger span::after{content:"";position:absolute;left:50%;top:50%;width:22px;height:3px;margin:-1.5px 0 0 -11px;background:#fff;border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav__burger span::before{margin:0;left:0;top:-7px}
+.nav__burger span::after{margin:0;left:0;top:7px}
+.nav.is-open .nav__burger span{background:transparent}
+.nav.is-open .nav__burger span::before{transform:translateY(7px) rotate(45deg)}
+.nav.is-open .nav__burger span::after{transform:translateY(-7px) rotate(-45deg)}
+
+.pill{display:inline-flex;align-items:center;gap:10px;background:#150a33cc;border:2px solid rgba(255,201,51,.6);color:var(--yellow);font-weight:900;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px 7px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 0 rgba(255,201,51,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,201,51,0)}100%{box-shadow:0 0 0 0 rgba(255,201,51,0)}}
+
+/* ---------- sections ---------- */
+.sec{position:relative;padding:clamp(72px,9vw,128px) 0 clamp(96px,12vw,170px)}
+.edge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(36px,6vw,92px);pointer-events:none;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.95rem;color:var(--yellow)}
+.eyebrow::before{content:"";width:16px;height:16px;background:currentColor;transform:rotate(45deg);border-radius:2px;box-shadow:inset -6px -6px 0 rgba(0,0,0,.18)}
+.h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,4.8vw,4.1rem);line-height:.98;letter-spacing:.005em;margin-top:14px;text-wrap:balance}
+.lead{font-size:clamp(1.05rem,1.35vw,1.22rem);line-height:1.6;margin-top:20px;max-width:36em;text-wrap:pretty}
+.head{max-width:780px}
+.head--c{margin-inline:auto;text-align:center}
+.head--c .lead{margin-inline:auto}
+
+/* reveal */
+.js-rv .rv:not(.in){opacity:0;transform:translateY(34px)}
+.js-rv .rv.in{animation:rvIn .7s var(--ease) var(--d,0s) backwards}
+@keyframes rvIn{from{opacity:0;transform:translateY(34px)}}
+
+/* ---------- diary hero ---------- */
+.dhero{position:relative;isolation:isolate;overflow:hidden;background:#2a1458;padding:clamp(140px,15vw,210px) 0 clamp(120px,13vw,190px)}
+.dhero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2}
+.dhero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(22,8,54,.93) 0%,rgba(26,10,61,.72) 46%,rgba(26,10,61,.12) 100%),
+  linear-gradient(0deg,rgba(21,10,51,.75) 0%,rgba(21,10,51,0) 45%)}
+.dhero__box{max-width:760px;display:flex;flex-direction:column;align-items:flex-start}
+.crumb{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:.9rem;color:#e9deff;text-decoration:none;margin-bottom:18px;padding:4px 2px}
+.crumb svg{width:18px;height:18px;transform:rotate(180deg);transition:transform .25s var(--ease)}
+.crumb:hover{color:var(--yellow)}
+.crumb:hover svg{transform:rotate(180deg) translateX(4px)}
+.dtitle{margin:20px 0 0;font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.86;display:flex;flex-direction:column}
+.dtitle__top{font-size:clamp(1.4rem,2.6vw,2.4rem);letter-spacing:.2em;color:var(--yellow);text-shadow:0 3px 0 #7a3a00,0 6px 0 rgba(20,5,50,.6);margin:0 0 .3em .06em}
+.dtitle__main{font-size:clamp(2.1rem,8.2vw,6rem);letter-spacing:.005em;color:var(--cream);
+  text-shadow:0 2px 0 #ffd9a0,0 4px 0 var(--orange),0 6px 0 #e8641a,0 8px 0 var(--red),0 10px 0 var(--red-d),0 12px 0 #5c120f,0 20px 28px rgba(10,0,40,.65)}
+.dhero__pitch{margin-top:34px;font-size:clamp(1.08rem,1.5vw,1.38rem);font-weight:700;line-height:1.45;max-width:30em;color:#fff;text-shadow:0 2px 12px rgba(15,4,45,.9)}
+.dhero__last{margin-top:18px;font-family:var(--hand);font-size:clamp(1.5rem,2.2vw,1.9rem);line-height:1.1;color:var(--yellow);transform:rotate(-1.5deg);transform-origin:0 50%;min-height:1.2em;text-shadow:0 2px 10px rgba(15,4,45,.9)}
+.dkite{position:absolute;z-index:-1;width:58px;right:14%;top:24%;animation:drift 9s ease-in-out infinite alternate;transform-origin:50% 0;filter:drop-shadow(0 6px 8px rgba(20,0,50,.4))}
+.dkite--2{right:27%;top:15%;width:34px;animation-duration:12s;animation-delay:-4s}
+@keyframes drift{from{transform:translate(0,0) rotate(-9deg)}to{transform:translate(26px,-22px) rotate(11deg)}}
+
+/* ---------- diary ---------- */
+.diary{background:var(--cream);color:var(--ink);background-image:repeating-linear-gradient(0deg,transparent 0 37px,rgba(70,90,170,.11) 37px 39px);padding:clamp(34px,4vw,56px) 0 clamp(80px,9vw,130px)}
+.fbar{position:sticky;top:86px;z-index:50;display:flex;justify-content:center;pointer-events:none}
+.filters{pointer-events:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0;padding:12px 14px 16px;list-style:none;background:rgba(255,250,236,.94);border-radius:22px;box-shadow:0 5px 0 #e0cc9c,0 16px 28px rgba(60,30,90,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.fchip{--c:var(--ink);--cd:#0d0526;--bg:#fff;--edge:#d8c59a;display:inline-flex;align-items:center;gap:9px;border:0;background:var(--bg);color:var(--ink);font-weight:900;font-size:.98rem;line-height:1;padding:12px 16px 11px;border-radius:12px;box-shadow:0 5px 0 var(--edge);white-space:nowrap;transition:transform .12s var(--ease),box-shadow .12s,background .15s,color .15s}
+.fchip i{width:13px;height:13px;border-radius:3px;background:var(--c);transform:rotate(45deg);flex:none}
+.fchip small{font-size:.78rem;font-weight:900;background:rgba(36,18,63,.1);border-radius:999px;padding:3px 8px 2px;min-width:1.9em;text-align:center}
+.fchip:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--edge)}
+.fchip:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
+.fchip[aria-pressed="true"]{--bg:var(--c);--edge:var(--cd);color:#fff}
+.fchip[aria-pressed="true"] i{background:#fff}
+.fchip[aria-pressed="true"] small{background:rgba(255,255,255,.25)}
+.fchip[data-empty]{opacity:.55}
+.entry,.t-historia{--c:var(--red);--cd:var(--red-d)}
+.t-visual{--c:var(--violet-3);--cd:#3c1fa8}
+.t-som{--c:var(--blue);--cd:#1c4690}
+.t-jogabilidade{--c:#b8500a;--cd:#7a3404}
+.t-bastidores{--c:#c7285a;--cd:#8f173d}
+.t-outro{--c:#4a3a8a;--cd:#251a55}
+
+.tl{position:relative;margin-top:clamp(40px,5vw,64px);min-height:240px}
+.day{--col:200px;--gap:64px;position:relative;display:grid;grid-template-columns:var(--col) minmax(0,1fr);column-gap:var(--gap);padding-bottom:clamp(40px,5vw,64px)}
+.day::before{content:"";position:absolute;left:calc(var(--col) + var(--gap)/2 - 2px);top:0;bottom:0;width:4px;border-radius:2px;background:repeating-linear-gradient(180deg,rgba(60,40,110,.3) 0 12px,transparent 12px 22px)}
+.day:last-child::before{bottom:auto;height:100%;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.day::after{content:"";position:absolute;left:calc(var(--col) + var(--gap)/2 - 11px);top:34px;width:22px;height:22px;background:var(--yellow);border-radius:4px;transform:rotate(45deg);box-shadow:inset -7px -7px 0 rgba(0,0,0,.14),0 0 0 5px var(--cream),3px 3px 0 5px var(--yellow-d)}
+.day__date{position:sticky;top:176px;align-self:start;justify-self:end;margin:0;font-weight:400}
+.day__date time{display:flex;flex-direction:column;align-items:center;width:150px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 0 #d8c59a,0 16px 24px rgba(60,30,90,.2);transform:rotate(-3deg);text-align:center;padding-bottom:12px}
+.day:nth-child(even) .day__date time{transform:rotate(2.5deg)}
+.day__date time::before{content:"";align-self:stretch;height:20px;background:var(--red);box-shadow:inset 0 -4px 0 var(--red-d);margin-bottom:6px}
+.day__date b{font-family:var(--display);font-weight:400;font-size:3.6rem;line-height:1;color:var(--ink)}
+.day__date span{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.95rem;color:var(--red);line-height:1.2;margin-top:2px}
+.day__date small{font-weight:900;font-size:.82rem;letter-spacing:.1em;color:#7a6a95;text-transform:uppercase}
+@media (min-width:901px){html[lang="en"] .day__date span{margin:0 0 4px}}
+.day__list{display:grid;gap:clamp(18px,2vw,26px);min-width:0}
+
+.entry{scroll-margin-top:190px;position:relative;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr);background:var(--night-2);color:var(--cream);border-radius:22px;box-shadow:0 8px 0 #0e0527,0 22px 34px rgba(60,30,90,.3);animation:rise .5s var(--ease) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+.entry__art{position:relative;overflow:hidden;border-radius:22px 0 0 22px;background:#12072e;min-height:220px}
+.entry__art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.entry:hover .entry__art img{transform:scale(1.05)}
+.entry__body{padding:24px 28px 26px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.entry__tag{display:inline-flex;align-items:center;font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;line-height:1;background:var(--c);color:#fff;padding:7px 12px 5px;border-radius:7px;box-shadow:0 3px 0 var(--cd)}
+.entry__h{font-family:var(--display);font-weight:400;font-size:clamp(1.4rem,2vw,1.75rem);line-height:1.08;margin-top:14px;text-shadow:0 3px 0 rgba(0,0,0,.35);text-wrap:balance;overflow-wrap:anywhere}
+.entry__p{margin-top:10px;color:#dfd3fb;font-size:1rem;line-height:1.58;text-wrap:pretty;overflow-wrap:anywhere}
+.entry__p+.entry__p{margin-top:.7em}
+.entry--plain{grid-template-columns:1fr;border-left:10px solid var(--c)}
+.entry--lead{grid-template-columns:1fr}
+.entry--lead .entry__art{border-radius:22px 22px 0 0;aspect-ratio:16/9;min-height:0}
+.entry--lead .entry__body{padding:26px 34px 32px}
+.entry--lead .entry__h{font-size:clamp(1.7rem,3vw,2.5rem)}
+.entry--lead .entry__p{font-size:1.08rem;max-width:44em}
+.entry__new{position:absolute;right:-12px;top:20px;z-index:2;background:var(--yellow);color:#2a1300;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.86rem;line-height:1;padding:9px 14px 7px;border-radius:8px;box-shadow:0 4px 0 var(--yellow-d);transform:rotate(4deg)}
+
+.note{max-width:620px;margin:0 auto;background:#fff;color:var(--ink);border-radius:22px;padding:30px 30px 34px;text-align:center;box-shadow:0 8px 0 #d8c59a,0 22px 34px rgba(60,30,90,.2)}
+.note svg.note__kite{width:54px;height:62px;margin:0 auto 10px}
+.note h2{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.05;color:var(--red)}
+.note p{margin-top:10px;font-weight:700;color:#4b3a63}
+.note__act{margin-top:24px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.note--load h2{color:var(--violet-3)}
+.note--load .note__kite{animation:drift 2.4s ease-in-out infinite alternate}
+.tl-end{margin-top:8px;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:800;color:#4b3a63;text-align:center}
+.tl-end svg{flex:none;width:30px;height:34px}
+.tl-end b{font-family:var(--hand);font-size:1.7rem;line-height:1;color:#3b3a8a;margin-right:4px}
+[hidden]{display:none!important}
+
+/* ---------- waitlist ---------- */
+.wait{position:relative;isolation:isolate;padding:clamp(90px,11vw,150px) 0 clamp(90px,11vw,150px);text-align:center;overflow:hidden;background:#12072e}
+.wait__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;z-index:-2}
+.wait::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 60%,rgba(21,10,51,.84) 0%,rgba(21,10,51,.7) 60%,rgba(21,10,51,.84) 100%)}
+.wait .h2{font-size:clamp(2.5rem,6vw,5rem);text-shadow:0 4px 0 var(--orange-d),0 8px 0 #5c120f,0 16px 26px rgba(10,0,40,.6)}
+.wait .lead{margin-inline:auto;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(15,4,45,.9)}
+.form{margin:34px auto 0;max-width:640px;display:flex;gap:12px;background:#150a33e6;padding:12px;border-radius:22px;box-shadow:0 8px 0 #08021a,0 26px 40px rgba(5,0,25,.6);border:2px solid rgba(255,243,218,.2)}
+.form input{flex:1;min-width:0;border:0;border-radius:13px;background:var(--cream);color:var(--ink);font:800 1.08rem var(--body);padding:0 18px;height:62px;box-shadow:inset 0 4px 0 rgba(120,80,20,.18)}
+.form input::placeholder{color:#6b5a80;opacity:1}
+.form .btn{height:55px;padding-block:0}
+.form__ok{display:none;margin:34px auto 0;max-width:640px;background:var(--cream);color:var(--ink);padding:22px 26px;border-radius:22px;box-shadow:0 8px 0 #c9a868,0 26px 40px rgba(5,0,25,.6);font-weight:800;font-size:1.1rem}
+.form__ok b{display:block;font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--red);line-height:1.1;margin-bottom:4px}
+.wait.is-done .form{display:none}
+.wait.is-done .form__ok{display:block;animation:pop .5s var(--ease)}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.form__err{margin:16px auto 0;max-width:640px;background:#4a0f1c;border:2px solid #ff8f86;color:#fff;font-weight:800;padding:12px 18px;border-radius:14px}
+.form .btn[disabled]{filter:saturate(.5) brightness(.9);cursor:progress}
+.wait__alt{margin-top:26px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;font-weight:800;color:#e9deff}
+.wait__small{margin-top:18px;font-size:.88rem;font-weight:700;color:#cbbcf0}
+
+/* ---------- footer ---------- */
+.foot{background:#0d0524;padding:56px 0 34px;color:#b9abd9;font-size:.95rem;position:relative}
+.foot__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;align-items:start}
+.foot p{margin-top:16px;max-width:30em;line-height:1.55}
+.foot h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;color:var(--yellow);margin-bottom:12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{text-decoration:none;font-weight:700}
+.foot ul a:hover{color:var(--yellow)}
+.foot__bar{margin-top:44px;padding-top:22px;border-top:2px solid #241353;display:flex;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;font-size:.86rem;font-weight:700}
+.plat{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.plat span{display:inline-flex;align-items:center;gap:8px;background:#1d0f47;border-radius:10px;padding:8px 14px 7px;font-weight:900;color:#e9deff;font-size:.86rem}
+.plat svg{width:18px;height:18px;fill:currentColor}
+/* ---------- language switch (PT / EN) ---------- */
+.lang{display:inline-flex;flex:none;gap:3px;padding:3px;border-radius:12px;background:#150a33b3;box-shadow:inset 0 0 0 2px rgba(255,243,218,.3)}
+.lang button{border:0;background:none;color:#e9deff;font-family:var(--display);font-size:.92rem;letter-spacing:.06em;line-height:1;min-width:42px;padding:9px 10px 7px;border-radius:9px;transition:background .2s,color .2s}
+.lang button:hover{color:#fff;background:rgba(255,255,255,.14)}
+.lang button[aria-pressed="true"]{background:var(--yellow);color:#2a1300;box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 2px 0 var(--yellow-d)}
+.nav__lang{margin-right:-8px}
+.lang--foot{background:#1d0f47;box-shadow:none}
+.foot__bar{align-items:center}
+.nav__m--lang{padding:10px 12px 6px}
+.nav__m--lang .lang button{min-width:64px;padding:13px 16px 11px;font-size:1.05rem}
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav__links a{padding:10px 9px;font-size:.9rem}
+  /* com o seletor de idioma no topo, o botão de chamada só cabe em telas largas */
+  .nav__in{gap:18px}
+  .nav__cta{display:none}
+  .nav__lang{margin-right:0}
+  .day{--col:150px;--gap:52px}
+  .day__date time{width:132px}
+  .day__date b{font-size:3rem}
+}
+@media (max-width:900px){
+  .nav__burger{display:block}
+  .nav__m{display:block}
+  .nav__cta{display:none}
+  .nav__lang{display:none}
+  .nav__links{position:absolute;left:12px;right:12px;top:calc(100% + 6px);flex-direction:column;gap:2px;background:#1d0f47;border-radius:18px;padding:10px;box-shadow:0 8px 0 #0c0522,0 24px 40px rgba(6,0,30,.6);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .2s,transform .25s var(--ease),visibility .2s}
+  .nav.is-open .nav__links{opacity:1;visibility:visible;transform:none}
+  .nav__links a{padding:14px 16px;font-size:1.05rem}
+  .dhero::before{background:linear-gradient(0deg,rgba(21,10,51,.96) 0%,rgba(21,10,51,.8) 55%,rgba(21,10,51,.45) 100%)}
+  .dkite{display:none}
+  .fbar{top:80px;margin-inline:-20px}
+  .filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;max-width:100%;border-radius:0;padding:12px 20px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .day{display:block;padding-left:38px}
+  .day::before{left:9px}
+  .day::after{left:0;top:9px;width:20px;height:20px}
+  .day__date{position:static;margin-bottom:18px;display:flex;justify-content:flex-start;justify-self:auto}
+  .day__date time,.day:nth-child(even) .day__date time{display:inline-flex;flex-direction:row;align-items:baseline;gap:.35em;width:auto;transform:rotate(-1.5deg);padding:9px 16px 7px;border-radius:12px;border-left:10px solid var(--red);box-shadow:0 5px 0 #d8c59a,0 12px 18px rgba(60,30,90,.18)}
+  .day__date time::before{display:none}
+  .day__date b,.day__date span,.day__date small{font-family:var(--display);font-weight:400;font-size:1.15rem;letter-spacing:.04em;text-transform:none;color:var(--ink);line-height:1.1;margin:0}
+  .day__date b{color:var(--red)}
+  html[lang="en"] .day__date b::after{content:","}
+  .entry__new{right:-6px}
+  .foot__grid{grid-template-columns:1fr 1fr}
+  .foot__grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:700px){
+  .entry{grid-template-columns:1fr}
+  .entry__art{border-radius:22px 22px 0 0;aspect-ratio:16/9;min-height:0}
+  .entry__body,.entry--lead .entry__body{padding:20px 20px 24px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .logo__kite{width:32px;height:38px}
+  .logo__txt{font-size:1.16rem}
+  .fbar{margin-inline:-16px}
+  .filters{padding-inline:16px}
+  .day{padding-left:30px}
+  .day::before{left:7px}
+  .day::after{width:16px;height:16px;top:11px;box-shadow:inset -5px -5px 0 rgba(0,0,0,.14),0 0 0 4px var(--cream)}
+  .note{padding:24px 20px 28px}
+  .note__act .btn{width:100%}
+  .form{flex-direction:column;padding:10px}
+  .form input{flex:none;width:100%}
+  .form .btn{height:58px}
+  .foot__grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js-rv .rv:not(.in){opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#topo" data-i18n="skip">Pular para o conteúdo</a>
+
+<!-- shared SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="kite" viewBox="0 0 40 46">
+    <path d="M20 31c-2 4 3 5 1 9s-5 3-6 6" fill="none" stroke="#fff3da" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16 39l6-2-1 5z" fill="#ffc933"/>
+    <path d="M20 1 36 15 20 32 4 15z" fill="#e5382d"/>
+    <path d="M20 1 36 15H20z" fill="#ffc933"/>
+    <path d="M20 15h16L20 32z" fill="#ff8a1f"/>
+    <path d="M20 1v14H4z" fill="#ff5a45"/>
+    <path d="M20 1v31M4 15h32" stroke="#5c120f" stroke-width="1.6" fill="none"/>
+  </symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <!-- low-poly ridge: main shape uses currentColor -->
+  <symbol id="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path fill="var(--e2,currentColor)" d="M0 90V52l180-34 210 40 250-50 230 44 260-36 310 30v44z"/>
+    <path fill="currentColor" d="M0 90V70l150-26 230 34 240-48 260 40 250-34 310 26v28z"/>
+  </symbol>
+  <symbol id="slope" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path fill="var(--e2,currentColor)" d="M0 90V20l520 44 920-52v78z"/>
+    <path fill="currentColor" d="M0 90V48l620 30 820-48v60z"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="index.html" aria-label="Brazilian Life, página inicial" data-i18n-attr="aria-label:logo.home">
+      <svg class="logo__kite" aria-hidden="true"><use href="#kite"/></svg>
+      <span class="logo__txt" lang="en"><b class="logo__l1">Brazilian</b><span class="logo__l2"><b>Life</b><i class="stripes"></i></span></span>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="nav__links" id="menu">
+      <li><a href="index.html#o-jogo" data-i18n="nav.game">O jogo</a></li>
+      <li><a href="index.html#historias" data-i18n="nav.stories">Histórias</a></li>
+      <li><a href="index.html#morro-do-sabia">Morro do Sabiá</a></li>
+      <li><a href="index.html#como-se-joga" data-i18n="nav.how">Como se joga</a></li>
+      <li><a href="#diario" aria-current="page" data-i18n="nav.diary">Diário</a></li>
+      <li class="nav__m" data-wl="on" hidden><a href="#lista" data-i18n="nav.waitlist">Lista de espera</a></li>
+      <li class="nav__m nav__m--lang" data-langsw hidden><div class="lang " role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label"><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></div></li>
+    </ul>
+    <div class="lang nav__lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label" data-langsw hidden><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></div>
+    <a class="btn btn--sm nav__cta" href="index.html" data-wl="off" data-i18n="cta.game">Conhecer o jogo</a>
+    <a class="btn btn--sm nav__cta" href="#lista" data-wl="on" data-i18n="nav.waitlist" hidden>Lista de espera</a>
+  </div>
+</header>
+
+<main id="topo" tabindex="-1">
+<!-- ================= HERO ================= -->
+<section class="dhero" aria-labelledby="titulo">
+  <img class="dhero__bg" src="assets/cenas/c1_laje.jpg" width="1280" height="720" alt="" decoding="async" fetchpriority="high">
+  <svg class="dkite" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+  <svg class="dkite dkite--2" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+  <div class="wrap">
+    <div class="dhero__box">
+      <a class="crumb" href="index.html"><svg aria-hidden="true"><use href="#arrow"/></svg><span data-i18n="d.back">Voltar para o início</span></a>
+      <span class="pill"><i></i><span data-i18n="pill">Em desenvolvimento · PC e Mac</span></span>
+      <h1 class="dtitle" id="titulo">
+        <span class="dtitle__top" data-i18n="d.title.top">Diário de</span>
+        <span class="dtitle__main" data-i18n="d.title.main">desenvolvimento</span>
+      </h1>
+      <p class="dhero__pitch" data-i18n-html="d.pitch">Tudo o que muda em <span lang="en">Brazilian Life</span>, anotado dia a dia para quem vai jogar. Por enquanto, quase tudo acontece na primeira história, Morro do Sabiá.</p>
+      <p class="dhero__last" id="ultima" aria-live="polite"></p>
+    </div>
+  </div>
+  <svg class="edge" style="color:#fff3da;--e2:#ffc933" aria-hidden="true"><use href="#ridge"/></svg>
+</section>
+
+<!-- ================= DIÁRIO ================= -->
+<section class="diary" id="diario" aria-labelledby="h-diario">
+  <div class="wrap">
+    <h2 class="sr" id="h-diario" data-i18n="d.h">Anotações do diário</h2>
+    <div class="fbar" id="fbar" hidden>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar anotações por assunto" data-i18n-attr="aria-label:d.filter"></div>
+    </div>
+    <p class="sr" id="status" role="status" aria-live="polite"></p>
+    <div class="tl" id="tl" aria-busy="true">
+      <div class="note note--load" id="loading">
+        <svg class="note__kite" viewBox="0 0 40 46" aria-hidden="true"><use href="#kite"/></svg>
+        <h2 data-i18n="d.loading.h">Abrindo o diário…</h2>
+        <p data-i18n="d.loading.p">Só um instante, as anotações já vêm.</p>
+      </div>
+      <noscript>
+        <div class="note">
+          <h2>O diário precisa de JavaScript</h2>
+          <p>Ative o JavaScript do navegador para ler as anotações, ou volte para a página inicial.</p>
+          <div class="note__act"><a class="btn btn--sm btn--violet" href="index.html">Voltar para o início</a></div>
+        </div>
+      </noscript>
+    </div>
+    <p class="tl-end" id="tlEnd" hidden><svg width="30" height="34" aria-hidden="true"><use href="#kite"/></svg><span data-i18n-html="d.end"><b>Foi aqui que o diário começou.</b> As próximas páginas ainda estão em branco.</span></p>
+  </div>
+</section>
+
+<!-- ================= LISTA DE ESPERA (só aparece com SITE.waitlistEndpoint preenchido) ================= -->
+<section class="wait" id="lista" aria-labelledby="h-lista" data-wl="on" hidden>
+  <img class="wait__bg" src="assets/cenas/c2_virada.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+  <div class="wrap">
+    <span class="pill rv"><i></i><span data-i18n="pill">Em desenvolvimento · PC e Mac</span></span>
+    <h2 class="h2 rv" id="h-lista" style="--d:.05s" data-i18n="wait.h.on">Guarde seu lugar.</h2>
+    <p class="lead rv" style="--d:.1s" data-i18n="wait.lead.on">O jogo ainda não está à venda. Deixe seu e-mail e a gente avisa quando tiver novidade.</p>
+    <form class="form rv" id="form" style="--d:.15s" novalidate>
+      <label class="sr" for="email" data-i18n="form.label">Seu e-mail</label>
+      <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="seu@email.com" data-i18n-attr="placeholder:form.placeholder" required>
+      <button class="btn" type="submit" data-i18n="form.send">Entrar na lista</button>
+    </form>
+    <p class="form__err" id="formErr" role="alert" data-i18n="form.err" hidden>Não deu para anotar seu e-mail agora. Tente de novo daqui a pouco.</p>
+    <div class="form__ok" id="formOk" role="status" tabindex="-1" data-i18n-html="form.ok"><b>Anotado. Obrigado!</b>Quando tiver novidade do jogo, a gente avisa por e-mail.</div>
+    <p class="wait__alt" data-x hidden><span data-i18n="wait.alt">Prefere acompanhar de perto?</span><a class="btn btn--sm btn--dark" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#x"/></svg><span data-i18n="x.follow">Seguir no X</span><span class="sr" data-i18n="x.newtab"> (abre em nova aba)</span></a></p>
+    <p class="wait__small" data-i18n="wait.small">Só avisos do jogo. Nada de spam.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Brazilian Life, página inicial" data-i18n-attr="aria-label:logo.home">
+          <svg class="logo__kite" aria-hidden="true"><use href="#kite"/></svg>
+          <span class="logo__txt" lang="en"><b class="logo__l1">Brazilian</b><span class="logo__l2"><b>Life</b><i class="stripes"></i></span></span>
+        </a>
+        <p data-i18n="foot.about">Uma coleção de histórias de vida, de vários cantos do Brasil, para jogar capítulo por capítulo. Feito por uma pessoa só, com muito café.</p>
+        <div class="plat" role="group" aria-label="Plataformas" data-i18n-attr="aria-label:foot.plat">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM9 18h6v2H9z"/></svg>PC</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM2 18h20v2H2z"/></svg>Mac</span>
+          <span data-i18n="foot.dev">Em desenvolvimento</span>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="foot.h.game">O jogo</h3>
+        <ul><li><a href="index.html#o-jogo" data-i18n="foot.what">O que é</a></li><li><a href="index.html#historias" data-i18n="nav.stories">Histórias</a></li><li><a href="index.html#morro-do-sabia">Morro do Sabiá</a></li><li><a href="index.html#como-se-joga" data-i18n="nav.how">Como se joga</a></li></ul>
+      </div>
+      <div>
+        <h3 data-i18n="foot.h.follow">Acompanhe</h3>
+        <ul><li><a href="#topo" aria-current="page" data-i18n="foot.diary">Diário de desenvolvimento</a></li><li><a href="index.html" data-i18n="foot.home">Página inicial</a></li><li data-wl="on" hidden><a href="#lista" data-i18n="nav.waitlist">Lista de espera</a></li><li data-x hidden><a target="_blank" rel="noopener">X<span class="sr"> (abre em nova aba)</span></a></li></ul>
+      </div>
+    </div>
+    <div class="foot__bar"><span data-i18n="foot.copy">© 2026 Brazilian Life. O Morro do Sabiá e seus moradores são ficção.</span><span class="lang lang--foot" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label" data-langsw hidden><button type="button" data-lang="pt" aria-pressed="true" title="Português" lang="pt-BR"><span aria-hidden="true">PT</span><span class="sr">Português</span></button><button type="button" data-lang="en" aria-pressed="false" title="English" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></button></span><noscript><span>Português · English</span></noscript></div>
+  </div>
+</footer>
+
+<script>
+/* ================= CONFIGURAÇÃO DO SITE =================
+   O mesmo bloco existe em index.html e em changelog.html: mude nos dois.
+   xUrl             endereço do perfil do jogo no X (ex.: 'https://x.com/perfil').
+                    Vazio = nenhum botão "Seguir no X" aparece.
+   waitlistEndpoint endereço que recebe o e-mail da lista de espera por POST
+                    (campo "email"; precisa responder com sucesso, 2xx).
+                    Vazio = a lista de espera fica fechada e os botões levam ao diário. */
+var SITE = { xUrl: '', waitlistEndpoint: '' };
+
+(function(){
+  var d=document,root=d.documentElement,qs=new URLSearchParams(location.search);
+  var isStatic=qs.has('static');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function each(sel,fn){[].forEach.call(d.querySelectorAll(sel),fn)}
+
+  /* ---- config: X e lista de espera ---- */
+  var hasX=!!SITE.xUrl,hasWl=!!SITE.waitlistEndpoint;
+  each('[data-wl]',function(el){if((el.getAttribute('data-wl')==='on')===hasWl)el.hidden=false;else el.remove()});
+  each('[data-wl-text]',function(el){if(hasWl){el.textContent=el.getAttribute('data-wl-text');if(el.hasAttribute('data-wl-i18n'))el.setAttribute('data-i18n',el.getAttribute('data-wl-i18n'))}});
+  each('[data-x]',function(el){
+    if(!hasX){el.remove();return}
+    el.hidden=false;
+    (el.tagName==='A'?[el]:[].slice.call(el.querySelectorAll('a'))).forEach(function(a){a.href=SITE.xUrl});
+  });
+  each('[data-nox]',function(el){if(hasX)el.remove()});
+
+  /* ================= INGLÊS =================
+     Texto em inglês de tudo o que tem data-i18n / data-i18n-html / data-i18n-attr no HTML e do que o script monta.
+     O português é o próprio HTML. As anotações em inglês ficam no changelog.json (title_en, text_en, alt_en). */
+  var EN={
+    "meta.title": "Development diary — Brazilian Life",
+    "meta.desc": "The development diary of Brazilian Life: what’s new in the story, the visuals, the sound and the way it plays, told for the people who will play it. In development for PC and Mac.",
+    "lang.label": "Language",
+    "skip": "Skip to content",
+    "nav.open": "Open menu",
+    "nav.close": "Close menu",
+    "nav.game": "The game",
+    "nav.stories": "Stories",
+    "nav.how": "How it plays",
+    "nav.diary": "Diary",
+    "nav.waitlist": "Waitlist",
+    "pill": "In development · PC and Mac",
+    "x.follow": "Follow on X",
+    "x.newtab": " (opens in a new tab)",
+    "wait.h.on": "Save your place.",
+    "wait.lead.on": "The game isn’t out yet. Leave your email and we’ll let you know when there’s news.",
+    "form.label": "Your email",
+    "form.placeholder": "you@email.com",
+    "form.send": "Join the list",
+    "form.err": "We couldn’t save your email just now. Please try again in a little while.",
+    "form.ok": "<b>Got it. Thank you!</b>When there’s news about the game, we’ll send you an email.",
+    "form.invalid": "Please enter a valid email address.",
+    "form.sending": "Sending…",
+    "wait.alt": "Rather follow along up close?",
+    "wait.small": "Game news only. No spam.",
+    "foot.about": "A collection of life stories from all over Brazil, to play chapter by chapter. Made by one person, with a lot of coffee.",
+    "foot.plat": "Platforms",
+    "foot.dev": "In development",
+    "foot.h.game": "The game",
+    "foot.what": "What it is",
+    "foot.h.follow": "Follow along",
+    "foot.diary": "Development diary",
+    "foot.copy": "© 2026 Brazilian Life. Morro do Sabiá and the people who live there are fictional.",
+    "logo.home": "Brazilian Life, home page",
+    "cta.game": "Discover the game",
+    "foot.home": "Home page",
+    "d.back": "Back to the home page",
+    "d.title.top": "Development",
+    "d.title.main": "diary",
+    "d.pitch": "Everything that changes in Brazilian Life, written down day by day for the people who will play it. For now, almost all of it happens in the first story, Morro do Sabiá.",
+    "d.h": "Diary entries",
+    "d.filter": "Filter entries by topic",
+    "d.loading.h": "Opening the diary…",
+    "d.loading.p": "Just a moment, the entries are on their way.",
+    "d.end": "<b>This is where the diary began.</b> The next pages are still blank.",
+    "d.last": "Latest entry: ",
+    "d.newest": "Latest",
+    "d.news": "News",
+    "d.img": "Game image: ",
+    "d.blank.h": "A blank page, for now",
+    "d.blank.p": "There are no entries about {0} in the diary yet. One will turn up soon.",
+    "d.blank.other": "this topic",
+    "d.all": "See all entries",
+    "d.count.0": "No entries",
+    "d.count.1": "Showing 1 entry",
+    "d.count.n": "Showing {0} entries",
+    "d.count.tag": " tagged ",
+    "d.chip.1": "1 entry",
+    "d.chip.n": "{0} entries",
+    "d.fail.h": "The diary got stuck in the drawer",
+    "d.fail.p": "We couldn’t open the entries just now. It may be the connection. Please try again in a little while.",
+    "d.retry": "Try again",
+    "d.empty.h": "The diary is still blank",
+    "d.empty.p": "The first entry is on its way. Come back soon."
+  };
+
+  /* ---- idioma: português é o texto do HTML; o inglês vem do dicionário EN ----
+     Ordem de escolha: ?lang=en|pt no endereço, depois a escolha guardada, depois o idioma do navegador. */
+  var LANGS=['pt','en'],LS_KEY='brazilianlife-lang';
+  var autoLang=/^en/i.test(navigator.language||'')?'en':'pt';
+  var lang='pt',onLang=[],nodes=[];
+  function tr(key,pt){return lang==='en'&&EN[key]!=null?EN[key]:pt}
+  function readLang(){
+    var q=String(qs.get('lang')||'').toLowerCase().slice(0,2);
+    if(LANGS.indexOf(q)>=0)return q;
+    try{var s=localStorage.getItem(LS_KEY);if(LANGS.indexOf(s)>=0)return s}catch(err){}
+    return autoLang;
+  }
+  /* links entre as duas páginas levam o idioma junto */
+  function withLang(h){
+    var i=h.indexOf('#'),base=(i<0?h:h.slice(0,i)).replace(/\?.*$/,''),hash=i<0?'':h.slice(i);
+    return base+(lang==='en'||lang!==autoLang?'?lang='+lang:'')+hash;
+  }
+  function syncLinks(){
+    each('a[href]',function(a){
+      var h=a.getAttribute('data-href')||a.getAttribute('href');
+      if(!/^(index|changelog)\.html($|[?#])/.test(h))return;
+      a.setAttribute('data-href',h);a.setAttribute('href',withLang(h));
+    });
+  }
+  each('[data-i18n]',function(el){nodes.push({el:el,key:el.getAttribute('data-i18n'),pt:el.textContent})});
+  each('[data-i18n-html]',function(el){nodes.push({el:el,key:el.getAttribute('data-i18n-html'),pt:el.innerHTML,html:true})});
+  each('[data-i18n-attr]',function(el){
+    el.getAttribute('data-i18n-attr').split(';').forEach(function(p){
+      var i=p.indexOf(':');if(i<0)return;
+      var a=p.slice(0,i).trim();nodes.push({el:el,attr:a,key:p.slice(i+1).trim(),pt:el.getAttribute(a)||''});
+    });
+  });
+  var ptTitle=d.title,metaDesc=d.querySelector('meta[name="description"]'),ptDesc=metaDesc?metaDesc.getAttribute('content'):'';
+  function setLang(l,byUser){
+    lang=l;root.lang=l==='en'?'en':'pt-BR';
+    nodes.forEach(function(n){
+      var v=tr(n.key,n.pt);
+      if(n.attr)n.el.setAttribute(n.attr,v);else if(n.html)n.el.innerHTML=v;else n.el.textContent=v;
+    });
+    d.title=tr('meta.title',ptTitle);
+    if(metaDesc)metaDesc.setAttribute('content',tr('meta.desc',ptDesc));
+    each('[data-lang]',function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===l)});
+    syncLinks();
+    onLang.forEach(function(f){f()});
+    if(byUser){
+      try{localStorage.setItem(LS_KEY,l)}catch(err){}
+      try{var u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(err){}
+    }
+  }
+  each('[data-langsw]',function(el){el.hidden=false});
+  each('[data-lang]',function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-lang');if(l!==lang)setLang(l,true)})});
+  setLang(readLang(),false);
+
+  /* ---- reveal (content stays visible without JS / IO / with ?static=1) ---- */
+  if(!isStatic&&!reduce&&'IntersectionObserver' in window){
+    root.classList.add('js-rv');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    each('.rv',function(el){io.observe(el)});
+    /* fallback: nothing inside the viewport may stay invisible, whatever the observer does */
+    var sweepQueued=false;
+    var sweep=function(){
+      sweepQueued=false;
+      each('.rv:not(.in)',function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){el.classList.add('in');io.unobserve(el)}});
+    };
+    var queueSweep=function(){if(!sweepQueued){sweepQueued=true;(window.requestAnimationFrame||setTimeout)(sweep)}};
+    addEventListener('scroll',queueSweep,{passive:true});
+    addEventListener('resize',queueSweep);
+    addEventListener('load',queueSweep);
+    setTimeout(sweep,1200);
+  }
+
+  /* ---- nav ---- */
+  var nav=d.getElementById('nav'),burger=d.getElementById('burger'),menu=d.getElementById('menu');
+  if(nav){
+    var onScroll=function(){nav.classList.toggle('is-solid',scrollY>40)};
+    addEventListener('scroll',onScroll,{passive:true});onScroll();
+  }
+  if(nav&&burger&&menu){
+    var isOpen=function(){return nav.classList.contains('is-open')};
+    var setMenu=function(open){nav.classList.toggle('is-open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?tr('nav.close','Fechar menu'):tr('nav.open','Abrir menu'))};
+    setMenu(false);onLang.push(function(){setMenu(isOpen())});
+    burger.addEventListener('click',function(){setMenu(!isOpen())});
+    menu.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+    addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen()){setMenu(false);burger.focus()}});
+    d.addEventListener('click',function(e){if(isOpen()&&!nav.contains(e.target))setMenu(false)});
+  }
+
+  /* ---- diário ---- */
+  var MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  /* en = nome do assunto em inglês; about = como ele entra na frase "no entries about ..." */
+  var TAGS=[
+    {id:'todos',label:'Todos',en:'All'},
+    {id:'historia',label:'História',vazio:'da história',en:'Story',about:'the story'},
+    {id:'visual',label:'Visual',vazio:'do visual',en:'Visuals',about:'the visuals'},
+    {id:'som',label:'Som',vazio:'do som',en:'Sound',about:'the sound'},
+    {id:'jogabilidade',label:'Jogabilidade',vazio:'do jeito de jogar',en:'Gameplay',about:'the gameplay'},
+    {id:'bastidores',label:'Bastidores',vazio:'dos bastidores',en:'Behind the scenes',about:'what goes on behind the scenes'}
+  ];
+  var tl=d.getElementById('tl'),fbar=d.getElementById('fbar'),filtersEl=d.getElementById('filters'),statusEl=d.getElementById('status'),endEl=d.getElementById('tlEnd'),ultimaEl=d.getElementById('ultima');
+  var entries=[],current='todos',chips={},state='loading';
+  function tagName(t){return lang==='en'&&t.en?t.en:t.label}
+  function tagById(id){return TAGS.filter(function(x){return x.id===id})[0]}
+  /* texto da anotação no idioma atual; sem a versão em inglês, fica o português */
+  function eText(e,f){return lang==='en'&&e[f+'En']?e[f+'En']:e[f]}
+  function fmt(s,v){return s.replace('{0}',v)}
+
+  function el(tag,cls,text){var n=d.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+  function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()}
+  function tagId(s){var n=norm(s);for(var i=1;i<TAGS.length;i++)if(TAGS[i].id===n)return n;return 'outro'}
+  function parseDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||''));if(!m)return null;var mo=+m[2],da=+m[3];if(mo<1||mo>12||da<1||da>31)return null;return {y:+m[1],m:mo,d:da,iso:m[1]+'-'+m[2]+'-'+m[3]}}
+  function longDate(o){return lang==='en'?MONTHS[o.m-1]+' '+o.d+', '+o.y:o.d+' de '+MESES[o.m-1]+' de '+o.y}
+  function kite(cls){var s=d.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class',cls);s.setAttribute('viewBox','0 0 40 46');s.setAttribute('aria-hidden','true');var u=d.createElementNS('http://www.w3.org/2000/svg','use');u.setAttribute('href','#kite');s.appendChild(u);return s}
+
+  function note(title,text,actions){
+    var n=el('div','note');n.appendChild(kite('note__kite'));
+    n.appendChild(el('h2',null,title));n.appendChild(el('p',null,text));
+    if(actions&&actions.length){var a=el('div','note__act');actions.forEach(function(x){a.appendChild(x)});n.appendChild(a)}
+    return n;
+  }
+  function button(label,cls,fn){var b=el('button','btn btn--sm '+(cls||''),label);b.type='button';b.addEventListener('click',fn);return b}
+  function link(label,cls,href){var a=el('a','btn btn--sm '+(cls||''),label);a.setAttribute('data-href',href);a.href=withLang(href);return a}
+
+  function card(e,lead,i){
+    var art=el('article','entry t-'+e.tagId+(lead?' entry--lead':''));
+    if(e.id)art.id=e.id;
+    art.style.setProperty('--d',Math.min(i,6)*0.05+'s');
+    var title=eText(e,'title'),known=tagById(e.tagId);
+    if(lead)art.appendChild(el('span','entry__new',tr('d.newest','Mais recente')));
+    if(e.image){
+      var fig=el('div','entry__art'),img=new Image();
+      img.loading=lead?'eager':'lazy';img.decoding='async';img.width=1280;img.height=720;img.alt=eText(e,'alt')||(tr('d.img','Imagem do jogo: ')+title);
+      img.onerror=function(){fig.remove();art.classList.remove('entry--lead');art.classList.add('entry--plain')};
+      img.src=e.image;fig.appendChild(img);art.appendChild(fig);
+    }else art.classList.add('entry--plain');
+    var b=el('div','entry__body');
+    b.appendChild(el('span','entry__tag',lang==='en'&&known?known.en:(e.tag||tr('d.news','Novidade'))));
+    b.appendChild(el('h4','entry__h',title));
+    String(eText(e,'text')||'').split(/\n+/).forEach(function(p){p=p.trim();if(p)b.appendChild(el('p','entry__p',p))});
+    art.appendChild(b);
+    return art;
+  }
+
+  function render(){
+    var list=current==='todos'?entries:entries.filter(function(e){return e.tagId===current});
+    tl.textContent='';
+    if(!list.length){
+      var t=tagById(current);
+      tl.appendChild(note(tr('d.blank.h','Página em branco, por enquanto'),lang==='en'?fmt(tr('d.blank.p',''),(t&&t.about)||tr('d.blank.other','')):'Ainda não tem anotação '+((t&&t.vazio)||'desse assunto')+' no diário. Logo aparece.',[button(tr('d.all','Ver todas as anotações'),'btn--violet',function(){pick('todos');chips.todos.focus()})]));
+      endEl.hidden=true;
+    }else{
+      var day=null,box=null,n=0;
+      list.forEach(function(e,i){
+        if(!day||day!==e.date.iso){
+          day=e.date.iso;
+          var sec=el('section','day'),h=el('h3','day__date'),tm=el('time');
+          tm.dateTime=e.date.iso;
+          var dayEl=el('b',null,String(e.date.d)),monthEl=el('span',null,lang==='en'?MONTHS[e.date.m-1]:'de '+MESES[e.date.m-1]);
+          /* inglês: mês, dia, ano (November 26, 2026); português: dia, mês, ano */
+          tm.appendChild(lang==='en'?monthEl:dayEl);tm.appendChild(d.createTextNode(' '));
+          tm.appendChild(lang==='en'?dayEl:monthEl);tm.appendChild(d.createTextNode(' '));
+          tm.appendChild(el('small',null,lang==='en'?String(e.date.y):'de '+e.date.y));
+          h.appendChild(tm);sec.appendChild(h);
+          box=el('div','day__list');sec.appendChild(box);tl.appendChild(sec);
+        }
+        box.appendChild(card(e,current==='todos'&&i===0&&!!e.image,n++));
+      });
+      endEl.hidden=false;
+    }
+    var lbl=current==='todos'?'':tr('d.count.tag',' de ')+tagName(tagById(current));
+    statusEl.textContent=(list.length===0?tr('d.count.0','Nenhuma anotação'):list.length===1?tr('d.count.1','Mostrando 1 anotação'):fmt(tr('d.count.n','Mostrando {0} anotações'),list.length))+lbl+'.';
+  }
+
+  function pick(id){
+    current=id;
+    Object.keys(chips).forEach(function(k){chips[k].setAttribute('aria-pressed',k===id)});
+    render();
+    try{history.replaceState(null,'',id==='todos'?location.pathname+location.search:'#'+id)}catch(err){}
+  }
+
+  function buildFilters(){
+    filtersEl.textContent='';
+    TAGS.forEach(function(t){
+      var count=t.id==='todos'?entries.length:entries.filter(function(e){return e.tagId===t.id}).length;
+      var b=el('button','fchip t-'+t.id);b.type='button';b.setAttribute('aria-pressed',t.id===current);
+      if(t.id!=='todos')b.appendChild(el('i'));
+      b.appendChild(el('span',null,tagName(t)));
+      var c=el('small',null,String(count));c.setAttribute('aria-label',count===1?tr('d.chip.1','1 anotação'):fmt(tr('d.chip.n','{0} anotações'),count));b.appendChild(c);
+      if(!count)b.setAttribute('data-empty','');
+      b.addEventListener('click',function(){
+        if(current===t.id)return;
+        pick(t.id);
+        var top=d.getElementById('diario').getBoundingClientRect().top;
+        if(top<0)scrollTo({top:scrollY+top-70,behavior:reduce?'auto':'smooth'});
+      });
+      chips[t.id]=b;filtersEl.appendChild(b);
+    });
+    fbar.hidden=false;
+    var on=chips[current];if(on&&filtersEl.scrollWidth>filtersEl.clientWidth)filtersEl.scrollLeft=on.offsetLeft-(filtersEl.clientWidth-on.offsetWidth)/2;
+  }
+
+  function fail(){
+    state='fail';
+    tl.textContent='';tl.removeAttribute('aria-busy');fbar.hidden=true;endEl.hidden=true;ultimaEl.textContent='';
+    var n=note(tr('d.fail.h','O diário ficou preso na gaveta'),tr('d.fail.p','Não deu para abrir as anotações agora. Pode ser a internet. Tente de novo daqui a pouco.'),[button(tr('d.retry','Tentar de novo'),'',load),link(tr('d.back','Voltar para o início'),'btn--violet','index.html')]);
+    n.setAttribute('role','alert');tl.appendChild(n);
+  }
+
+  function showEmpty(){
+    state='empty';
+    tl.textContent='';fbar.hidden=true;
+    tl.appendChild(note(tr('d.empty.h','O diário ainda está em branco'),tr('d.empty.p','A primeira anotação está a caminho. Volte logo.'),[link(tr('d.back','Voltar para o início'),'btn--violet','index.html')]));
+  }
+  function showLast(){ultimaEl.textContent=tr('d.last','Última anotação: ')+longDate(entries[0].date)}
+
+  function load(){
+    tl.setAttribute('aria-busy','true');
+    fetch('changelog.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(data){
+      var list=data&&Array.isArray(data.entries)?data.entries:null;
+      if(!list)throw new Error('formato');
+      entries=list.map(function(e,i){
+        if(!e||!e.title)return null;var dt=parseDate(e.date);if(!dt)return null;
+        return {date:dt,title:String(e.title),titleEn:e.title_en?String(e.title_en):'',tag:String(e.tag||'').trim(),tagId:tagId(e.tag),text:e.text,textEn:e.text_en?String(e.text_en):'',image:e.image?String(e.image):'',alt:e.alt?String(e.alt):'',altEn:e.alt_en?String(e.alt_en):'',id:e.id?String(e.id):'',i:i};
+      }).filter(Boolean).sort(function(a,b){return a.date.iso<b.date.iso?1:a.date.iso>b.date.iso?-1:a.i-b.i});
+      tl.removeAttribute('aria-busy');
+      if(!entries.length){showEmpty();return}
+      state='ok';showLast();
+      /* #historia, #visual... = filtro; #id-de-uma-anotação = rola até ela; endereço malformado não quebra nada */
+      var raw='',goTo='';
+      try{raw=decodeURIComponent(location.hash.slice(1))}catch(err){raw=''}
+      var h=norm(raw);
+      if(h&&h!=='todos'&&TAGS.some(function(t){return t.id===h}))current=h;
+      else if(raw&&entries.some(function(e){return e.id===raw}))goTo=raw;
+      buildFilters();render();
+      if(goTo){var target=d.getElementById(goTo);if(target)(window.requestAnimationFrame||setTimeout)(function(){target.scrollIntoView()})}
+    }).catch(fail);
+  }
+  load();
+  /* troca de idioma: refaz o que o script montou (filtros, datas, anotações, avisos) */
+  onLang.push(function(){
+    if(state==='ok'){showLast();buildFilters();render()}
+    else if(state==='empty')showEmpty();
+    else if(state==='fail')fail();
+  });
+
+  /* ---- lista de espera: só existe com SITE.waitlistEndpoint; o obrigado só aparece se o envio deu certo ---- */
+  var form=d.getElementById('form');
+  if(form&&hasWl){
+    var email=d.getElementById('email'),formErr=d.getElementById('formErr'),formOk=d.getElementById('formOk'),send=form.querySelector('button[type="submit"]'),sending=false;
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(sending)return;
+      if(!email.value||!email.checkValidity()){email.focus();email.setCustomValidity(tr('form.invalid','Digite um e-mail válido.'));email.reportValidity();email.setCustomValidity('');return}
+      var label=send?send.textContent:'';
+      sending=true;if(formErr)formErr.hidden=true;if(send){send.disabled=true;send.textContent=tr('form.sending','Enviando…')}
+      fetch(SITE.waitlistEndpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+        .then(function(r){
+          if(!r.ok)throw new Error(r.status);
+          var w=form.closest('.wait');if(w)w.classList.add('is-done');
+          if(formOk)formOk.focus();
+        })
+        .catch(function(){if(formErr)formErr.hidden=false})
+        .then(function(){sending=false;if(send){send.disabled=false;send.textContent=label}});
+    });
+  }
+})();
+</script>
+</body>
+</html>

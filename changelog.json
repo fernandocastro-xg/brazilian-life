@@ -1,0 +1,236 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-26",
+      "id": "brazilian-life",
+      "title": "O jogo agora se chama Brazilian Life",
+      "title_en": "The game is now called Brazilian Life",
+      "tag": "Bastidores",
+      "text": "O jogo ganhou nome definitivo: Brazilian Life. E deixou claro o que sempre quis ser: uma coleção de histórias de vida de vários cantos do Brasil. A tela de começo virou \"Escolha uma história\"; a primeira é Morro do Sabiá, no Rio de Janeiro de 1989, e as outras ainda vão nascer.",
+      "text_en": "The game has its final name: Brazilian Life. And it now says plainly what it always wanted to be: a collection of life stories from all over Brazil. The opening screen became “Choose a story”; the first one is Morro do Sabiá, in the Rio de Janeiro of 1989, and the others are yet to be born.",
+      "image": "assets/telas/historias.jpg",
+      "alt": "Tela do jogo: a lista \"Escolha uma história\" com Morro do Sabiá em destaque sobre uma vista do Rio de Janeiro ao pôr do sol",
+      "alt_en": "Game screen: the “Choose a story” list with Morro do Sabiá highlighted over a view of Rio de Janeiro at sunset"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Uma terceira saída na noite da chuva",
+      "title_en": "A third way out on the night of the rain",
+      "tag": "História",
+      "text": "A primeira cena do jogo ganhou mais um caminho: Rosângela pode abrir a porta da rua devagar e tentar descer a escadaria sozinha, debaixo do temporal. De quebra, a passagem de uma cena para outra ficou mais suave, com um corte pelo escuro ou um cartão avisando quanto tempo passou.",
+      "text_en": "The very first scene of the game has one more path: Rosângela can ease the street door open and try to go down the stairway alone, in the middle of the storm. On top of that, moving from one scene to the next got gentler, with a cut through darkness or a card telling you how much time has passed.",
+      "image": "assets/telas/sozinha.jpg",
+      "alt": "Tela do jogo: Rosângela desce a escadaria do morro debaixo de chuva, apoiada no muro, com o texto da cena em folha de caderno",
+      "alt_en": "Game screen: Rosângela makes her way down the hillside stairway in the rain, leaning on the wall, with the scene’s text on a sheet of notebook paper"
+    },
+    {
+      "id": "zefa-sobe-a-escada",
+      "date": "2026-11-26",
+      "title": "Dona Zefa sobe a escada da laje",
+      "title_en": "Dona Zefa climbs the stairs to the laje",
+      "tag": "Visual",
+      "text": "No café da manhã na laje, Dona Zefa não aparece mais do nada. Ela sobe a escada, atravessa a laje no passo dela e senta no caixote ao seu lado. É um detalhe pequeno, mas a cena ficou com cara de casa de vó.",
+      "text_en": "At breakfast on the laje, Dona Zefa no longer appears out of nowhere. She climbs the stairs, crosses the rooftop at her own pace and sits down on the crate beside you. It’s a small detail, but now the scene feels like a grandmother’s house.",
+      "image": "assets/telas/chega_7.jpg",
+      "alt": "Tela do jogo: a laje de manhã em 3D, com varal colorido, caixa-d'água azul e Dona Zefa chegando perto dos caixotes",
+      "alt_en": "Game screen: the laje in the morning in 3D, with a colourful clothesline, a blue water tank and Dona Zefa walking up to the crates"
+    },
+    {
+      "id": "rostos-com-emocao",
+      "date": "2026-11-26",
+      "title": "Rostos que mudam com a conversa",
+      "title_en": "Faces that change with the conversation",
+      "tag": "Visual",
+      "text": "Os retratos agora acompanham o que está sendo dito: alegria, carinho, preocupação, surpresa, tristeza, cara fechada. São 59 retratos novos para a família e a vizinhança do Morro do Sabiá.",
+      "text_en": "Portraits now follow what is being said: joy, tenderness, worry, surprise, sadness, a stern look. That makes 59 new portraits for the family and the neighbours of Morro do Sabiá.",
+      "image": "assets/telas/emocao_1.jpg",
+      "alt": "Tela do jogo: o barraco à noite em 3D, com a fala de Dona Zefa e o retrato dela ao lado do texto",
+      "alt_en": "Game screen: the barraco at night in 3D, with Dona Zefa’s line and her portrait beside the text"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Quem está falando? A polaroide responde",
+      "title_en": "Who’s talking? The polaroid answers",
+      "tag": "Visual",
+      "text": "As falas do jogo agora vêm com a foto de quem fala, presa no bilhete como uma polaroide, com o nome escrito embaixo. Foram mais de 500 falas marcadas, em português e em inglês, e 15 retratos de 12 personagens.",
+      "text_en": "Lines in the game now come with a photo of whoever is speaking, taped to the note like a polaroid, with the name written underneath. More than 500 lines were tagged, in Portuguese and in English, with 15 portraits of 12 characters.",
+      "image": "assets/telas/fala_3.jpg",
+      "alt": "Tela do jogo: uma criança na porta de casa vê a mãe descer a ladeira de madrugada; a fala de Rosângela vem com a foto dela",
+      "alt_en": "Game screen: a child at the front door watches their mother walk down the hill before daybreak; Rosângela’s line comes with her photo"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "A história escrita em folha de caderno",
+      "title_en": "The story, written on notebook paper",
+      "tag": "Visual",
+      "text": "A caixa de texto virou uma folha de caderno: papel amarelado, margem vermelha, fita adesiva e letra de mão. O texto chega um parágrafo por vez, com as letras aparecendo, e uma etiqueta de papel no alto mostra o lugar e a data da cena.",
+      "text_en": "The text box became a sheet from a school notebook: yellowed paper, a red margin, sticky tape and handwriting. The text arrives one paragraph at a time, letter by letter, and a paper tag at the top shows the place and date of the scene.",
+      "image": "assets/telas/caderno_c3.jpg",
+      "alt": "Tela do jogo: cena ilustrada no portão do colégio, com as escolhas escritas em folha de caderno",
+      "alt_en": "Game screen: an illustrated scene at the school gate, with the choices written on notebook paper"
+    },
+    {
+      "id": "capitulo-3",
+      "date": "2026-11-25",
+      "title": "Capítulo 3: Quem fica",
+      "title_en": "Chapter 3: The one who stays",
+      "tag": "História",
+      "text": "De 2000 a 2004, dos 11 aos 15 anos. São 33 cenas e quatro finais, e o começo do capítulo muda conforme o jeito que você terminou o anterior. É o capítulo das despedidas e das decisões que ninguém toma por você.",
+      "text_en": "From 2000 to 2004, ages 11 to 15. There are 33 scenes and four endings, and the chapter opens differently depending on how you ended the one before. It’s the chapter of goodbyes, and of the decisions nobody can make for you.",
+      "image": "assets/cenas/c3_pedro_ii.jpg",
+      "alt": "Ilustração: portão de um colégio antigo no primeiro dia de aula",
+      "alt_en": "Illustration: the gate of an old school on the first day of term"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Uma voz conta a história",
+      "title_en": "A voice tells the story",
+      "tag": "Som",
+      "text": "O jogo agora tem narração: uma voz lê o texto da cena enquanto a música abaixa um pouco para dar espaço. O capítulo 1 está inteiro narrado e a primeira metade do capítulo 2 também. Quem prefere ler em silêncio pode baixar ou desligar a voz nas configurações.",
+      "text_en": "The game now has narration, in Portuguese: a voice reads the scene’s text while the music dips a little to make room. Chapter 1 is narrated from start to finish, and so is the first half of chapter 2. If you’d rather read in silence, you can turn the voice down or off in the settings.",
+      "image": "assets/cenas/c1_vela.jpg",
+      "alt": "Ilustração: dentro do barraco, à luz de vela, uma mulher sentada segura um bebê enquanto chove lá fora",
+      "alt_en": "Illustration: inside the barraco, by candlelight, a woman sits holding a baby while it rains outside"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "O morro ganhou vida nos detalhes",
+      "title_en": "The hill comes alive in the details",
+      "tag": "Visual",
+      "text": "Os lugares em 3D passaram por três rodadas de capricho: luz diferente para manhã, tarde, noite e amanhecer, neblina ao longe, plantas em lata, fios, antenas, tijolo em relevo e até uma pipa presa no fio. A câmera chega mais perto, acompanha seus passos e dá um close quando você conversa com alguém.",
+      "text_en": "The 3D places went through three rounds of polish: different light for morning, afternoon, night and dawn, haze in the distance, plants in tin cans, wires, antennas, bricks in relief and even a kite caught on a wire. The camera comes in closer, follows your steps and moves in for a close-up when you talk to someone.",
+      "image": "assets/telas/chega_3.jpg",
+      "alt": "Tela do jogo: a laje de manhã em 3D, com varal colorido, caixa-d'água azul e a família tomando café",
+      "alt_en": "Game screen: the laje in the morning in 3D, with a colourful clothesline, a blue water tank and the family having breakfast"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "A tela inicial agora se mexe",
+      "title_en": "The title screen now moves",
+      "tag": "Visual",
+      "text": "A capa do jogo deixou de ser uma imagem parada. Atrás do menu, as pipas voam, a roupa balança no varal e as estrelas aparecem no céu do fim de tarde, num vídeo que se repete sem emenda.",
+      "text_en": "The game’s cover is no longer a still image. Behind the menu, kites fly, clothes sway on the line and stars come out in the dusk sky, in a video that loops without a seam.",
+      "image": "assets/capa.jpg",
+      "alt": "A capa do jogo: uma criança de costas na janela do quarto olha o morro e as pipas no céu do fim de tarde",
+      "alt_en": "The game’s cover: a child seen from behind at the bedroom window looks out at the hill and the kites in the dusk sky"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Capítulo 2: A chave no pescoço",
+      "title_en": "Chapter 2: The key round your neck",
+      "tag": "História",
+      "text": "De 1995 a 1999, dos 6 aos 10 anos, com a chave de casa pendurada no pescoço. São 32 cenas cheias de bifurcações e quatro finais diferentes. O que você decide aqui segue com você para o capítulo seguinte.",
+      "text_en": "From 1995 to 1999, ages 6 to 10, with the house key hanging round your neck. There are 32 scenes full of forks in the road and four different endings. What you decide here goes with you into the next chapter.",
+      "image": "assets/cenas/c2_chave.jpg",
+      "alt": "Ilustração: uma criança de costas na porta de casa, com a chave no pescoço, vê a mãe descer a ladeira de madrugada",
+      "alt_en": "Illustration: a child seen from behind at the front door, key round their neck, watches their mother walk down the hill before daybreak"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "A final da Copa com torcida e fogos",
+      "title_en": "The World Cup final, with a crowd and fireworks",
+      "tag": "Som",
+      "text": "Na cena da final de 1994, a rua inteira reage ao jogo: a torcida prende a respiração no quase, sofre nos pênaltis e explode na comemoração. Tem grito, tem festa e tem fogos de artifício no céu do morro.",
+      "text_en": "In the scene of the 1994 final, the whole street reacts to the match: the crowd holds its breath at the near miss, suffers through the penalties and erupts in celebration. There’s shouting, there’s a party, and there are fireworks in the sky over the hill.",
+      "image": "assets/cenas/c1_noite_tetra.jpg",
+      "alt": "Ilustração: fogos de artifício no céu do morro e a ladeira enfeitada de bandeirinhas, cheia de gente comemorando",
+      "alt_en": "Illustration: fireworks in the sky over the hill and the steep street hung with bunting, full of people celebrating"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Ninguém mais fica parado feito estátua",
+      "title_en": "Nobody stands around like a statue any more",
+      "tag": "Visual",
+      "text": "Todas as pessoas dos cenários ganharam movimento. Tem gente conversando, varrendo, estendendo roupa, escrevendo, torcendo, vendo TV e dormindo. As crianças também ficaram com tamanho e jeito de criança.",
+      "text_en": "Every person in the scenery now moves. People chat, sweep, hang out the washing, write, cheer, watch TV and sleep. The children, too, now have the size and the ways of children.",
+      "image": "assets/telas/chega_7.jpg",
+      "alt": "Tela do jogo: a laje em 3D, com as pessoas da família em movimento perto do varal e da caixa-d'água",
+      "alt_en": "Game screen: the laje in 3D, with the family moving about near the clothesline and the water tank"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "O jogo fala português e inglês",
+      "title_en": "The game speaks Portuguese and English",
+      "tag": "Bastidores",
+      "text": "Tudo o que aparece na tela, dos botões à história inteira, existe agora em português do Brasil e em inglês. Dá para trocar de idioma nas configurações no meio da partida, sem perder nada.",
+      "text_en": "Everything that appears on screen, from the buttons to the whole story, now exists in Brazilian Portuguese and in English. You can switch language in the settings in the middle of a game without losing a thing.",
+      "image": "assets/cenas/c1_cartorio.jpg",
+      "alt": "Ilustração: no balcão do cartório, a família espera enquanto o escrivão escreve; a mãe segura o bebê no colo",
+      "alt_en": "Illustration: at the registry office counter, the family waits while the clerk writes; the mother holds the baby in her arms"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Dá para andar dentro da história",
+      "title_en": "You can walk around inside the story",
+      "tag": "Jogabilidade",
+      "text": "As cenas deixaram de ser só texto e botão. Agora você anda pelo barraco, pela laje, pela rua, pelo cartório e pela escola, e decide mexendo nas coisas: uma janela, uma porta, uma pessoa. No barraco, a chuva cai lá fora, a goteira pinga dentro e a porta leva ao quarto dos fundos.",
+      "text_en": "Scenes are no longer just text and buttons. Now you walk through the barraco, the laje, the street, the registry office and the school, and you decide by touching things: a window, a door, a person. In the barraco, rain falls outside, the leak drips inside and the door leads to the back bedroom.",
+      "image": "assets/telas/emocao_1.jpg",
+      "alt": "Tela do jogo: o barraco à noite visto de cima em 3D, com a mesa, o fogão, o armário e a janela",
+      "alt_en": "Game screen: the barraco at night seen from above in 3D, with the table, the stove, the wardrobe and the window"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Você escolhe seu rosto na laje, ao fim da tarde",
+      "title_en": "You choose your face on the laje, in the late afternoon",
+      "tag": "Jogabilidade",
+      "text": "A criação do personagem ganhou cenário próprio: uma laje no fim da tarde, com o morro ao fundo e o céu pintado. Você escolhe pele, cabelo e roupa vendo a criança que vai acompanhar pela vida toda, e dá o nome dentro da própria história.",
+      "text_en": "Character creation got a set of its own: a laje in the late afternoon, with the hill behind and a painted sky. You choose skin, hair and clothes while looking at the child you will follow for a whole lifetime, and the name is given inside the story itself.",
+      "image": "assets/cenas/c1_laje.jpg",
+      "alt": "Ilustração: crianças na laje, uma com uma pipa no chão e outra estendendo roupa no varal, com o morro ao fundo",
+      "alt_en": "Illustration: children on the laje, one with a kite on the ground and another hanging clothes on the line, with the hill in the background"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Capítulo 1: do temporal ao primeiro dia de escola",
+      "title_en": "Chapter 1: from the storm to the first day of school",
+      "tag": "História",
+      "text": "A história começa numa noite de chuva em fevereiro de 1989, no Morro do Sabiá, e vai até o primeiro dia de escola, em 1995. No caminho tem o nome, a certidão, uma manhã na laje e a final da Copa. As cenas vieram com ilustração, música e som.",
+      "text_en": "The story begins on a rainy night in February 1989, on Morro do Sabiá, and runs to the first day of school in 1995. Along the way come the name, the birth certificate, a morning on the laje and the World Cup final. The scenes arrived with illustration, music and sound.",
+      "image": "assets/cenas/c1_rua.jpg",
+      "alt": "Ilustração: a rua enfeitada de verde e amarelo, com a vizinhança sentada em volta de uma televisão",
+      "alt_en": "Illustration: the street decked out in green and yellow, with the neighbours sitting around a television"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Salvar, pausar e continuar depois",
+      "title_en": "Save, pause and pick it up later",
+      "tag": "Jogabilidade",
+      "text": "Agora dá para pausar, salvar em três espaços e voltar quando quiser. O jogo também guarda seu progresso sozinho a cada escolha, para ninguém perder um pedaço de vida por descuido.",
+      "text_en": "You can now pause, save in three slots and come back whenever you like. The game also keeps your progress on its own at every choice, so nobody loses a piece of a life by accident.",
+      "image": "assets/cenas/c1_amanhecer.jpg",
+      "alt": "Ilustração: dentro do barraco ao amanhecer, duas mulheres sentadas na cama, uma delas com um bebê no colo",
+      "alt_en": "Illustration: inside the barraco at dawn, two women sitting on the bed, one of them with a baby in her arms"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "O relógio anda, a noite cai, a chuva vem",
+      "title_en": "The clock runs, night falls, the rain comes",
+      "tag": "Visual",
+      "text": "O jogo ganhou relógio próprio. O sol cruza o céu, a lua aparece, as janelas dos vizinhos vão se acendendo e o tempo pode fechar e virar chuva. No mesmo dia, deu para andar de verdade pelo quarto, sentar, deitar e ligar o ventilador.",
+      "text_en": "The game got a clock of its own. The sun crosses the sky, the moon comes up, the neighbours’ windows light up one by one, and the weather can close in and turn to rain. On the same day, it became possible to really walk around the bedroom, sit, lie down and switch on the fan.",
+      "image": "assets/cenas/c1_morro_chuva.jpg",
+      "alt": "Ilustração: o morro à noite debaixo de chuva, com as janelas acesas e a água descendo a escadaria",
+      "alt_en": "Illustration: the hill at night in the rain, with lit windows and water running down the stairway"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "De que Brasil você vem?",
+      "title_en": "Which Brazil are you from?",
+      "tag": "Jogabilidade",
+      "text": "O jogo ganhou tela inicial e a escolha da cidade de origem. A primeira história se passa no Rio de Janeiro; as outras cidades aparecem como \"em breve\".",
+      "text_en": "The game got a title screen and the choice of a home city. The first story takes place in Rio de Janeiro; the other cities show up as “coming soon”.",
+      "image": "assets/rio_de_janeiro.jpg",
+      "alt": "Rio de Janeiro ao pôr do sol, com o Pão de Açúcar, a baía e casas coloridas no morro",
+      "alt_en": "Rio de Janeiro at sunset, with Sugarloaf Mountain, the bay and colourful houses on the hillside"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "O primeiro quarto",
+      "title_en": "The first bedroom",
+      "tag": "Bastidores",
+      "text": "Aqui o jogo deixou de ser ideia: nasceram as escolhas com consequência e um quarto em 3D para explorar, com a janela, o ventilador e os livros em cima da mesa. Foi a prova de que dava para contar uma vida inteira desse jeito.",
+      "text_en": "This is where the game stopped being an idea: choices with consequences were born, along with a 3D bedroom to explore, with the window, the fan and the books on the desk. It was the proof that a whole life could be told this way."
+    }
+  ]
+}
