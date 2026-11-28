@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "date": "2026-11-28",
+      "id": "pessoas-com-rosto",
+      "title": "As pessoas do Morro ganharam rosto",
+      "title_en": "The people of the Morro got faces",
+      "tag": "Visual",
+      "text": "Rosângela, Jaque, Jorge, Dona Zefa e a Tia Lúcia deixaram de ser bonecos de blocos: agora têm rosto, cabelo, roupa de verdade e o mesmo jeito das ilustrações. Continuam fazendo tudo o que faziam: a avó sobe a escada da laje e senta no caixote, o pai dorme no quarto dos fundos, a irmã estende roupa e torce na rua. A Jaque aparece com 4 e com 10 anos, e a Dona Zefa tem até o vestido azul de ir ao cartório.",
+      "text_en": "Rosângela, Jaque, Jorge, Dona Zefa and Tia Lúcia are no longer block figures: they now have faces, hair, real clothes and the same look as the illustrations. They still do everything they did before: grandma climbs the rooftop stairs and sits on the crate, dad sleeps in the back room, the big sister hangs out the washing and cheers in the street. Jaque appears at 4 and at 10, and Dona Zefa even has her blue dress for the registry office.",
+      "image": "assets/telas/pessoas_laje.jpg",
+      "alt": "Cena 3D na laje à tarde: Jorge, de camisa azul-clara, ao lado de uma pipa; a Jaque estende roupa no varal ao fundo, perto da caixa-d'água azul",
+      "alt_en": "3D rooftop scene in the afternoon: Jorge, in a light-blue shirt, next to a kite; Jaque hangs out the washing in the back, near the blue water tank"
+    },
+    {
+      "date": "2026-11-27",
+      "id": "cenarios-cheios",
+      "title": "Cenários mais cheios de vida",
+      "title_en": "Places full of life",
+      "tag": "Visual",
+      "text": "Cada lugar ganhou dezenas de detalhes que contam a vida de quem mora ali: chinelos ao pé da cama, calendário na parede, tijolos esperando a laje crescer, a estante cheia de pastas do cartório, desenhos pendurados na sala de aula. E os cantos ficaram arredondados, como nas ilustrações, em vez de quinas duras de caixa.",
+      "text_en": "Every place gained dozens of details that tell the lives of the people there: flip-flops by the bed, a calendar on the wall, bricks waiting for the rooftop to grow, the registry office shelf packed with files, drawings hung up in the classroom. And the corners became rounded, like in the illustrations, instead of hard box edges.",
+      "image": "assets/telas/cenario_cartorio.jpg",
+      "alt": "Cena 3D do cartório: piso de tacos, uma estante cheia de pastas coloridas, bandeira do Brasil, quadro de avisos e gente esperando na fila",
+      "alt_en": "3D scene of the registry office: parquet floor, a shelf full of coloured files, a Brazilian flag, a notice board and people waiting in line"
+    },
+    {
+      "date": "2026-11-27",
+      "id": "luz-de-fim-de-tarde",
+      "title": "Luz de fim de tarde e sombras coloridas",
+      "title_en": "Late-afternoon light and coloured shadows",
+      "tag": "Visual",
+      "text": "A luz dos lugares em 3D mudou: o sol ficou mais baixo e mais quente, o céu ganhou degradê e as sombras deixaram de ser cinza. Agora elas puxam para o azul e o violeta, como numa pintura, com uma faixa dourada onde a luz encontra a sombra. A rua da Copa à tarde é onde isso mais aparece.",
+      "text_en": "The light in the 3D places has changed: the sun is lower and warmer, the sky has a gradient and the shadows are no longer grey. They now lean towards blue and violet, like in a painting, with a golden band where the light meets the shadow. The World Cup street in the afternoon is where it shows the most.",
+      "image": "assets/telas/luz_tarde.jpg",
+      "alt": "Cena 3D da rua à tarde: vizinhos torcendo diante do bar enfeitado de verde e amarelo, com sombras azuladas no asfalto e luz dourada nas paredes",
+      "alt_en": "3D street scene in the afternoon: neighbours cheering in front of the bar decorated in green and yellow, with bluish shadows on the asphalt and golden light on the walls"
+    },
+    {
       "date": "2026-11-26",
       "id": "brazilian-life",
       "title": "O jogo agora se chama Brazilian Life",
