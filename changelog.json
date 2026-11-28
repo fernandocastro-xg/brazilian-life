@@ -2,15 +2,27 @@
   "entries": [
     {
       "date": "2026-11-28",
+      "id": "um-menino-do-morro",
+      "title": "A história do Morro do Sabiá é a de um menino",
+      "title_en": "Morro do Sabiá is a boy's story",
+      "tag": "História",
+      "text": "Ficou decidido: quem nasce na noite da chuva de 1989 é um menino. Ele ganhou rosto e corpo de menino, nos seis cabelos da tela de criação, e a família e os vizinhos agora falam dele assim, em português e em inglês. E na tela de criação dá para girar o personagem clicando nele e arrastando o mouse.",
+      "text_en": "It's settled: the baby born on the night of the 1989 storm is a boy. He now has a boy's face and build in all six hairstyles on the creation screen, and his family and neighbours talk about him that way, in Portuguese and in English. On the creation screen you can also spin the character by clicking on him and dragging the mouse.",
+      "image": "assets/telas/menino_penteados.jpg",
+      "alt": "Seis versões da tela de criação com o protagonista menino, cada uma com um cabelo e uma combinação de cores, num terraço ao pôr do sol",
+      "alt_en": "Six versions of the creation screen with the boy protagonist, each with a different hairstyle and colour combination, on a rooftop at sunset"
+    },
+    {
+      "date": "2026-11-28",
       "id": "crie-do-seu-jeito",
-      "title": "Crie a sua criança do seu jeito",
-      "title_en": "Make your child your way",
+      "title": "Crie o seu menino do seu jeito",
+      "title_en": "Make your boy your way",
       "tag": "Jogabilidade",
-      "text": "A criança que você controla deixou de ser um boneco de blocos e ganhou o mesmo visual das outras pessoas do Morro. Na tela de criação dá para escolher entre seis cabelos (curto, raspado, black power, longo, coque ou careca) e mudar a cor da pele, do cabelo, da camiseta e da bermuda, vendo tudo mudar na hora. A escolha acompanha você em todas as cenas.",
-      "text_en": "The child you play is no longer a block figure: it now has the same look as everyone else in the Morro. On the creation screen you can pick one of six hairstyles (short, buzz cut, afro, long, bun or bald) and change the colour of the skin, hair, t-shirt and shorts, watching it all change instantly. Your choice follows you through every scene.",
+      "text": "O menino que você controla deixou de ser um boneco de blocos e ganhou o mesmo visual das outras pessoas do Morro. Na tela de criação dá para escolher entre seis cabelos (curto, raspado, black power, longo, coque ou careca) e mudar a cor da pele, do cabelo, da camiseta e da bermuda, vendo tudo mudar na hora. A escolha acompanha você em todas as cenas.",
+      "text_en": "The boy you play is no longer a block figure: he now has the same look as everyone else in the Morro. On the creation screen you can pick one of six hairstyles (short, buzz cut, afro, long, bun or bald) and change the colour of the skin, hair, t-shirt and shorts, watching it all change instantly. Your choice follows you through every scene.",
       "image": "assets/telas/criacao_penteados.jpg",
-      "alt": "Seis versões da tela de criação de personagem, cada uma com um penteado e uma combinação de cores diferente para a criança, num terraço ao pôr do sol",
-      "alt_en": "Six versions of the character creation screen, each with a different hairstyle and colour combination for the child, on a rooftop at sunset"
+      "alt": "Seis versões da tela de criação de personagem, cada uma com um penteado e uma combinação de cores diferente para o menino, num terraço ao pôr do sol",
+      "alt_en": "Six versions of the character creation screen, each with a different hairstyle and colour combination for the boy, on a rooftop at sunset"
     },
     {
       "date": "2026-11-28",
@@ -115,8 +127,8 @@
       "text": "As falas do jogo agora vêm com a foto de quem fala, presa no bilhete como uma polaroide, com o nome escrito embaixo. Foram mais de 500 falas marcadas, em português e em inglês, e 15 retratos de 12 personagens.",
       "text_en": "Lines in the game now come with a photo of whoever is speaking, taped to the note like a polaroid, with the name written underneath. More than 500 lines were tagged, in Portuguese and in English, with 15 portraits of 12 characters.",
       "image": "assets/telas/fala_3.jpg",
-      "alt": "Tela do jogo: uma criança na porta de casa vê a mãe descer a ladeira de madrugada; a fala de Rosângela vem com a foto dela",
-      "alt_en": "Game screen: a child at the front door watches their mother walk down the hill before daybreak; Rosângela’s line comes with her photo"
+      "alt": "Tela do jogo: um menino na porta de casa vê a mãe descer a ladeira de madrugada; a fala de Rosângela vem com a foto dela",
+      "alt_en": "Game screen: a boy at the front door watches his mother walk down the hill before daybreak; Rosângela’s line comes with her photo"
     },
     {
       "date": "2026-11-26",
@@ -182,8 +194,8 @@
       "text": "De 1995 a 1999, dos 6 aos 10 anos, com a chave de casa pendurada no pescoço. São 32 cenas cheias de bifurcações e quatro finais diferentes. O que você decide aqui segue com você para o capítulo seguinte.",
       "text_en": "From 1995 to 1999, ages 6 to 10, with the house key hanging round your neck. There are 32 scenes full of forks in the road and four different endings. What you decide here goes with you into the next chapter.",
       "image": "assets/cenas/c2_chave.jpg",
-      "alt": "Ilustração: uma criança de costas na porta de casa, com a chave no pescoço, vê a mãe descer a ladeira de madrugada",
-      "alt_en": "Illustration: a child seen from behind at the front door, key round their neck, watches their mother walk down the hill before daybreak"
+      "alt": "Ilustração: um menino de costas na porta de casa, com a chave no pescoço, vê a mãe descer a ladeira de madrugada",
+      "alt_en": "Illustration: a boy seen from behind at the front door, key round his neck, watches his mother walk down the hill before daybreak"
     },
     {
       "date": "2026-11-24",
@@ -234,8 +246,8 @@
       "title": "Você escolhe seu rosto na laje, ao fim da tarde",
       "title_en": "You choose your face on the laje, in the late afternoon",
       "tag": "Jogabilidade",
-      "text": "A criação do personagem ganhou cenário próprio: uma laje no fim da tarde, com o morro ao fundo e o céu pintado. Você escolhe pele, cabelo e roupa vendo a criança que vai acompanhar pela vida toda, e dá o nome dentro da própria história.",
-      "text_en": "Character creation got a set of its own: a laje in the late afternoon, with the hill behind and a painted sky. You choose skin, hair and clothes while looking at the child you will follow for a whole lifetime, and the name is given inside the story itself.",
+      "text": "A criação do personagem ganhou cenário próprio: uma laje no fim da tarde, com o morro ao fundo e o céu pintado. Você escolhe pele, cabelo e roupa vendo o menino que vai acompanhar pela vida toda, e dá o nome dentro da própria história.",
+      "text_en": "Character creation got a set of its own: a laje in the late afternoon, with the hill behind and a painted sky. You choose skin, hair and clothes while looking at the boy you will follow for a whole lifetime, and the name is given inside the story itself.",
       "image": "assets/cenas/c1_laje.jpg",
       "alt": "Ilustração: crianças na laje, uma com uma pipa no chão e outra estendendo roupa no varal, com o morro ao fundo",
       "alt_en": "Illustration: children on the laje, one with a kite on the ground and another hanging clothes on the line, with the hill in the background"
