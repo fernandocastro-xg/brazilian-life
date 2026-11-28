@@ -2,6 +2,30 @@
   "entries": [
     {
       "date": "2026-11-28",
+      "id": "crie-do-seu-jeito",
+      "title": "Crie a sua criança do seu jeito",
+      "title_en": "Make your child your way",
+      "tag": "Jogabilidade",
+      "text": "A criança que você controla deixou de ser um boneco de blocos e ganhou o mesmo visual das outras pessoas do Morro. Na tela de criação dá para escolher entre seis cabelos (curto, raspado, black power, longo, coque ou careca) e mudar a cor da pele, do cabelo, da camiseta e da bermuda, vendo tudo mudar na hora. A escolha acompanha você em todas as cenas.",
+      "text_en": "The child you play is no longer a block figure: it now has the same look as everyone else in the Morro. On the creation screen you can pick one of six hairstyles (short, buzz cut, afro, long, bun or bald) and change the colour of the skin, hair, t-shirt and shorts, watching it all change instantly. Your choice follows you through every scene.",
+      "image": "assets/telas/criacao_penteados.jpg",
+      "alt": "Seis versões da tela de criação de personagem, cada uma com um penteado e uma combinação de cores diferente para a criança, num terraço ao pôr do sol",
+      "alt_en": "Six versions of the character creation screen, each with a different hairstyle and colour combination for the child, on a rooftop at sunset"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "todo-mundo-com-rosto",
+      "title": "Agora é todo mundo: vizinhos, fila do cartório, escola",
+      "title_en": "Now it's everyone: neighbours, the registry queue, school",
+      "tag": "Visual",
+      "text": "Depois da família, chegou a vez de quem mora em volta: o escrivão do cartório e quem espera na fila, a Dona Nair, os vizinhos que torcem na rua em dia de Copa, os colegas da sala da Tia Lúcia e as crianças do recreio, com a Daiane e a Jaque de uniforme. A mãe também ganhou o novo visual nas cenas em que é você que joga com ela.",
+      "text_en": "After the family, it was the turn of everyone around them: the registry office clerk and the people waiting in line, Dona Nair, the neighbours cheering in the street on World Cup days, Tia Lúcia's classmates and the kids at break time, with Daiane and Jaque in their school uniforms. Mum also got her new look in the scenes where you play as her.",
+      "image": "assets/telas/todo_mundo.jpg",
+      "alt": "Quatro cenas 3D: o cartório com a fila e o escrivão, a rua enfeitada para a Copa com vizinhos torcendo, a sala de aula com os alunos e o pátio da escola no recreio",
+      "alt_en": "Four 3D scenes: the registry office with the queue and the clerk, the street decorated for the World Cup with neighbours cheering, the classroom with the pupils, and the school yard at break time"
+    },
+    {
+      "date": "2026-11-28",
       "id": "pessoas-com-rosto",
       "title": "As pessoas do Morro ganharam rosto",
       "title_en": "The people of the Morro got faces",
