@@ -379,6 +379,8 @@ main:focus{outline:0}
 .post--lead{grid-row:span 2;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
 .post--lead .post__art{min-height:300px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--cream)}
 .post--lead .post__art img{position:static;height:100%;min-height:300px}
+.post--lead .post__art--one{display:block}
+.post--lead .post__art--one img{object-position:50% 50%}
 .post--lead .post__h{font-size:clamp(1.7rem,2.6vw,2.3rem)}
 .post--lead .post__p{font-size:1.05rem}
 .post--lead .post__body{padding:26px 30px 30px}
@@ -722,7 +724,7 @@ main:focus{outline:0}
       <span class="saga__stamp rv" data-i18n="st.first.cap">Primeira história</span>
       <h2 class="h2 saga__title rv" id="h-sabia" style="--d:.05s">Morro do Sabiá</h2>
       <p class="saga__place rv" style="--d:.08s" data-i18n="saga.place">Rio de Janeiro, de 1989 a 2004</p>
-      <p class="lead rv" style="--d:.1s" data-i18n="saga.lead">Fevereiro de 1989, noite de chuva no Rio de Janeiro. Um menino nasce no alto do Morro do Sabiá, e esse menino é você. São três capítulos já escritos, da primeira noite aos quinze anos.</p>
+      <p class="lead rv" style="--d:.1s" data-i18n="saga.lead">Fevereiro de 1989, noite de chuva no Rio de Janeiro. Um menino nasce no alto do Morro do Sabiá, e esse menino é você. São três capítulos já escritos, da primeira noite aos quinze anos. Antes de começar, você escolhe o rosto dele: seis cabelos e as cores da pele, do cabelo e da roupa.</p>
       <ul class="nums rv" style="--d:.15s" aria-label="Morro do Sabiá em números" data-i18n-attr="aria-label:saga.nums">
         <li><b>3</b> <span data-i18n="n.chapters">capítulos</span></li>
         <li><b>87</b> <span data-i18n="n.scenes">cenas</span></li>
@@ -732,14 +734,14 @@ main:focus{outline:0}
     </div>
     <div class="shots rv" style="--d:.1s">
       <div class="shots__frame" data-tag="Tela real do jogo" data-i18n-attr="data-tag:shots.tag">
-        <img class="shots__img" id="shotImg" src="assets/telas/chega_3.jpg" width="1280" height="720" alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e a família tomando café" loading="lazy" decoding="async">
+        <img class="shots__img" id="shotImg" src="assets/telas/laje_cafe.jpg" width="1280" height="720" alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e Dona Zefa chegando com o café" loading="lazy" decoding="async">
       </div>
       <p class="shots__cap" id="shotCap" aria-live="polite">Café com leite na laje. Dona Zefa sobe a escada com duas canecas e um pão dividido ao meio.</p>
       <div class="shots__thumbs" role="group" aria-label="Escolher tela do jogo" data-i18n-attr="aria-label:shots.pick">
-        <button class="thumb" aria-pressed="true" data-k="1" data-src="assets/telas/chega_3.jpg" data-alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e a família tomando café" data-cap="Café com leite na laje. Dona Zefa sobe a escada com duas canecas e um pão dividido ao meio."><img src="assets/telas/chega_3.jpg" alt="Laje de manhã" data-i18n-attr="alt:shot.1.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
-        <button class="thumb" aria-pressed="false" data-k="2" data-src="assets/telas/emocao_1.jpg" data-alt="Tela do jogo: o barraco à noite, com Dona Zefa falando e seu retrato ao lado do texto" data-cap="O barraco, na noite da chuva. O retrato de Dona Zefa muda junto com o que ela sente."><img src="assets/telas/emocao_1.jpg" alt="Barraco à noite" data-i18n-attr="alt:shot.2.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="true" data-k="1" data-src="assets/telas/laje_cafe.jpg" data-alt="Tela do jogo: a laje de manhã, com varal colorido, caixa-d'água azul e Dona Zefa chegando com o café" data-cap="Café com leite na laje. Dona Zefa sobe a escada com duas canecas e um pão dividido ao meio."><img src="assets/telas/laje_cafe.jpg" alt="Laje de manhã" data-i18n-attr="alt:shot.1.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="false" data-k="2" data-src="assets/telas/barraco_noite.jpg" data-alt="Tela do jogo: o barraco à noite, com Dona Zefa falando e seu retrato ao lado do texto" data-cap="O barraco, na noite da chuva. O retrato de Dona Zefa muda junto com o que ela sente."><img src="assets/telas/barraco_noite.jpg" alt="Barraco à noite" data-i18n-attr="alt:shot.2.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
         <button class="thumb" aria-pressed="false" data-k="3" data-src="assets/telas/caderno_c3.jpg" data-alt="Tela do jogo: cena ilustrada no portão do colégio, com as escolhas escritas em papel de caderno" data-cap="Primeiro dia no colégio novo. As escolhas chegam escritas em folha de caderno."><img src="assets/telas/caderno_c3.jpg" alt="Portão do colégio" data-i18n-attr="alt:shot.3.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
-        <button class="thumb" aria-pressed="false" data-k="4" data-src="assets/telas/fala_3.jpg" data-alt="Tela do jogo: um menino na porta de casa vendo a mãe descer a ladeira de madrugada, antes de o dia clarear" data-cap="Março de 1995. A mãe desce para o trabalho e a chave fica no seu pescoço."><img src="assets/telas/fala_3.jpg" alt="A porta de casa de madrugada" data-i18n-attr="alt:shot.4.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
+        <button class="thumb" aria-pressed="false" data-k="4" data-src="assets/telas/criacao_menino.jpg" data-alt="Tela do jogo: a tela de criação com o menino num terraço ao pôr do sol e as opções de cabelo e cores ao lado" data-cap="Antes de começar, você escolhe o rosto do menino: seis cabelos e as cores da pele, do cabelo e da roupa. Para girar, é só arrastar."><img src="assets/telas/criacao_menino.jpg" alt="Crie o seu menino" data-i18n-attr="alt:shot.4.thumb" width="1280" height="720" loading="lazy" decoding="async"></button>
       </div>
     </div>
   </div>
@@ -797,7 +799,7 @@ main:focus{outline:0}
     <div class="head">
       <span class="eyebrow rv" data-i18n="pp.eyebrow">Morro do Sabiá · A gente</span>
       <h2 class="h2 rv" id="h-gente" style="--d:.05s" data-i18n="pp.h">Ninguém cresce sem companhia.</h2>
-      <p class="lead rv" style="--d:.1s" data-i18n="pp.lead">Família, vizinhança, escola, esquina. Cada pessoa tem um rosto para cada momento. Passe o mouse ou toque numa emoção e veja o rosto mudar.</p>
+      <p class="lead rv" style="--d:.1s" data-i18n="pp.lead">Família, vizinhança, escola, esquina. Cada pessoa tem um rosto para cada momento. Passe o mouse ou toque numa emoção e veja o rosto mudar. E nas cenas em 3D cada um tem o mesmo rosto das ilustrações.</p>
     </div>
     <div class="cast rv" style="--d:.1s">
       <div class="cast__art">
@@ -837,8 +839,8 @@ main:focus{outline:0}
     </div>
     <div class="bento">
       <article class="card card--img rv">
-        <img src="assets/telas/chega_7.jpg" width="1280" height="720" alt="Tela do jogo: uma laje em 3D low-poly, com varal, caixa-d'água e personagens em blocos" data-i18n-attr="alt:f1.alt" loading="lazy" decoding="async">
-        <div class="card__body"><span class="card__tag" data-i18n="f1.tag">Lugares em 3D</span><h3 class="card__h" data-i18n="f1.h">Entre na casa e mexa nas coisas</h3><p class="card__p" data-i18n="f1.p">Os lugares de cada história são lugares por onde dá para andar: você anda, olha, senta, abre a janela, e decide a cena usando o que encontrou.</p></div>
+        <img src="assets/telas/rua_tarde.jpg" width="1280" height="720" alt="Tela do jogo: a rua do morro à tarde, enfeitada de verde e amarelo, com vizinhos torcendo diante do bar e sombras arroxeadas no chão" data-i18n-attr="alt:f1.alt" loading="lazy" decoding="async">
+        <div class="card__body"><span class="card__tag" data-i18n="f1.tag">Lugares em 3D</span><h3 class="card__h" data-i18n="f1.h">Entre na casa e mexa nas coisas</h3><p class="card__p" data-i18n="f1.p">Os lugares de cada história são lugares por onde dá para andar, cheios de detalhes e de gente com rosto: você anda, olha, senta, abre a janela, e decide a cena usando o que encontrou.</p></div>
       </article>
       <article class="card card--img rv" style="--d:.1s">
         <img src="assets/cenas/c1_penaltis.jpg" width="1280" height="720" alt="Cena ilustrada: uma rua inteira reunida em volta de uma televisão durante os pênaltis de 1994" data-i18n-attr="alt:f2.alt" loading="lazy" decoding="async">
@@ -876,17 +878,17 @@ main:focus{outline:0}
       <a class="btn btn--violet rv" href="changelog.html"><span data-i18n="news.all">Ver o changelog completo</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
     <div class="news-grid">
-      <a class="post post--lead rv" href="changelog.html#rostos-com-emocao">
-        <div class="post__art"><img src="assets/retratos/zefa_alegre.jpg" width="512" height="512" alt="Dona Zefa sorrindo" data-i18n-attr="alt:n1.a1" loading="lazy" decoding="async"><img src="assets/retratos/rosangela_preocupada.jpg" width="512" height="512" alt="Rosângela preocupada" data-i18n-attr="alt:n1.a2" loading="lazy" decoding="async"><img src="assets/retratos/jaque_menina_surpresa.jpg" width="512" height="512" alt="Jaque surpresa" data-i18n-attr="alt:n1.a3" loading="lazy" decoding="async"><img src="assets/retratos/jorge_triste.jpg" width="512" height="512" alt="Jorge triste" data-i18n-attr="alt:n1.a4" loading="lazy" decoding="async"></div>
-        <div class="post__body"><span class="post__tag" data-i18n="tag.visual">Visual</span><h3 class="post__h" data-i18n="n1.h">Rostos com emoção nas falas</h3><p class="post__p" data-i18n="n1.p">Agora as falas aparecem com o retrato de quem está falando, e o rosto acompanha a cena: alegria, carinho, preocupação, tristeza, raiva, surpresa.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      <a class="post post--lead rv" href="changelog.html#um-menino-do-morro">
+        <div class="post__art post__art--one"><img src="assets/telas/menino_penteados.jpg" width="1920" height="720" alt="Seis telas de criação lado a lado, cada uma com o menino num cabelo diferente" data-i18n-attr="alt:n1.alt" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.story">História</span><h3 class="post__h" data-i18n="n1.h">A história do Morro do Sabiá é a de um menino</h3><p class="post__p" data-i18n="n1.p">Quem nasce na noite da chuva de 1989 é um menino. Ele ganhou rosto e corpo de menino nos seis cabelos, e a família e os vizinhos agora falam dele assim.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
       </a>
-      <a class="post rv" href="changelog.html#zefa-sobe-a-escada" style="--d:.08s">
-        <div class="post__art"><img src="assets/cenas/c1_cafe.jpg" width="1280" height="720" alt="Dona Zefa sentada num caixote na laje, servindo café para as crianças" data-i18n-attr="alt:n2.alt" loading="lazy" decoding="async"></div>
-        <div class="post__body"><span class="post__tag" data-i18n="tag.visual">Visual</span><h3 class="post__h" data-i18n="n2.h">Dona Zefa agora sobe a escada da laje</h3><p class="post__p" data-i18n="n2.p">No café da manhã ela chega andando, atravessa a laje e senta no caixote.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      <a class="post rv" href="changelog.html#crie-do-seu-jeito" style="--d:.08s">
+        <div class="post__art"><img src="assets/telas/criacao_menino.jpg" width="1280" height="720" style="object-position:66% 0" alt="Tela de criação: o menino de black power e camiseta amarela num terraço ao pôr do sol" data-i18n-attr="alt:n2.alt" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.play">Jogabilidade</span><h3 class="post__h" data-i18n="n2.h">Crie o seu menino do seu jeito</h3><p class="post__p" data-i18n="n2.p">Seis cabelos e as cores da pele, do cabelo, da camiseta e da bermuda, tudo mudando na hora. Para girar, é só arrastar.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
       </a>
-      <a class="post rv" href="changelog.html#capitulo-3" style="--d:.16s">
-        <div class="post__art"><img src="assets/cenas/c3_pedro_ii.jpg" width="1280" height="720" alt="Portão de um colégio antigo no primeiro dia de aula" data-i18n-attr="alt:n3.alt" loading="lazy" decoding="async"></div>
-        <div class="post__body"><span class="post__tag" data-i18n="tag.story">História</span><h3 class="post__h" data-i18n="n3.h">Capítulo 3: Quem fica</h3><p class="post__p" data-i18n="n3.p">De 2000 a 2004, dos 11 aos 15 anos. Quatro finais novos.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
+      <a class="post rv" href="changelog.html#todo-mundo-com-rosto" style="--d:.16s">
+        <div class="post__art"><img src="assets/telas/todo_mundo.jpg" width="1920" height="1080" style="object-position:20% 0" alt="Quatro lugares do jogo cheios de gente: o cartório, a rua enfeitada para a Copa, a sala de aula e o pátio da escola" data-i18n-attr="alt:n3.alt" loading="lazy" decoding="async"></div>
+        <div class="post__body"><span class="post__tag" data-i18n="tag.visual">Visual</span><h3 class="post__h" data-i18n="n3.h">Agora é todo mundo: vizinhos, fila do cartório, escola</h3><p class="post__p" data-i18n="n3.p">O cartório, a rua em dia de Copa, a sala de aula e o recreio: todo mundo ganhou rosto, cabelo e roupa de verdade.</p><span class="post__more"><span data-i18n="news.more">Ler no diário</span><svg aria-hidden="true"><use href="#arrow"/></svg></span></div>
       </a>
     </div>
   </div>
@@ -1067,12 +1069,12 @@ var SITE = { xUrl: '', waitlistEndpoint: '' };
     "more.h": "And more stories on the way",
     "more.p": "The collection doesn’t end with these cities, and a single state may get more than one story. There are no titles or dates to share yet.",
     "saga.place": "Rio de Janeiro, 1989 to 2004",
-    "saga.lead": "February 1989, a rainy night in Rio de Janeiro. A boy is born at the top of Morro do Sabiá, and that boy is you. Three chapters are already written, from that first night to the age of fifteen.",
+    "saga.lead": "February 1989, a rainy night in Rio de Janeiro. A boy is born at the top of Morro do Sabiá, and that boy is you. Three chapters are already written, from that first night to the age of fifteen. Before you start, you choose how he looks: six hairstyles, plus the colour of his skin, hair and clothes.",
     "saga.nums": "Morro do Sabiá in numbers",
     "saga.note": "Portuguese narration in chapter 1 and part of chapter 2.",
     "shots.tag": "Actual game screen",
     "shots.pick": "Choose a game screen",
-    "shot.1.alt": "Game screen: the laje in the morning, with a colourful clothesline, a blue water tank and the family having breakfast",
+    "shot.1.alt": "Game screen: the laje in the morning, with a colourful clothesline, a blue water tank and Dona Zefa arriving with the coffee",
     "shot.1.cap": "Coffee with milk up on the laje, the family’s rooftop. Dona Zefa climbs the stairs with two mugs and a bread roll split in half.",
     "shot.1.thumb": "The laje in the morning",
     "shot.2.alt": "Game screen: the barraco at night, with Dona Zefa speaking and her portrait beside the text",
@@ -1081,9 +1083,9 @@ var SITE = { xUrl: '', waitlistEndpoint: '' };
     "shot.3.alt": "Game screen: an illustrated scene at the school gate, with the choices written on notebook paper",
     "shot.3.cap": "First day at the new school. The choices arrive written on a sheet of notebook paper.",
     "shot.3.thumb": "The school gate",
-    "shot.4.alt": "Game screen: a boy at the front door watches his mother walk down the hill before daybreak",
-    "shot.4.cap": "March 1995. Your mother heads down the hill to work, and the key stays round your neck.",
-    "shot.4.thumb": "The front door before dawn",
+    "shot.4.alt": "Game screen: the creation screen with the boy on a rooftop at sunset, and the hair and colour options beside him",
+    "shot.4.cap": "Before you start, you choose the boy’s look: six hairstyles and the colours of his skin, hair and clothes. Drag to turn him around.",
+    "shot.4.thumb": "Make your boy",
     "ch.eyebrow": "Morro do Sabiá · The chapters",
     "ch.h": "Three chapters. Fifteen years. Eight endings.",
     "ch.lead": "Each chapter is a piece of a life, with a beginning, a middle and an end. Chapters 2 and 3 can each end four ways, and whatever you carry out of one, the next one remembers.",
@@ -1102,7 +1104,7 @@ var SITE = { xUrl: '', waitlistEndpoint: '' };
     "ch.next": "<b>Life goes on.</b> The next chapters of the Sabiá are being written.",
     "pp.eyebrow": "Morro do Sabiá · The people",
     "pp.h": "Nobody grows up alone.",
-    "pp.lead": "Family, neighbours, school, the street corner. Every person has a face for every moment. Hover over an emotion, or tap one, and watch the face change.",
+    "pp.lead": "Family, neighbours, school, the street corner. Every person has a face for every moment. Hover over an emotion, or tap one, and watch the face change. And in the 3D scenes, everyone has the same face as in the illustrations.",
     "pp.pick": "Choose a character",
     "pp.end": "<b>This is one of the stories.</b> The Sabiá is only the first place in the collection. <a href='#historias'>See the ones still to come</a>",
     "cast.how.f": "How she’s feeling now",
@@ -1110,10 +1112,10 @@ var SITE = { xUrl: '', waitlistEndpoint: '' };
     "cast.portrait": "Portrait of ",
     "how.h": "Made of small scenes and choices that carry weight.",
     "how.lead": "That goes for every story in the collection. The images below are from the first one, Morro do Sabiá.",
-    "f1.alt": "Game screen: a laje in low-poly 3D, with a clothesline, a water tank and blocky characters",
+    "f1.alt": "Game screen: the street on the hill in the afternoon, decked out in green and yellow, with neighbours cheering in front of the bar and purplish shadows on the ground",
     "f1.tag": "3D places",
     "f1.h": "Step inside and touch things",
-    "f1.p": "The places in each story are places you can actually walk around: you walk, look around, sit down, open the window, and settle the scene with whatever you find.",
+    "f1.p": "The places in each story are places you can actually walk around, full of detail and of people with real faces: you walk, look around, sit down, open the window, and settle the scene with whatever you find.",
     "f2.alt": "Illustrated scene: a whole street gathered around a television during the 1994 penalty shoot-out",
     "f2.tag": "Illustrated scenes",
     "f2.h": "Moments that stop the street",
@@ -1132,18 +1134,16 @@ var SITE = { xUrl: '', waitlistEndpoint: '' };
     "news.more": "Read in the diary",
     "tag.visual": "Visuals",
     "tag.story": "Story",
-    "n1.a1": "Dona Zefa smiling",
-    "n1.a2": "Rosângela looking worried",
-    "n1.a3": "Jaque looking surprised",
-    "n1.a4": "Jorge looking sad",
-    "n1.h": "Faces that feel what they say",
-    "n1.p": "Lines now appear with the portrait of whoever is speaking, and the face follows the scene: joy, tenderness, worry, sadness, anger, surprise.",
-    "n2.alt": "Dona Zefa sitting on a crate on the laje, serving coffee to the children",
-    "n2.h": "Dona Zefa now climbs the stairs to the laje",
-    "n2.p": "At breakfast she arrives on foot, crosses the laje and sits down on the crate.",
-    "n3.alt": "The gate of an old school on the first day of term",
-    "n3.h": "Chapter 3: The one who stays",
-    "n3.p": "From 2000 to 2004, ages 11 to 15. Four new endings.",
+    "tag.play": "Gameplay",
+    "n1.alt": "Six creation screens side by side, each showing the boy with a different hairstyle",
+    "n1.h": "Morro do Sabiá is a boy’s story",
+    "n1.p": "The baby born on the night of the 1989 storm is a boy. He now has a boy’s face and build in all six hairstyles, and his family and neighbours talk about him that way.",
+    "n2.alt": "Creation screen: the boy with an afro and a yellow t-shirt on a rooftop at sunset",
+    "n2.h": "Make your boy your way",
+    "n2.p": "Six hairstyles and the colours of his skin, hair, t-shirt and shorts, all changing instantly. Drag to turn him around.",
+    "n3.alt": "Four places in the game full of people: the registry office, the street decked out for the World Cup, the classroom and the school yard",
+    "n3.h": "Now it’s everyone: neighbours, the registry queue, school",
+    "n3.p": "The registry office, the street on a World Cup day, the classroom and break time: everyone now has a real face, hair and clothes.",
     "wait.h": "There’s a lot of life still to be written.",
     "wait.lead": "The waitlist isn’t open yet. In the meantime, the diary tells you everything that changes in the game.",
     "foot.latest": "Latest news"
