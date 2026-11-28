@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-28",
+      "id": "cada-um-com-sua-voz",
+      "title": "Cada um com a sua voz",
+      "title_en": "Everyone has a voice now",
+      "tag": "Som",
+      "text": "A primeira história agora é contada em voz alta do começo ao fim dos três capítulos, em português e em inglês. O narrador lê página por página, com pausas e emoção de acordo com cada momento, e quem fala ganhou voz própria: Dona Zefa, Rosângela, Jaque, Jorge, Tia Lúcia e os vizinhos dizem as próprias falas. Só o protagonista continua calado, porque quem fala por ele é você. As vozes têm o seu próprio controle de volume nas Configurações.",
+      "text_en": "The first story is now read aloud from start to finish across all three chapters, in Portuguese and in English. The narrator reads page by page, with pauses and feeling to match each moment, and everyone who speaks now has their own voice: Dona Zefa, Rosângela, Jaque, Jorge, Tia Lúcia and the neighbours say their own lines. Only the protagonist stays silent, because you speak for him. Voices have their own volume control in Settings.",
+      "image": "assets/telas/vozes.jpg",
+      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Rosângela: “É pra durar, Davi. Tu cresce dentro dela.”",
+      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Rosângela’s photo"
+    },
+    {
+      "date": "2026-11-28",
       "id": "um-menino-do-morro",
       "title": "A história do Morro do Sabiá é a de um menino",
       "title_en": "Morro do Sabiá is a boy's story",
