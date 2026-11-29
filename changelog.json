@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-11-29",
+      "id": "quando-batem-na-porta",
+      "title": "Quando batem na porta, o tempo não espera",
+      "title_en": "When someone knocks, time doesn’t wait",
+      "tag": "Jogabilidade",
+      "text": "As cenas de aperto da primeira história ficaram mais tensas: a noite do parto, os três foguetes, a viatura subindo a ladeira, o temporal, as três batidas. Nas mais apertadas o tempo corre enquanto você lê, e quando a pergunta chega um traço de lápis vai se apagando no alto da tela; se acabar, a vida decide por você. O coração bate, em algumas noites as janelas do morro se apagam, e certas escolhas pedem um gesto, como segurar a tecla para abrir a porta ou ficar parado atrás da avó. Quem prefere ler com calma pode dobrar ou tirar esse tempo nas Configurações.",
+      "text_en": "The tight spots of the first story are tenser now: the night of the birth, the three fireworks, the police car coming up the slope, the storm, the three knocks. In the tightest ones time keeps running while you read, and when the question comes a pencil line at the top of the screen starts to fade; if it runs out, life decides for you. A heart beats, on some nights the windows on the hillside go dark, and certain choices ask for a gesture, like holding a key to open the door or keeping still behind your grandmother. If you’d rather read at your own pace, you can double that time or switch it off in Settings.",
+      "image": "assets/telas/perigo.jpg",
+      "alt": "O barraco no escuro, só com a vela acesa: a avó e o menino perto da porta, o Cabo Farias pergunta “Tem mais alguém na casa?” e um traço de lápis se apaga no alto da tela",
+      "alt_en": "The shack in the dark, lit only by a candle: the grandmother and the boy near the door, Corporal Farias asks if anyone else is in the house, and a pencil line fades at the top of the screen"
+    },
+    {
       "date": "2026-11-28",
       "id": "cada-um-com-sua-voz",
       "title": "Cada um com a sua voz",
