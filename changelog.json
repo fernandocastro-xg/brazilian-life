@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "id": "a-festa-espera-o-gol",
+      "title": "A festa espera o gol",
+      "title_en": "The party waits for the goal",
+      "tag": "Som",
+      "text": "Antes, a comemoração começava assim que o texto abria, e a rua já festejava um gol que ninguém tinha lido. Agora o barulho de fundo, a música e os vizinhos esperam a página certa: na cobrança de pênalti de 94 o morro fica calado e tenso por duas páginas, e só na terceira vêm o grito, a música, os braços para o alto e os fogos. O mesmo vale para o jogo contra a França, para o penta, para a virada de ano e para a noite em que os tiros começam.",
+      "text_en": "Before, the celebration started the moment the text opened, and the street was already cheering a goal nobody had read yet. Now the background noise, the music and the neighbours wait for the right page: on the 1994 penalty kick the hill stays silent and tense for two pages, and only on the third come the roar, the music, the arms in the air and the fireworks. The same goes for the match against France, the fifth title, New Year’s Eve and the night the shooting starts.",
+      "image": "assets/telas/penaltis_festa.jpg",
+      "alt": "A rua do morro à noite, em frente ao bar iluminado: os vizinhos de braços para o alto sobre a bandeira do Brasil pintada no chão, fogos verdes no céu, e na folha de caderno a frase “Depois o segundo acaba e o morro explode.”",
+      "alt_en": "The hillside street at night, in front of the lit-up bar: the neighbours with their arms in the air over the Brazilian flag painted on the ground, green fireworks in the sky, and on the notebook page the line about the hill exploding"
+    },
+    {
+      "date": "2026-11-30",
       "id": "o-som-espera-a-frase",
       "title": "O som espera a frase",
       "title_en": "The sound waits for the sentence",
