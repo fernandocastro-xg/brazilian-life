@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "id": "ilustracoes-que-respiram",
+      "title": "As ilustrações respiram",
+      "title_en": "The illustrations breathe",
+      "tag": "Visual",
+      "text": "As ilustrações da história não ficam mais paradas. Cada uma se move bem devagar, como uma câmera que se aproxima, se afasta ou passeia pelo desenho, e algumas ganharam algo por cima: a chuva cai na noite em que tudo começa, a poeira boia na luz do amanhecer, a vela faz o quarto tremular. São 42 imagens, cada uma com o movimento escolhido olhando o desenho. Quem preferir as imagens quietas pode desligar nas configurações.",
+      "text_en": "The story’s illustrations no longer stand still. Each one moves very slowly, like a camera drawing closer, pulling away or drifting across the picture, and some now have something over them: rain falls on the night it all begins, dust floats in the dawn light, a candle makes the room flicker. There are 42 images, each with a movement chosen by looking at the drawing. Anyone who prefers still pictures can turn it off in the settings.",
+      "image": "assets/telas/chuva_respira.jpg",
+      "alt": "O morro numa noite de temporal: a escadaria com a água descendo, casas de tijolo com janelas acesas e a chuva caindo em riscos por cima da ilustração; na folha de caderno, “A noite da chuva”",
+      "alt_en": "The hillside on a stormy night: the stairway with water running down it, brick houses with lit windows and rain falling in streaks over the illustration; on the notebook page, the first scene of the story"
+    },
+    {
+      "date": "2026-11-30",
       "id": "a-festa-espera-o-gol",
       "title": "A festa espera o gol",
       "title_en": "The party waits for the goal",
