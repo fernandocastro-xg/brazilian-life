@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "id": "o-som-espera-a-frase",
+      "title": "O som espera a frase",
+      "title_en": "The sound waits for the sentence",
+      "tag": "Som",
+      "text": "O som já vinha na página certa; agora vem na frase certa. Ele pode esperar a voz chegar ao ponto em que a coisa acontece: na cobrança de pênalti, a rua só explode quando o narrador termina de dizer que o morro explode, e no tiroteio as janelas se fecham no meio da página, não no começo. Quase sessenta momentos dos três capítulos ganharam essa espera. E quem lê mais depressa que a voz não perde nada: ao virar a página, o som toca na hora.",
+      "text_en": "The sound already came on the right page; now it comes on the right sentence. It can wait for the voice to reach the point where the thing happens: on the penalty kick, the street only roars once the narrator has finished saying the hill explodes, and in the shoot-out the windows shut halfway down the page, not at the top. Nearly sixty moments across the three chapters now wait like this. And anyone who reads faster than the voice misses nothing: turn the page and the sound plays at once.",
+      "image": "assets/telas/vozes.jpg",
+      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Rosângela: “É pra durar, Davi. Tu cresce dentro dela.”",
+      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Rosângela’s photo"
+    },
+    {
+      "date": "2026-11-30",
       "id": "o-som-na-hora-certa",
       "title": "O som na hora certa",
       "title_en": "The sound at the right moment",
