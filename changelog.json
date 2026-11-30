@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "id": "o-som-chega-antes",
+      "title": "O som chega antes da imagem",
+      "title_en": "The sound arrives before the picture",
+      "tag": "Som",
+      "text": "Como no cinema, agora dá para ouvir a cena seguinte antes de vê-la. A tela escurece e o sinal da escola toca no escuro; só depois o pátio aparece. O choro do bebê vem antes do amanhecer, a máquina de costura antes de o menino abrir os olhos, o grave do baile antes da noite. São 19 trocas de cena nos três capítulos, escolhidas uma a uma, só onde o som novo conta para onde a história vai.",
+      "text_en": "As in films, you can now hear the next scene before you see it. The screen goes dark and the school bell rings in the blackness; only then does the playground appear. The baby’s cry comes before the dawn, the sewing machine before the boy opens his eyes, the bass of the dance before the night. There are 19 scene changes across the three chapters, chosen one by one, only where the new sound tells you where the story is going.",
+      "image": "assets/cenas/c1_amanhecer.jpg",
+      "alt": "Amanhecer no barraco: a avó e a mãe sentadas na beira da cama, a mãe com o bebê recém-nascido no colo; pela janela, o morro com o sol nascendo e um galo no telhado",
+      "alt_en": "Dawn in the shack: the grandmother and the mother sitting on the edge of the bed, the mother holding the newborn baby; through the window, the hillside at sunrise and a rooster on a roof"
+    },
+    {
+      "date": "2026-11-30",
       "id": "ilustracoes-que-respiram",
       "title": "As ilustrações respiram",
       "title_en": "The illustrations breathe",
