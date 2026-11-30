@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "id": "o-som-na-hora-certa",
+      "title": "O som na hora certa",
+      "title_en": "The sound at the right moment",
+      "tag": "Som",
+      "text": "Até agora um som só podia tocar quando o texto de uma cena abria. Agora ele vem na página em que a coisa acontece: o grito da rua só explode quando a bola entra, na terceira página da cobrança de pênalti, e não antes. São quase setenta momentos assim nos três capítulos, de uma louça que quebra no andar de baixo a um lápis partido ao meio na hora da prova. E a leitura passou a esperar a tela clarear nas trocas de cena, para ninguém virar a página no escuro.",
+      "text_en": "Until now a sound could only play when a scene’s text opened. Now it comes on the page where the thing happens: the street only roars when the ball goes in, on the third page of the penalty kick, and not before. There are nearly seventy moments like this across the three chapters, from a plate breaking on the floor below to a pencil snapped in half during the exam. And reading now waits for the screen to fade in between scenes, so nobody turns a page in the dark.",
+      "image": "assets/telas/rua_tarde.jpg",
+      "alt": "A rua do morro enfeitada de bandeirinhas verdes e amarelas, com os vizinhos de pé diante da televisão do bar e uma bandeira do Brasil pintada no chão",
+      "alt_en": "The hillside street hung with green and yellow bunting, the neighbours standing in front of the bar’s television and a Brazilian flag painted on the ground"
+    },
+    {
+      "date": "2026-11-30",
       "id": "o-morro-tem-som",
       "title": "Agora o morro tem som",
       "title_en": "Now the hillside has a sound",
