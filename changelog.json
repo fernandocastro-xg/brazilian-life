@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "id": "o-morro-tem-som",
+      "title": "Agora o morro tem som",
+      "title_en": "Now the hillside has a sound",
+      "tag": "Som",
+      "text": "Cada lugar da primeira história ganhou o seu som: a sala de aula, o recreio, o cartório, a rua em dia de jogo, a tarde e a noite no morro, o baile ao longe, a virada do ano. Dá para ouvir os passos do menino, a porta, o interruptor, a página do caderno virando e o lápis riscando a escolha, e certas cenas trazem o que o texto conta: a máquina de costura da mãe, os três foguetes, o rádio de pilha da avó. E quando alguém fala, a música e o barulho em volta abaixam; a voz do narrador, que andava baixa demais, subiu.",
+      "text_en": "Every place in the first story now has its own sound: the classroom, break time, the registry office, the street on match day, afternoon and night on the hillside, the dance in the distance, New Year’s Eve. You can hear the boy’s footsteps, the door, the light switch, the notebook page turning and the pencil marking your choice, and some scenes bring what the text tells: his mother’s sewing machine, the three fireworks, his grandmother’s transistor radio. And when someone speaks, the music and the noise around them drop; the narrator’s voice, which had been too quiet, is louder now.",
+      "image": "assets/telas/todo_mundo.jpg",
+      "alt": "Quatro cenas 3D: o cartório com a fila e o escrivão, a rua enfeitada para a Copa com vizinhos torcendo, a sala de aula com os alunos e o pátio da escola no recreio",
+      "alt_en": "Four 3D scenes: the registry office with the queue and the clerk, the street decorated for the World Cup with neighbours cheering, the classroom with the pupils, and the school yard at break time"
+    },
+    {
       "date": "2026-11-29",
       "id": "quando-batem-na-porta",
       "title": "Quando batem na porta, o tempo não espera",
