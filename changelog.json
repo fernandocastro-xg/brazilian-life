@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "id": "o-que-ficou",
+      "title": "O que ficou de cada capítulo",
+      "title_en": "What each chapter leaves behind",
+      "tag": "História",
+      "text": "No fim de cada capítulo, o cartão agora traz algumas linhas escritas a lápis, uma de cada vez, lembrando o que ficou daquela vida: onde ele nasceu, quem abriu a porta, o segredo que guardou ou não guardou. As linhas mudam conforme o que você decidiu, e cada uma foi conferida com a história para valer em toda partida em que aparece. Não há nota nem pontuação, só a lembrança.",
+      "text_en": "At the end of each chapter, the card now carries a few lines written in pencil, one at a time, recalling what stayed from that life: where he was born, who opened the door, the secret he kept or didn’t keep. The lines change with what you decided, and each one was checked against the story so it holds true in every playthrough where it appears. There are no marks or scores, only the memory.",
+      "image": "assets/telas/resumo_cap2.jpg",
+      "alt": "Cartão Fim do capítulo 2 com quatro linhas a lápis: os três foguetes da laje, o Leto debaixo da cama em 97, a Jaque na final de 98 e o remédio da Dona Zefa",
+      "alt_en": "The End of chapter 2 card with four pencilled lines: the three fireworks from the laje, Leto under the bed in '97, Jaque at the '98 final and Dona Zefa's medicine"
+    },
+    {
+      "date": "2026-12-01",
       "id": "a-multidao-tem-medo",
       "title": "Quando a gente tem medo",
       "title_en": "When people are scared",
