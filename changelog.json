@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-01",
+      "id": "a-multidao-tem-medo",
+      "title": "Quando a gente tem medo",
+      "title_en": "When people are scared",
+      "tag": "Jogabilidade",
+      "text": "As pessoas dos lugares em 3D agora sentem medo junto com a história. Num barulho forte elas levam um susto e olham em volta; quando o perigo chega perto, se agacham; num momento tenso, param no meio do que faziam e só voltam devagar quando passa. A Jaque fica com a camisa no ar no varal quando a viatura sobe a ladeira, e a sala de aula inteira congela quando trinta cabeças se viram para o menino. São 14 momentos nos três capítulos.",
+      "text_en": "The people in the 3D places now feel fear along with the story. At a loud noise they jump and look around; when danger comes close, they crouch; in a tense moment, they stop halfway through what they were doing and only slowly go back once it passes. Jaque freezes with a shirt in the air at the washing line when the police car climbs the hill, and the whole classroom goes still when thirty heads turn towards the boy. There are 14 such moments across the three chapters.",
+      "image": "assets/telas/medo_rua.jpg",
+      "alt": "A rua do morro ao entardecer: vizinhos e crianças agachados em volta da bandeira do Brasil pintada no chão e no balcão do bar, encolhidos",
+      "alt_en": "The hillside street at dusk: neighbours and children crouching around the Brazilian flag painted on the ground and at the bar counter, huddled up"
+    },
+    {
       "date": "2026-11-30",
       "id": "o-som-chega-antes",
       "title": "O som chega antes da imagem",
