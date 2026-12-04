@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-04",
+      "id": "nomes-da-familia",
+      "title": "A família ganhou nomes novos",
+      "title_en": "The family has new names",
+      "tag": "História",
+      "text": "A mãe agora se chama Maristela, a avó é Dona Lucília e a irmã é Fernanda, a Nanda de casa. São as mesmas pessoas, com a mesma história e os mesmos rostos; mudou só o nome, em todos os capítulos e nos dois idiomas. As falas em que os nomes antigos eram ditos em voz alta vão ser regravadas.",
+      "text_en": "The mother is now called Maristela, the grandmother is Dona Lucília and the sister is Fernanda, Nanda at home. They are the same people, with the same story and the same faces; only the names changed, in every chapter and in both languages. The lines where the old names were spoken aloud will be re-recorded.",
+      "image": "assets/retratos/rosangela_carinhosa.jpg",
+      "alt": "Retrato ilustrado de Maristela, a mãe, com expressão de carinho",
+      "alt_en": "Illustrated portrait of Maristela, the mother, with a tender expression"
+    },
+    {
       "date": "2026-12-01",
       "id": "o-que-ficou",
       "title": "O que ficou de cada capítulo",
@@ -9,8 +21,8 @@
       "text": "No fim de cada capítulo, o cartão agora traz algumas linhas escritas a lápis, uma de cada vez, lembrando o que ficou daquela vida: onde ele nasceu, quem abriu a porta, o segredo que guardou ou não guardou. As linhas mudam conforme o que você decidiu, e cada uma foi conferida com a história para valer em toda partida em que aparece. Não há nota nem pontuação, só a lembrança.",
       "text_en": "At the end of each chapter, the card now carries a few lines written in pencil, one at a time, recalling what stayed from that life: where he was born, who opened the door, the secret he kept or didn’t keep. The lines change with what you decided, and each one was checked against the story so it holds true in every playthrough where it appears. There are no marks or scores, only the memory.",
       "image": "assets/telas/resumo_cap2.jpg",
-      "alt": "Cartão Fim do capítulo 2 com quatro linhas a lápis: os três foguetes da laje, o Leto debaixo da cama em 97, a Jaque na final de 98 e o remédio da Dona Zefa",
-      "alt_en": "The End of chapter 2 card with four pencilled lines: the three fireworks from the laje, Leto under the bed in '97, Jaque at the '98 final and Dona Zefa's medicine"
+      "alt": "Cartão Fim do capítulo 2 com quatro linhas a lápis: os três foguetes da laje, o Leto debaixo da cama em 97, a Nanda na final de 98 e o remédio da Dona Lucília",
+      "alt_en": "The End of chapter 2 card with four pencilled lines: the three fireworks from the laje, Leto under the bed in '97, Nanda at the '98 final and Dona Lucília's medicine"
     },
     {
       "date": "2026-12-01",
@@ -18,8 +30,8 @@
       "title": "Quando a gente tem medo",
       "title_en": "When people are scared",
       "tag": "Jogabilidade",
-      "text": "As pessoas dos lugares em 3D agora sentem medo junto com a história. Num barulho forte elas levam um susto e olham em volta; quando o perigo chega perto, se agacham; num momento tenso, param no meio do que faziam e só voltam devagar quando passa. A Jaque fica com a camisa no ar no varal quando a viatura sobe a ladeira, e a sala de aula inteira congela quando trinta cabeças se viram para o menino. São 14 momentos nos três capítulos.",
-      "text_en": "The people in the 3D places now feel fear along with the story. At a loud noise they jump and look around; when danger comes close, they crouch; in a tense moment, they stop halfway through what they were doing and only slowly go back once it passes. Jaque freezes with a shirt in the air at the washing line when the police car climbs the hill, and the whole classroom goes still when thirty heads turn towards the boy. There are 14 such moments across the three chapters.",
+      "text": "As pessoas dos lugares em 3D agora sentem medo junto com a história. Num barulho forte elas levam um susto e olham em volta; quando o perigo chega perto, se agacham; num momento tenso, param no meio do que faziam e só voltam devagar quando passa. A Nanda fica com a camisa no ar no varal quando a viatura sobe a ladeira, e a sala de aula inteira congela quando trinta cabeças se viram para o menino. São 14 momentos nos três capítulos.",
+      "text_en": "The people in the 3D places now feel fear along with the story. At a loud noise they jump and look around; when danger comes close, they crouch; in a tense moment, they stop halfway through what they were doing and only slowly go back once it passes. Nanda freezes with a shirt in the air at the washing line when the police car climbs the hill, and the whole classroom goes still when thirty heads turn towards the boy. There are 14 such moments across the three chapters.",
       "image": "assets/telas/medo_rua.jpg",
       "alt": "A rua do morro ao entardecer: vizinhos e crianças agachados em volta da bandeira do Brasil pintada no chão e no balcão do bar, encolhidos",
       "alt_en": "The hillside street at dusk: neighbours and children crouching around the Brazilian flag painted on the ground and at the bar counter, huddled up"
@@ -69,8 +81,8 @@
       "text": "O som já vinha na página certa; agora vem na frase certa. Ele pode esperar a voz chegar ao ponto em que a coisa acontece: na cobrança de pênalti, a rua só explode quando o narrador termina de dizer que o morro explode, e no tiroteio as janelas se fecham no meio da página, não no começo. Quase sessenta momentos dos três capítulos ganharam essa espera. E quem lê mais depressa que a voz não perde nada: ao virar a página, o som toca na hora.",
       "text_en": "The sound already came on the right page; now it comes on the right sentence. It can wait for the voice to reach the point where the thing happens: on the penalty kick, the street only roars once the narrator has finished saying the hill explodes, and in the shoot-out the windows shut halfway down the page, not at the top. Nearly sixty moments across the three chapters now wait like this. And anyone who reads faster than the voice misses nothing: turn the page and the sound plays at once.",
       "image": "assets/telas/vozes.jpg",
-      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Rosângela: “É pra durar, Davi. Tu cresce dentro dela.”",
-      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Rosângela’s photo"
+      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Maristela: “É pra durar, Davi. Tu cresce dentro dela.”",
+      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Maristela’s photo"
     },
     {
       "date": "2026-11-30",
@@ -114,11 +126,11 @@
       "title": "Cada um com a sua voz",
       "title_en": "Everyone has a voice now",
       "tag": "Som",
-      "text": "A primeira história agora é contada em voz alta do começo ao fim dos três capítulos, em português e em inglês. O narrador lê página por página, com pausas e emoção de acordo com cada momento, e quem fala ganhou voz própria: Dona Zefa, Rosângela, Jaque, Jorge, Tia Lúcia e os vizinhos dizem as próprias falas. Só o protagonista continua calado, porque quem fala por ele é você. As vozes têm o seu próprio controle de volume nas Configurações.",
-      "text_en": "The first story is now read aloud from start to finish across all three chapters, in Portuguese and in English. The narrator reads page by page, with pauses and feeling to match each moment, and everyone who speaks now has their own voice: Dona Zefa, Rosângela, Jaque, Jorge, Tia Lúcia and the neighbours say their own lines. Only the protagonist stays silent, because you speak for him. Voices have their own volume control in Settings.",
+      "text": "A primeira história agora é contada em voz alta do começo ao fim dos três capítulos, em português e em inglês. O narrador lê página por página, com pausas e emoção de acordo com cada momento, e quem fala ganhou voz própria: Dona Lucília, Maristela, Nanda, Jorge, Tia Lúcia e os vizinhos dizem as próprias falas. Só o protagonista continua calado, porque quem fala por ele é você. As vozes têm o seu próprio controle de volume nas Configurações.",
+      "text_en": "The first story is now read aloud from start to finish across all three chapters, in Portuguese and in English. The narrator reads page by page, with pauses and feeling to match each moment, and everyone who speaks now has their own voice: Dona Lucília, Maristela, Nanda, Jorge, Tia Lúcia and the neighbours say their own lines. Only the protagonist stays silent, because you speak for him. Voices have their own volume control in Settings.",
       "image": "assets/telas/vozes.jpg",
-      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Rosângela: “É pra durar, Davi. Tu cresce dentro dela.”",
-      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Rosângela’s photo"
+      "alt": "O barraco ao amanhecer: o menino ao lado da mãe na máquina de costura, e a fala dela num bilhete com a foto da Maristela: “É pra durar, Davi. Tu cresce dentro dela.”",
+      "alt_en": "The shack at dawn: the boy next to his mother at the sewing machine, and her line on a note with Maristela’s photo"
     },
     {
       "date": "2026-11-28",
@@ -150,8 +162,8 @@
       "title": "Agora é todo mundo: vizinhos, fila do cartório, escola",
       "title_en": "Now it's everyone: neighbours, the registry queue, school",
       "tag": "Visual",
-      "text": "Depois da família, chegou a vez de quem mora em volta: o escrivão do cartório e quem espera na fila, a Dona Nair, os vizinhos que torcem na rua em dia de Copa, os colegas da sala da Tia Lúcia e as crianças do recreio, com a Daiane e a Jaque de uniforme. A mãe também ganhou o novo visual nas cenas em que é você que joga com ela.",
-      "text_en": "After the family, it was the turn of everyone around them: the registry office clerk and the people waiting in line, Dona Nair, the neighbours cheering in the street on World Cup days, Tia Lúcia's classmates and the kids at break time, with Daiane and Jaque in their school uniforms. Mum also got her new look in the scenes where you play as her.",
+      "text": "Depois da família, chegou a vez de quem mora em volta: o escrivão do cartório e quem espera na fila, a Dona Nair, os vizinhos que torcem na rua em dia de Copa, os colegas da sala da Tia Lúcia e as crianças do recreio, com a Daiane e a Nanda de uniforme. A mãe também ganhou o novo visual nas cenas em que é você que joga com ela.",
+      "text_en": "After the family, it was the turn of everyone around them: the registry office clerk and the people waiting in line, Dona Nair, the neighbours cheering in the street on World Cup days, Tia Lúcia's classmates and the kids at break time, with Daiane and Nanda in their school uniforms. Mum also got her new look in the scenes where you play as her.",
       "image": "assets/telas/todo_mundo.jpg",
       "alt": "Quatro cenas 3D: o cartório com a fila e o escrivão, a rua enfeitada para a Copa com vizinhos torcendo, a sala de aula com os alunos e o pátio da escola no recreio",
       "alt_en": "Four 3D scenes: the registry office with the queue and the clerk, the street decorated for the World Cup with neighbours cheering, the classroom with the pupils, and the school yard at break time"
@@ -162,11 +174,11 @@
       "title": "As pessoas do Morro ganharam rosto",
       "title_en": "The people of the Morro got faces",
       "tag": "Visual",
-      "text": "Rosângela, Jaque, Jorge, Dona Zefa e a Tia Lúcia deixaram de ser bonecos de blocos: agora têm rosto, cabelo, roupa de verdade e o mesmo jeito das ilustrações. Continuam fazendo tudo o que faziam: a avó sobe a escada da laje e senta no caixote, o pai dorme no quarto dos fundos, a irmã estende roupa e torce na rua. A Jaque aparece com 4 e com 10 anos, e a Dona Zefa tem até o vestido azul de ir ao cartório.",
-      "text_en": "Rosângela, Jaque, Jorge, Dona Zefa and Tia Lúcia are no longer block figures: they now have faces, hair, real clothes and the same look as the illustrations. They still do everything they did before: grandma climbs the rooftop stairs and sits on the crate, dad sleeps in the back room, the big sister hangs out the washing and cheers in the street. Jaque appears at 4 and at 10, and Dona Zefa even has her blue dress for the registry office.",
+      "text": "Maristela, Nanda, Jorge, Dona Lucília e a Tia Lúcia deixaram de ser bonecos de blocos: agora têm rosto, cabelo, roupa de verdade e o mesmo jeito das ilustrações. Continuam fazendo tudo o que faziam: a avó sobe a escada da laje e senta no caixote, o pai dorme no quarto dos fundos, a irmã estende roupa e torce na rua. A Nanda aparece com 4 e com 10 anos, e a Dona Lucília tem até o vestido azul de ir ao cartório.",
+      "text_en": "Maristela, Nanda, Jorge, Dona Lucília and Tia Lúcia are no longer block figures: they now have faces, hair, real clothes and the same look as the illustrations. They still do everything they did before: grandma climbs the rooftop stairs and sits on the crate, dad sleeps in the back room, the big sister hangs out the washing and cheers in the street. Nanda appears at 4 and at 10, and Dona Lucília even has her blue dress for the registry office.",
       "image": "assets/telas/pessoas_laje.jpg",
-      "alt": "Cena 3D na laje à tarde: Jorge, de camisa azul-clara, ao lado de uma pipa; a Jaque estende roupa no varal ao fundo, perto da caixa-d'água azul",
-      "alt_en": "3D rooftop scene in the afternoon: Jorge, in a light-blue shirt, next to a kite; Jaque hangs out the washing in the back, near the blue water tank"
+      "alt": "Cena 3D na laje à tarde: Jorge, de camisa azul-clara, ao lado de uma pipa; a Nanda estende roupa no varal ao fundo, perto da caixa-d'água azul",
+      "alt_en": "3D rooftop scene in the afternoon: Jorge, in a light-blue shirt, next to a kite; Nanda hangs out the washing in the back, near the blue water tank"
     },
     {
       "date": "2026-11-27",
@@ -209,23 +221,23 @@
       "title": "Uma terceira saída na noite da chuva",
       "title_en": "A third way out on the night of the rain",
       "tag": "História",
-      "text": "A primeira cena do jogo ganhou mais um caminho: Rosângela pode abrir a porta da rua devagar e tentar descer a escadaria sozinha, debaixo do temporal. De quebra, a passagem de uma cena para outra ficou mais suave, com um corte pelo escuro ou um cartão avisando quanto tempo passou.",
-      "text_en": "The very first scene of the game has one more path: Rosângela can ease the street door open and try to go down the stairway alone, in the middle of the storm. On top of that, moving from one scene to the next got gentler, with a cut through darkness or a card telling you how much time has passed.",
+      "text": "A primeira cena do jogo ganhou mais um caminho: Maristela pode abrir a porta da rua devagar e tentar descer a escadaria sozinha, debaixo do temporal. De quebra, a passagem de uma cena para outra ficou mais suave, com um corte pelo escuro ou um cartão avisando quanto tempo passou.",
+      "text_en": "The very first scene of the game has one more path: Maristela can ease the street door open and try to go down the stairway alone, in the middle of the storm. On top of that, moving from one scene to the next got gentler, with a cut through darkness or a card telling you how much time has passed.",
       "image": "assets/telas/sozinha.jpg",
-      "alt": "Tela do jogo: Rosângela desce a escadaria do morro debaixo de chuva, apoiada no muro, com o texto da cena em folha de caderno",
-      "alt_en": "Game screen: Rosângela makes her way down the hillside stairway in the rain, leaning on the wall, with the scene’s text on a sheet of notebook paper"
+      "alt": "Tela do jogo: Maristela desce a escadaria do morro debaixo de chuva, apoiada no muro, com o texto da cena em folha de caderno",
+      "alt_en": "Game screen: Maristela makes her way down the hillside stairway in the rain, leaning on the wall, with the scene’s text on a sheet of notebook paper"
     },
     {
       "id": "zefa-sobe-a-escada",
       "date": "2026-11-26",
-      "title": "Dona Zefa sobe a escada da laje",
-      "title_en": "Dona Zefa climbs the stairs to the laje",
+      "title": "Dona Lucília sobe a escada da laje",
+      "title_en": "Dona Lucília climbs the stairs to the laje",
       "tag": "Visual",
-      "text": "No café da manhã na laje, Dona Zefa não aparece mais do nada. Ela sobe a escada, atravessa a laje no passo dela e senta no caixote ao seu lado. É um detalhe pequeno, mas a cena ficou com cara de casa de vó.",
-      "text_en": "At breakfast on the laje, Dona Zefa no longer appears out of nowhere. She climbs the stairs, crosses the rooftop at her own pace and sits down on the crate beside you. It’s a small detail, but now the scene feels like a grandmother’s house.",
+      "text": "No café da manhã na laje, Dona Lucília não aparece mais do nada. Ela sobe a escada, atravessa a laje no passo dela e senta no caixote ao seu lado. É um detalhe pequeno, mas a cena ficou com cara de casa de vó.",
+      "text_en": "At breakfast on the laje, Dona Lucília no longer appears out of nowhere. She climbs the stairs, crosses the rooftop at her own pace and sits down on the crate beside you. It’s a small detail, but now the scene feels like a grandmother’s house.",
       "image": "assets/telas/chega_7.jpg",
-      "alt": "Tela do jogo: a laje de manhã em 3D, com varal colorido, caixa-d'água azul e Dona Zefa chegando perto dos caixotes",
-      "alt_en": "Game screen: the laje in the morning in 3D, with a colourful clothesline, a blue water tank and Dona Zefa walking up to the crates"
+      "alt": "Tela do jogo: a laje de manhã em 3D, com varal colorido, caixa-d'água azul e Dona Lucília chegando perto dos caixotes",
+      "alt_en": "Game screen: the laje in the morning in 3D, with a colourful clothesline, a blue water tank and Dona Lucília walking up to the crates"
     },
     {
       "id": "rostos-com-emocao",
@@ -236,8 +248,8 @@
       "text": "Os retratos agora acompanham o que está sendo dito: alegria, carinho, preocupação, surpresa, tristeza, cara fechada. São 59 retratos novos para a família e a vizinhança do Morro do Sabiá.",
       "text_en": "Portraits now follow what is being said: joy, tenderness, worry, surprise, sadness, a stern look. That makes 59 new portraits for the family and the neighbours of Morro do Sabiá.",
       "image": "assets/telas/emocao_1.jpg",
-      "alt": "Tela do jogo: o barraco à noite em 3D, com a fala de Dona Zefa e o retrato dela ao lado do texto",
-      "alt_en": "Game screen: the barraco at night in 3D, with Dona Zefa’s line and her portrait beside the text"
+      "alt": "Tela do jogo: o barraco à noite em 3D, com a fala de Dona Lucília e o retrato dela ao lado do texto",
+      "alt_en": "Game screen: the barraco at night in 3D, with Dona Lucília’s line and her portrait beside the text"
     },
     {
       "date": "2026-11-26",
@@ -247,8 +259,8 @@
       "text": "As falas do jogo agora vêm com a foto de quem fala, presa no bilhete como uma polaroide, com o nome escrito embaixo. Foram mais de 500 falas marcadas, em português e em inglês, e 15 retratos de 12 personagens.",
       "text_en": "Lines in the game now come with a photo of whoever is speaking, taped to the note like a polaroid, with the name written underneath. More than 500 lines were tagged, in Portuguese and in English, with 15 portraits of 12 characters.",
       "image": "assets/telas/fala_3.jpg",
-      "alt": "Tela do jogo: um menino na porta de casa vê a mãe descer a ladeira de madrugada; a fala de Rosângela vem com a foto dela",
-      "alt_en": "Game screen: a boy at the front door watches his mother walk down the hill before daybreak; Rosângela’s line comes with her photo"
+      "alt": "Tela do jogo: um menino na porta de casa vê a mãe descer a ladeira de madrugada; a fala de Maristela vem com a foto dela",
+      "alt_en": "Game screen: a boy at the front door watches his mother walk down the hill before daybreak; Maristela’s line comes with her photo"
     },
     {
       "date": "2026-11-26",
