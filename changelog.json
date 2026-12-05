@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-12-05",
+      "id": "gestos-humanos",
+      "title": "As pessoas ganharam cotovelos",
+      "title_en": "People now have elbows",
+      "tag": "Visual",
+      "text": "Quem ficava em volta do menino se mexia com o braço duro, esticado como uma régua. Agora todo mundo dobra o cotovelo: na fila do cartório as pessoas juntam as mãos, olham o pulso e gesticulam conversando; o homem do banco apoia os braços nos joelhos; a professora explica com as mãos; e a torcida da rua espera o pênalti de mãos juntas.",
+      "text_en": "The people around the boy used to move with stiff arms, straight as a ruler. Now everyone bends their elbows: in the registry office queue people clasp their hands, glance at their wrist and gesture as they talk; the man on the bench rests his arms on his knees; the teacher explains with her hands; and the crowd in the street waits for the penalty with hands clasped.",
+      "image": "assets/telas/cartorio_gestos.jpg",
+      "alt": "O cartório: pessoas na fila, uma mulher gesticulando ao conversar e um homem sentado no banco com as mãos nos joelhos",
+      "alt_en": "The registry office: people in the queue, a woman gesturing as she talks and a man sitting on the bench with his hands on his knees"
+    },
+    {
+      "date": "2026-12-05",
       "id": "vo-aflita",
       "title": "Dona Lucília não fica mais parada na noite do parto",
       "title_en": "Dona Lucília no longer stands still on the night of the birth",
