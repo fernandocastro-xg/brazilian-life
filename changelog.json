@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-12-04",
+      "id": "tela-inicial-ao-vivo",
+      "title": "A tela inicial agora é o próprio jogo",
+      "title_en": "The title screen is now the game itself",
+      "tag": "Visual",
+      "text": "O fundo do menu deixou de ser um vídeo: agora é o jogo rodando. O menino fica de costas numa laje, ao amanhecer, olhando o vale e o morro em frente cheio de janelas acesas, com pipas, fios e roupa no varal balançando. Ele aparece com o cabelo e a roupa que você escolheu, e a câmera se mexe bem devagar.",
+      "text_en": "The menu background is no longer a video: it is the game running. The boy stands with his back to you on a rooftop at dawn, looking over the valley at the hill opposite, full of lit windows, with kites, wires and washing swaying on the line. He shows up with the hair and clothes you chose, and the camera drifts very slowly.",
+      "image": "assets/telas/capa_ao_vivo.jpg",
+      "alt": "Tela inicial do jogo: o menino de costas numa laje ao amanhecer, diante do morro em frente com as janelas acesas",
+      "alt_en": "The game’s title screen: the boy seen from behind on a rooftop at dawn, facing the hill opposite with its lit windows"
+    },
+    {
+      "date": "2026-12-04",
       "id": "nomes-da-familia",
       "title": "A família ganhou nomes novos",
       "title_en": "The family has new names",
