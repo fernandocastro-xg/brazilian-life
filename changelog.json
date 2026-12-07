@@ -1,6 +1,90 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "id": "voz-na-escadaria",
+      "title": "A escadaria voltou a ter voz",
+      "title_en": "The stairway has its voice back",
+      "tag": "Som",
+      "text": "Na noite da chuva, quando Maristela tenta descer a escadaria sozinha, três páginas passavam em silêncio no meio das outras: tinham ficado de fora quando as falas foram regravadas com os nomes novos da família. Agora a cena inteira tem voz de novo, em português e em inglês, incluindo a bronca de Dona Lucília debaixo do temporal.",
+      "text_en": "On the night of the rain, when Maristela tries to go down the stairway alone, three pages went by in silence among the others: they had been left out when the lines were re-recorded with the family's new names. Now the whole scene is voiced again, in Portuguese and in English, including Dona Lucília's scolding under the storm.",
+      "image": "assets/cenas/c1_sozinha.jpg",
+      "alt": "Ilustração da noite da chuva: Maristela grávida parada na escadaria alagada e a mãe atrás dela, de vassoura na mão",
+      "alt_en": "Illustration of the night of the rain: pregnant Maristela stopped on the flooded stairway and her mother behind her, broom in hand"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "controle",
+      "title": "Agora dá para jogar com controle",
+      "title_en": "You can now play with a controller",
+      "tag": "Jogabilidade",
+      "text": "O jogo passou a aceitar controle, além de teclado e mouse. O analógico anda, um botão usa o que está perto, outro olha o objeto que está na frente, e o direcional leva um destaque amarelo pelas escolhas e pelos menus. Os avisos na tela trocam sozinhos quando você pega o controle. Ainda falta testar com mais modelos de controle, e o nome do personagem por enquanto pede teclado.",
+      "text_en": "The game now takes a controller as well as keyboard and mouse. The stick walks, one button uses what is nearby, another looks at the object in front of you, and the d-pad moves a yellow highlight through choices and menus. The on-screen prompts switch by themselves when you pick the controller up. It still needs testing with more controller models, and for now the character's name asks for a keyboard.",
+      "image": "assets/telas/controle_no_barraco.jpg",
+      "alt": "O barraco de madrugada: o menino diante da porta da rua e o aviso \"(A) Front door\" no alto da tela (jogo em inglês)",
+      "alt_en": "The shack before dawn: the boy at the front door and the prompt \"(A) Front door\" at the top of the screen"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "acordar-na-cena",
+      "title": "A cena que começa com você deitado",
+      "title_en": "The scene that starts with you in bed",
+      "tag": "Jogabilidade",
+      "text": "\"A chave no barbante\", no começo do capítulo 2, era uma ilustração e agora acontece dentro do barraco, às 4h50 da manhã. É a primeira cena do jogo que começa com o menino deitado: a mãe está sentada na beira da cama, com a chave da casa na ponta de um barbante. Dá para levantar e ir com ela até a porta, ou ficar na cama e fingir que dorme. As escolhas e o texto são os mesmos.",
+      "text_en": "\"The key on the string\", early in chapter 2, used to be an illustration and now happens inside the shack, at 4:50 in the morning. It is the first scene in the game that starts with the boy lying down: his mother sits on the edge of the bed, the house key at the end of a piece of string. You can get up and walk her to the door, or stay in bed and pretend to sleep. The choices and the text are the same.",
+      "image": "assets/telas/chave_no_barbante.jpg",
+      "alt": "O barraco de madrugada, à luz de vela: o menino deitado na cama e a mãe sentada na beira (jogo em inglês)",
+      "alt_en": "The shack before dawn, by candlelight: the boy lying in bed and his mother sitting on the edge"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "mais-cenas-andando",
+      "title": "Sete cenas que agora você atravessa andando",
+      "title_en": "Seven scenes you now walk through",
+      "tag": "Jogabilidade",
+      "text": "Sete cenas dos três capítulos eram uma ilustração com botões e agora acontecem no lugar, com o menino andando. Cinco são na escadaria: a criançada do beco de cócoras nos degraus, catando o que sobrou da noite; a mãe subindo devagar; a Nanda de uniforme, ditando as regras no primeiro dia de escola; e a descida das 4h50, ainda no escuro. As outras duas são dentro de casa, e numa delas dá para sentar na cadeira da avó, onde ninguém sentava. As escolhas são as mesmas; agora você vai até elas.",
+      "text_en": "Seven scenes across the three chapters used to be an illustration with buttons and now happen in the place itself, with the boy walking. Five are on the stairway: the kids from the alley squatting on the steps, picking up what the night left behind; his mother coming up slowly; Nanda in her uniform, laying down the rules on the first day of school; and the 4:50 walk down, still in the dark. The other two are indoors, and in one of them you can sit in his grandmother's chair, where nobody sat. The choices are the same; now you walk up to them.",
+      "image": "assets/telas/escadaria_manha.jpg",
+      "alt": "A escadaria do morro de manhã, vista do alto: o menino na porta de casa e três crianças agachadas nos degraus (jogo em inglês)",
+      "alt_en": "The hillside stairway in the morning, seen from above: the boy at his front door and three children squatting on the steps"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "maos-na-cena",
+      "title": "Três momentos para fazer com as próprias mãos",
+      "title_en": "Three moments you do with your own hands",
+      "tag": "Jogabilidade",
+      "text": "Em três cenas do capítulo 3, escolher não é mais só clicar. Na laje, você empina a pipa: segura para ela subir, solta para dar linha. Na noite do temporal, leva a panela cheia da goteira até a porta, devagar, para a água não derramar. E, numa hora difícil, conta as notas da lata em cima da mesa, uma por uma. Nenhum dos três dá para perder, e a história segue igual: eles só deixam o gesto nas suas mãos.",
+      "text_en": "In three scenes of chapter 3, choosing is no longer just a click. On the rooftop you fly the kite: hold to make it climb, let go to give it line. On the night of the storm you carry the full pan from under the leak to the door, slowly, so the water does not spill. And, at a hard moment, you count the notes from the tin on the table, one by one. None of the three can be lost, and the story stays the same: they simply put the gesture in your hands.",
+      "image": "assets/telas/pipa_no_ceu.jpg",
+      "alt": "A pipa laranja do menino no céu do fim de tarde, acima dos fios e do varal da laje, com outras pipas ao longe (jogo em inglês)",
+      "alt_en": "The boy's orange kite in the late-afternoon sky, above the wires and the clothes line of the rooftop, with other kites in the distance"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "criacao-no-caderno",
+      "title": "A criação do menino agora é uma folha de caderno",
+      "title_en": "Creating the boy now happens on a notebook page",
+      "tag": "Visual",
+      "text": "A tela em que você escolhe o nome e o jeito do menino era um painel escuro que não parecia do mesmo jogo. Agora ela é uma folha de caderno colada com fita, como as das cenas: o nome é escrito a caneta numa linha, as cores viraram bolinhas de lápis de cor, o cabelo escolhido leva marca-texto, e para confirmar basta clicar em \"é ele\". Para ver o menino de costas, é só arrastá-lo.",
+      "text_en": "The screen where you choose the boy's name and looks used to be a dark panel that did not feel like the same game. Now it is a notebook page stuck on with tape, like the ones in the scenes: the name is written in pen on a ruled line, the colours became coloured-pencil dots, the chosen hair gets a stroke of highlighter, and to confirm you click \"that's him\". To see the boy from behind, just drag him.",
+      "image": "assets/telas/criacao_caderno.jpg",
+      "alt": "A tela de criação: uma folha de caderno à esquerda com nome, cores e cabelo, e o menino de pé na laje ao pôr do sol (jogo em inglês)",
+      "alt_en": "The creation screen: a notebook page on the left with name, colours and hair, and the boy standing on the rooftop at sunset"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "dica-do-que-fazer",
+      "title": "Uma dica para quem ficar perdido",
+      "title_en": "A hint for when you feel lost",
+      "tag": "Jogabilidade",
+      "text": "Nas cenas em que você anda pelo lugar, às vezes não fica claro o que fazer. Agora há um papelzinho no canto de cima da tela escrito \"Dica\": ele fica fechado, como um spoiler, e só mostra o que procurar se você apertar H. Quem prefere descobrir sozinho pode ignorar, e nas configurações dá para deixar a dica sempre aberta ou tirá-la de vez.",
+      "text_en": "In the scenes where you walk around a place, it is not always clear what to do. There is now a little slip of paper in the top corner of the screen that says \"Hint\": it stays closed, like a spoiler, and only shows what to look for if you press H. If you would rather find out on your own you can ignore it, and in the settings you can keep the hint always open or remove it altogether.",
+      "image": "assets/telas/dica_laje.jpg",
+      "alt": "A laje de manhã, com o papelzinho da dica aberto no canto de cima à esquerda (jogo em inglês: \"Look for: Fernanda.\")",
+      "alt_en": "The rooftop in the morning, with the hint slip open in the top-left corner: \"Look for: Fernanda.\""
+    },
+    {
       "date": "2026-12-05",
       "id": "gestos-humanos",
       "title": "As pessoas ganharam cotovelos",
@@ -42,8 +126,8 @@
       "title": "A família ganhou nomes novos",
       "title_en": "The family has new names",
       "tag": "História",
-      "text": "A mãe agora se chama Maristela, a avó é Dona Lucília e a irmã é Fernanda, a Nanda de casa. São as mesmas pessoas, com a mesma história e os mesmos rostos; mudou só o nome, em todos os capítulos e nos dois idiomas. As falas em que os nomes antigos eram ditos em voz alta vão ser regravadas.",
-      "text_en": "The mother is now called Maristela, the grandmother is Dona Lucília and the sister is Fernanda, Nanda at home. They are the same people, with the same story and the same faces; only the names changed, in every chapter and in both languages. The lines where the old names were spoken aloud will be re-recorded.",
+      "text": "A mãe agora se chama Maristela, a avó é Dona Lucília e a irmã é Fernanda, a Nanda de casa. São as mesmas pessoas, com a mesma história e os mesmos rostos; mudou só o nome, em todos os capítulos e nos dois idiomas. As falas em que os nomes antigos eram ditos em voz alta já foram regravadas.",
+      "text_en": "The mother is now called Maristela, the grandmother is Dona Lucília and the sister is Fernanda, Nanda at home. They are the same people, with the same story and the same faces; only the names changed, in every chapter and in both languages. The lines where the old names were spoken aloud have already been re-recorded.",
       "image": "assets/retratos/rosangela_carinhosa.jpg",
       "alt": "Retrato ilustrado de Maristela, a mãe, com expressão de carinho",
       "alt_en": "Illustrated portrait of Maristela, the mother, with a tender expression"
@@ -470,7 +554,10 @@
       "title_en": "The first bedroom",
       "tag": "Bastidores",
       "text": "Aqui o jogo deixou de ser ideia: nasceram as escolhas com consequência e um quarto em 3D para explorar, com a janela, o ventilador e os livros em cima da mesa. Foi a prova de que dava para contar uma vida inteira desse jeito.",
-      "text_en": "This is where the game stopped being an idea: choices with consequences were born, along with a 3D bedroom to explore, with the window, the fan and the books on the desk. It was the proof that a whole life could be told this way."
+      "text_en": "This is where the game stopped being an idea: choices with consequences were born, along with a 3D bedroom to explore, with the window, the fan and the books on the desk. It was the proof that a whole life could be told this way.",
+      "image": "assets/telas/primeiro_quarto.jpg",
+      "alt": "O primeiro quarto em 3D: o personagem em pé no tapete, com a cama, o ventilador, o guarda-roupa e a mesa com os livros e o abajur aceso junto à janela (tela do jogo em inglês)",
+      "alt_en": "The first 3D bedroom: the character standing on the rug, with the bed, the fan, the wardrobe and the desk with the books and the lit lamp by the window"
     }
   ]
 }
