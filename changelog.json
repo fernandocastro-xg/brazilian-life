@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-12-07",
+      "id": "dica-some-no-minijogo",
+      "title": "A etiqueta da dica sai da frente nos minijogos",
+      "title_en": "The hint tag gets out of the way in mini-games",
+      "tag": "Jogabilidade",
+      "text": "Nas cenas em 3D, uma etiqueta de papel no canto de cima da tela lembra que existe uma dica do que fazer. Ela continuava lá enquanto você soltava a pipa, carregava a panela da goteira ou contava as notas, quando a dica não serve para nada. Agora ela some assim que o minijogo começa e volta quando ele termina ou quando você desiste.",
+      "text_en": "In the 3D scenes, a paper tag in the top corner of the screen reminds you there is a hint about what to do. It used to stay there while you flew the kite, carried the pan from under the leak or counted the notes, when the hint is no use at all. Now it disappears as soon as the mini-game starts and comes back when it ends or when you give up.",
+      "image": "assets/telas/pipa_no_ceu.jpg",
+      "alt": "O céu da laje no fim da tarde, com a pipa do menino no alto entre outras três e uma folha de caderno embaixo (jogo em inglês)",
+      "alt_en": "The rooftop sky in the late afternoon, the boy's kite high up among three others and a notebook sheet at the bottom"
+    },
+    {
+      "date": "2026-12-07",
       "id": "voz-na-escadaria",
       "title": "A escadaria voltou a ter voz",
       "title_en": "The stairway has its voice back",
