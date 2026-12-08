@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "id": "samba-no-menu",
+      "title": "A tela de entrada ganhou um samba",
+      "title_en": "The title screen got a samba",
+      "tag": "Som",
+      "text": "A música da tela de entrada mudou: saiu o tema calmo e entrou um samba-jazz animado, com violão, piano, cuíca, pandeiro e metais. É uma composição original, feita para o jogo, que dá a volta sem parar enquanto você fica no menu. As músicas de dentro da história continuam as mesmas por enquanto.",
+      "text_en": "The music on the title screen has changed: the calm theme is out and a lively samba-jazz is in, with guitar, piano, cuíca, pandeiro and brass. It is an original piece, made for the game, and it loops without a break while you stay on the menu. The music inside the story stays the same for now.",
+      "image": "assets/telas/capa_ao_vivo.jpg",
+      "alt": "A tela de entrada do jogo: o menino de costas na laje, olhando o morro cheio de janelas acesas",
+      "alt_en": "The game's title screen: the boy seen from behind on the rooftop, looking at the hill full of lit windows"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "preparando-portateis",
+      "title": "Arrumando a casa para os portáteis",
+      "title_en": "Getting the house ready for handhelds",
+      "tag": "Jogabilidade",
+      "text": "O jogo passou por uma revisão pensando em telas pequenas e em quem joga só com o controle. O botão de sortear a aparência agora também sorteia um nome, para ninguém depender de teclado. O jogo pausa sozinho quando você sai da janela, e desenha no ritmo da tela para gastar menos bateria (dá para desligar nas configurações). Ainda falta testar em um aparelho de verdade.",
+      "text_en": "The game went through a review with small screens and controller-only play in mind. The button that shuffles the boy's look now also draws a name, so nobody depends on a keyboard. The game pauses by itself when you leave its window, and it draws at the pace of the screen to use less battery (you can switch that off in the settings). It still needs testing on a real device.",
+      "image": "assets/telas/portatil_barraco.jpg",
+      "alt": "O barraco de madrugada numa tela de proporção mais alta, com a dica do que fazer aberta e os avisos de botão do controle (jogo em inglês)",
+      "alt_en": "The shack before dawn on a taller screen, with the hint about what to do open and the controller button prompts"
+    },
+    {
       "date": "2026-12-07",
       "id": "dica-some-no-minijogo",
       "title": "A etiqueta da dica sai da frente nos minijogos",
