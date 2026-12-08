@@ -2,6 +2,18 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "id": "musicas-animadas",
+      "title": "Cinco músicas novas dentro da história",
+      "title_en": "Five new pieces of music inside the story",
+      "tag": "Som",
+      "text": "A história ganhou cinco músicas animadas, todas originais: um chorinho para a manhã na laje, um choro brincalhão para o passeio e a festa de aniversário, um samba de quintal para os gols do tetra e do penta, um samba-funk para a Kombi e o trabalho, e um samba-canção guardado para um capítulo que ainda vem. Elas entram só onde a cena pede alegria. Nos momentos difíceis, o jogo continua com a música calma ou em silêncio.",
+      "text_en": "The story has five new lively pieces of music, all original: a chorinho for the morning on the rooftop, a playful choro for the school trip and the birthday party, a backyard samba for the World Cup goals of 1994 and 2002, a samba-funk for the Kombi and the working days, and a samba-canção kept for a chapter still to come. They come in only where the scene calls for joy. In the hard moments the game keeps its calm music, or silence.",
+      "image": "assets/telas/penaltis_festa.jpg",
+      "alt": "A rua do morro em festa depois dos pênaltis de 1994, com fogos no céu",
+      "alt_en": "The street on the hill celebrating after the 1994 penalty shoot-out, with fireworks in the sky"
+    },
+    {
+      "date": "2026-12-08",
       "id": "samba-no-menu",
       "title": "A tela de entrada ganhou um samba",
       "title_en": "The title screen got a samba",
