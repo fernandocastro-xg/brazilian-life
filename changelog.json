@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "id": "tarde-antes-da-chuva",
+      "title": "A história agora começa na tarde antes da chuva",
+      "title_en": "The story now begins the afternoon before the rain",
+      "tag": "Jogabilidade",
+      "text": "O começo do jogo mudou: antes da noite da chuva, você passa a tarde com a Maristela dentro de casa. Ela levanta da cama devagar, para quando a dor vem, põe o feijão no fogo, senta para costurar a barra de um vestido e conta o dinheiro do aluguel, nota por nota. São quatro cenas curtas que também ensinam a jogar: andar, usar as coisas, olhar em volta. A costura é um mini-jogo novo: é pedalar e soltar antes de cada alfinete.",
+      "text_en": "The start of the game has changed: before the night of the rain, you spend the afternoon indoors with Maristela. She gets out of bed slowly, stops when the pain comes, puts the beans on the stove, sits down to sew the hem of a dress and counts the rent money, note by note. Four short scenes that also teach you how to play: walking, using things, looking around. The sewing is a new mini-game: pedal, and let go before each pin.",
+      "image": "assets/telas/costura.jpg",
+      "alt": "A máquina de costura vista de perto, com o pano rosa, os alfinetes amarelos e a linha já costurada",
+      "alt_en": "The sewing machine seen up close, with the pink cloth, the yellow pins and the seam already sewn"
+    },
+    {
       "date": "2026-12-08",
       "id": "musicas-animadas",
       "title": "Cinco músicas novas dentro da história",
