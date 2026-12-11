@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "id": "endereco-e-x",
+      "title": "O jogo ganhou endereço próprio, conta no X e uma marca nova",
+      "title_en": "The game has its own address, an X account and a new mark",
+      "tag": "Bastidores",
+      "text": "O site do jogo mudou de casa: agora ele mora em brazilianlifegame.com, e o endereço antigo leva para lá sozinho. O jogo também abriu uma conta no X, @BrazilLifeGame, para quem prefere acompanhar as novidades por lá, em inglês e em português. E a marca mudou: sai a pipa, que é do Morro do Sabiá, e entra um losango amarelo com um morro ao anoitecer e o Cruzeiro do Sul, que serve para todas as histórias do Brasil que ainda vêm.",
+      "text_en": "The game's website has moved: it now lives at brazilianlifegame.com, and the old address takes you there on its own. The game also opened an X account, @BrazilLifeGame, for those who would rather follow the news there, in English and in Portuguese. And the mark has changed: the kite, which belongs to Morro do Sabiá, gives way to a yellow diamond with a hillside at dusk under the Southern Cross, one that fits every story from Brazil still to come.",
+      "image": "assets/social/x-banner.jpg",
+      "alt": "Faixa com o nome Brazilian Life ao lado do losango amarelo com um morro ao anoitecer, sobre cinco cidades brasileiras, e a frase Many lives, many Brazils",
+      "alt_en": "Banner with the name Brazilian Life next to the yellow diamond with a hillside at dusk, over five Brazilian cities, and the line Many lives, many Brazils"
+    },
+    {
       "date": "2026-12-09",
       "id": "tarde-antes-da-chuva",
       "title": "A história agora começa na tarde antes da chuva",
