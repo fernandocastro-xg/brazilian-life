@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-12",
+      "id": "capitulo-1-jogavel",
+      "title": "O capítulo 1 inteiro agora se joga andando",
+      "title_en": "All of chapter 1 is now played on foot",
+      "tag": "Jogabilidade",
+      "text": "As últimas cenas do capítulo 1 que ainda eram uma imagem com texto viraram lugares onde você anda e mexe nas coisas: agora as 29 cenas são assim. Na última, a criança senta na carteira e escreve o próprio nome no caderno, uma letra a cada toque. Nos pênaltis de 1994, quem escolhe olhar precisa ficar parado, e quem prefere tapar os olhos segura o botão. E quem joga no teclado já escolhe as opções com as setas e o Enter, sem precisar do mouse.",
+      "text_en": "The last scenes of chapter 1 that were still a picture with text have become places where you walk and handle things: all 29 scenes work that way now. In the last one, the child sits at the school desk and writes their own name in the notebook, one letter per press. In the 1994 penalty shoot-out, choosing to watch means keeping still, and choosing to cover your eyes means holding the button. And keyboard players can now pick options with the arrow keys and Enter, no mouse needed.",
+      "image": "assets/telas/nome_no_caderno.jpg",
+      "alt": "Sala de aula vista de cima: uma criança de camiseta vermelha sentada na carteira, com o caderno aberto, e uma tira de papel na tela com as letras Da escritas à mão",
+      "alt_en": "A classroom seen from above: a child in a red T-shirt sitting at a school desk with an open notebook, and a strip of paper on screen with the letters Da in handwriting"
+    },
+    {
       "date": "2026-12-11",
       "id": "endereco-e-x",
       "title": "O jogo ganhou endereço próprio, conta no X e uma marca nova",
