@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-13",
+      "id": "closes-de-perto",
+      "title": "De perto, as coisas ganharam detalhe",
+      "title_en": "Up close, things gained detail",
+      "tag": "Visual",
+      "text": "Os momentos em que a câmera chega perto foram refeitos. A máquina de costura da Maristela agora tem volante, carretel e filete dourado, e o vestido passa debaixo da agulha, cai da mesa e ganha os pontos um a um. O dinheiro da lata virou cédula desenhada, sem valor escrito, e a lata de biscoito tem flores em toda a volta. E na sala de aula o nome é escrito de verdade na pauta do caderno, letra por letra.",
+      "text_en": "The moments when the camera comes in close have been redone. Maristela's sewing machine now has a hand wheel, a spool and a gold trim, and the dress runs under the needle, hangs off the table and gets its stitches one by one. The money in the tin is now drawn banknotes, with no value on them, and the biscuit tin has flowers all the way round. And in the classroom the name is really written on the ruled page of the notebook, letter by letter.",
+      "image": "assets/telas/nome_escrito_no_caderno.jpg",
+      "alt": "Um caderno pautado visto de cima, com margem vermelha e espiral, o nome Davi escrito à mão em azul e um lápis na ponta da última letra",
+      "alt_en": "A ruled notebook seen from above, with a red margin and a spiral, the name Davi handwritten in blue and a pencil at the end of the last letter"
+    },
+    {
       "date": "2026-12-12",
       "id": "capitulo-1-jogavel",
       "title": "O capítulo 1 inteiro agora se joga andando",
