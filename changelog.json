@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "id": "descida-212",
+      "title": "Os 212 degraus agora se descem um a um",
+      "title_en": "You now walk all 212 steps down",
+      "tag": "Jogabilidade",
+      "text": "Na noite da chuva, quem escolhe gastar o dinheiro da lata agora faz a descida inteira. Maristela abre a porta, atravessa a chuva e senta na cadeira que os vizinhos carregam escada abaixo. Você dita o passo, segura o equilíbrio quando a cadeira inclina e para quando a dor vem. Lá embaixo, na rua, espera a Kombi de Seu Adão.",
+      "text_en": "On the night of the rain, if you choose to spend the money in the tin, you now make the whole descent. Maristela opens the door, crosses the rain and sits on the chair the neighbours carry down the stairs. You set the pace, keep the balance when the chair tilts and stop when the pain comes. Down on the street, Seu Adão's van is waiting.",
+      "image": "assets/telas/descida_212.jpg",
+      "alt": "Noite de chuva na escadaria: dois vizinhos carregam Maristela sentada numa cadeira de cozinha, uma vizinha vai na frente, e o contador marca os degraus de 212",
+      "alt_en": "A rainy night on the stairway: two neighbours carry Maristela on a kitchen chair, another walks ahead, and a counter tracks the 212 steps"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "familia-reage",
+      "title": "A família agora olha, escuta e responde",
+      "title_en": "The family now looks, listens and answers",
+      "tag": "Visual",
+      "text": "Maristela, Dona Lucília e Nanda ganharam expressão: olhos, sobrancelhas e boca mudam com o que acontece na casa. Quando a pontada vem, a avó se aproxima e a menina para o que está fazendo. Quando passa, Maristela responde ao carinho. Na conversa do feijão, dá para ver quem fala e quem escuta.",
+      "text_en": "Maristela, Dona Lucília and Nanda now have expressions: eyes, brows and mouth change with what happens in the house. When the pain comes, the grandmother steps closer and the girl stops what she is doing. When it passes, Maristela answers the affection. In the talk over the beans you can see who is speaking and who is listening.",
+      "image": "assets/telas/familia_rosto.jpg",
+      "alt": "Dona Lucília sorri com as mãos juntas diante de Maristela, grávida, na casa de tijolo com a luz da tarde",
+      "alt_en": "Dona Lucília smiles with her hands together, facing a pregnant Maristela in the brick house in the afternoon light"
+    },
+    {
       "date": "2026-12-13",
       "id": "closes-de-perto",
       "title": "De perto, as coisas ganharam detalhe",
