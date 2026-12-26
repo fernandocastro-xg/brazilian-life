@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "id": "antes-da-chuva",
+      "title": "A agulha e o alfinete",
+      "title_en": "The needle and the pin",
+      "tag": "Jogabilidade",
+      "text": "No jogo, Maristela ainda precisa terminar a barra do vestido antes de pôr o feijão no fogo. Ela alisa a dobra com uma mão e guia o pano com a outra. Você solta o pedal antes que a agulha chegue ao alfinete. Depois, dá para sintonizar o rádio com a rodinha do mouse.",
+      "text_en": "In the game, Maristela still has a dress to hem before she puts the beans on the hob. She smooths the fold with one hand and guides the fabric with the other. Ease off the pedal before the needle reaches the pin. Afterwards, you can tune the radio with the mouse wheel.",
+      "image": "assets/telas/barra_vestido.jpg",
+      "alt": "Alfinetes de cabeça amarela prendem a barra rosa sob a agulha da máquina de costura",
+      "alt_en": "Yellow-headed pins hold the pink hem in place under the sewing machine needle"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "da-goteira-ao-colo",
+      "title": "Da goteira ao primeiro colo",
+      "title_en": "From a leaking roof to a first cuddle",
+      "tag": "Jogabilidade",
+      "text": "De madrugada, Maristela se abaixa e pega a panela pelas duas alças. Você caminha até a porta e para um pouco para a água assentar. Se a família gastar o dinheiro do aluguel, os vizinhos ajudam a descer os 212 degraus e a Kombi segue até a maternidade. Depois do primeiro choro, Maristela ampara a cabeça do filho e o puxa para perto.",
+      "text_en": "In the small hours, Maristela bends down and takes hold of both handles of the pot. Walk towards the door and pause to let the water settle. If the family spends the rent money, the neighbours help her down all 212 steps and the van takes her to the maternity ward. After the first cry, Maristela cradles her son’s head and draws him close.",
+      "image": "assets/telas/panela_goteira.jpg",
+      "alt": "Uma panela de duas alças no meio de uma poça de água no piso de ladrilhos",
+      "alt_en": "A pot with two handles sits in a puddle on the tiled floor"
+    },
+    {
       "date": "2026-12-16",
       "id": "descida-212",
       "title": "Os 212 degraus agora se descem um a um",
